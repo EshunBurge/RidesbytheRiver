@@ -1,0 +1,4304 @@
+{
+ "makers": [
+  {
+   "id": "porsche",
+   "name": "Porsche"
+  },
+  {
+   "id": "ferrari",
+   "name": "Ferrari"
+  },
+  {
+   "id": "mercedes",
+   "name": "Mercedes-Benz"
+  },
+  {
+   "id": "maserati",
+   "name": "Maserati"
+  },
+  {
+   "id": "corvette",
+   "name": "Chevrolet Corvette"
+  },
+  {
+   "id": "lamborghini",
+   "name": "Lamborghini"
+  },
+  {
+   "id": "mclaren",
+   "name": "McLaren"
+  },
+  {
+   "id": "aston-martin",
+   "name": "Aston Martin"
+  },
+  {
+   "id": "bugatti",
+   "name": "Bugatti"
+  },
+  {
+   "id": "bmw",
+   "name": "BMW"
+  },
+  {
+   "id": "audi",
+   "name": "Audi"
+  },
+  {
+   "id": "bentley",
+   "name": "Bentley"
+  }
+ ],
+ "vehicles": [
+  {
+   "id": "aston-martin-2017-aston-martin-db11-5-2l-twin-turbo-v12",
+   "maker": "aston-martin",
+   "make": "Aston Martin",
+   "model": "DB11 V12",
+   "years": "2017",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/aston-martin/2017-aston-martin-db11-5-2l-twin-turbo-v12.glb",
+   "lods": [
+    "models/vehicles/aston-martin/2017-aston-martin-db11-5-2l-twin-turbo-v12.glb",
+    "models/vehicles/aston-martin/2017-aston-martin-db11-5-2l-twin-turbo-v12.lod1.glb",
+    "models/vehicles/aston-martin/2017-aston-martin-db11-5-2l-twin-turbo-v12.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Hari31",
+   "credit": "2017 Aston Martin DB11 [5.2L Twin-Turbo V12] by Hari31",
+   "size": [
+    2.147,
+    1.223,
+    4.74
+   ],
+   "wheels": [
+    {
+     "pos": "RB",
+     "center": [
+      0.845,
+      0.327,
+      -1.374
+     ],
+     "radius": 0.327,
+     "width": 0.251,
+     "nodes": [
+      "Rear Left Wheel_Painted Black_0",
+      "Rear Left Wheel_Rim White_0",
+      "Rear Left Wheel_Tire Treads_0",
+      "Rear Left Wheel_Tire Sidewall_0",
+      "Rear Left Wheel_Brake Disc_0"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.832,
+      0.327,
+      1.417
+     ],
+     "radius": 0.327,
+     "width": 0.247,
+     "nodes": [
+      "Front Left Wheel_Painted Black_0",
+      "Front Left Wheel_Rim White_0",
+      "Front Left Wheel_Tire Treads_0",
+      "Front Left Wheel_Tire Sidewall_0",
+      "Front Left Wheel_Brake Disc_0"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.832,
+      0.327,
+      1.417
+     ],
+     "radius": 0.327,
+     "width": 0.247,
+     "nodes": [
+      "Front Right Wheel_Painted Black_0",
+      "Front Right Wheel_Rim White_0",
+      "Front Right Wheel_Tire Treads_0",
+      "Front Right Wheel_Tire Sidewall_0",
+      "Front Right Wheel_Brake Disc_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.845,
+      0.327,
+      -1.374
+     ],
+     "radius": 0.327,
+     "width": 0.251,
+     "nodes": [
+      "Rear Right Wheel_Painted Black_0",
+      "Rear Right Wheel_Rim White_0",
+      "Rear Right Wheel_Tire Treads_0",
+      "Rear Right Wheel_Tire Sidewall_0",
+      "Rear Right Wheel_Brake Disc_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.612,
+     0
+    ],
+    "halfExtents": [
+     1.073,
+     0.612,
+     2.37
+    ]
+   },
+   "glass": [
+    "Lights_Glass",
+    "Glass"
+   ],
+   "paint": [
+    "Painted_Black",
+    "Body_Color"
+   ]
+  },
+  {
+   "id": "aston-martin-aston-martin-db5",
+   "maker": "aston-martin",
+   "make": "Aston Martin",
+   "model": "DB5",
+   "years": "",
+   "tint": null,
+   "status": "review",
+   "qa": "stray wheel node under car",
+   "file": "models/vehicles/aston-martin/aston-martin-db5.glb",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-db5.glb",
+    "models/vehicles/aston-martin/aston-martin-db5.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-db5.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "AngryBearr",
+   "credit": "Aston Martin DB5 by AngryBearr",
+   "size": [
+    1.726,
+    1.607,
+    4.59
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.804,
+     0
+    ],
+    "halfExtents": [
+     0.863,
+     0.804,
+     2.295
+    ]
+   },
+   "glass": [
+    "Transparent_Glass"
+   ],
+   "paint": [
+    "Car_paint_coated"
+   ]
+  },
+  {
+   "id": "aston-martin-aston-martin-dbs",
+   "maker": "aston-martin",
+   "make": "Aston Martin",
+   "model": "DBS",
+   "years": "",
+   "tint": "#2a3a4f",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/aston-martin/aston-martin-dbs.glb",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-dbs.glb",
+    "models/vehicles/aston-martin/aston-martin-dbs.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-dbs.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "AlexanderChen394",
+   "credit": "Aston Martin DBS by AlexanderChen394",
+   "size": [
+    1.934,
+    1.302,
+    4.72
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.77,
+      0.363,
+      1.328
+     ],
+     "radius": 0.363,
+     "width": 0.287,
+     "nodes": [
+      "pCylinder10_lambert1_0"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.77,
+      0.363,
+      1.328
+     ],
+     "radius": 0.363,
+     "width": 0.287,
+     "nodes": [
+      "pCylinder11_lambert1_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.77,
+      0.363,
+      -1.39
+     ],
+     "radius": 0.363,
+     "width": 0.287,
+     "nodes": [
+      "pCylinder12_lambert1_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.77,
+      0.363,
+      -1.39
+     ],
+     "radius": 0.363,
+     "width": 0.287,
+     "nodes": [
+      "pCylinder13_lambert1_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.651,
+     0
+    ],
+    "halfExtents": [
+     0.967,
+     0.651,
+     2.36
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "aston-martin-aston-martin-one-77",
+   "maker": "aston-martin",
+   "make": "Aston Martin",
+   "model": "One-77",
+   "years": "2010",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/aston-martin/aston-martin-one-77.glb",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-one-77.glb",
+    "models/vehicles/aston-martin/aston-martin-one-77.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-one-77.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "DisneyCars",
+   "credit": "2010 Aston Martin One-77",
+   "size": [
+    2.205,
+    1.24,
+    4.6
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.62,
+     0
+    ],
+    "halfExtents": [
+     1.103,
+     0.62,
+     2.3
+    ]
+   },
+   "glass": [
+    "Doorlfok0081Mtl",
+    "Skirt0021Mtl"
+   ],
+   "paint": []
+  },
+  {
+   "id": "aston-martin-aston-martin-v8-vantage",
+   "maker": "aston-martin",
+   "make": "Aston Martin",
+   "model": "V8 Vantage",
+   "years": "",
+   "tint": "#6b1f2a",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/aston-martin/aston-martin-v8-vantage.glb",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-v8-vantage.glb",
+    "models/vehicles/aston-martin/aston-martin-v8-vantage.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-v8-vantage.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Sxi.Sai",
+   "credit": "Aston Martin V8 Vantage Obj by Sxi.Sai",
+   "size": [
+    1.764,
+    1.378,
+    4.38
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.689,
+     0
+    ],
+    "halfExtents": [
+     0.882,
+     0.689,
+     2.19
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "aston-martin-aston-martin-valkyrie",
+   "maker": "aston-martin",
+   "make": "Aston Martin",
+   "model": "Valkyrie",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/aston-martin/aston-martin-valkyrie.glb",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-valkyrie.glb",
+    "models/vehicles/aston-martin/aston-martin-valkyrie.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-valkyrie.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Jojoking0611",
+   "credit": "Aston Martin Valkyrie by Jojoking0611",
+   "size": [
+    2.134,
+    1.18,
+    4.95
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.865,
+      0.396,
+      1.451
+     ],
+     "radius": 0.382,
+     "width": 0.346,
+     "nodes": [
+      "Mesh1__auto__0",
+      "Mesh1_VALK_TIRES1_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.88,
+      0.405,
+      -1.597
+     ],
+     "radius": 0.405,
+     "width": 0.375,
+     "nodes": [
+      "Mesh2__auto__0",
+      "Mesh2_VALK_TIRES1_0"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.865,
+      0.396,
+      1.451
+     ],
+     "radius": 0.382,
+     "width": 0.346,
+     "nodes": [
+      "Mesh3__auto__0",
+      "Mesh3_VALK_TIRES1_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.88,
+      0.405,
+      -1.597
+     ],
+     "radius": 0.405,
+     "width": 0.375,
+     "nodes": [
+      "Mesh4__auto__0",
+      "Mesh4_VALK_TIRES1_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.59,
+     0
+    ],
+    "halfExtents": [
+     1.067,
+     0.59,
+     2.475
+    ]
+   },
+   "glass": [
+    "VALK_WINDSHIELD"
+   ],
+   "paint": []
+  },
+  {
+   "id": "audi-1980-audi-ur-quattro",
+   "maker": "audi",
+   "make": "Audi",
+   "model": "Ur-Quattro",
+   "years": "1980",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/audi/1980-audi-ur-quattro.glb",
+   "lods": [
+    "models/vehicles/audi/1980-audi-ur-quattro.glb",
+    "models/vehicles/audi/1980-audi-ur-quattro.lod1.glb",
+    "models/vehicles/audi/1980-audi-ur-quattro.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "RDoman",
+   "credit": "1980 Audi Ur Quattro by RDoman",
+   "size": [
+    1.844,
+    1.308,
+    4.4
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.654,
+     0
+    ],
+    "halfExtents": [
+     0.922,
+     0.654,
+     2.2
+    ]
+   },
+   "glass": [
+    "Glass"
+   ],
+   "paint": [
+    "SilverPaint",
+    "RedPaint",
+    "BlackPaint"
+   ]
+  },
+  {
+   "id": "audi-2018-audi-tt-rs",
+   "maker": "audi",
+   "make": "Audi",
+   "model": "TT RS",
+   "years": "2018",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/audi/2018-audi-tt-rs.glb",
+   "lods": [
+    "models/vehicles/audi/2018-audi-tt-rs.glb",
+    "models/vehicles/audi/2018-audi-tt-rs.lod1.glb",
+    "models/vehicles/audi/2018-audi-tt-rs.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "sinnik",
+   "credit": "2018 Audi TT RS by sinnik",
+   "size": [
+    1.988,
+    1.405,
+    4.19
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.788,
+      0.345,
+      1.22
+     ],
+     "radius": 0.345,
+     "width": 0.256,
+     "nodes": [
+      "Object_31",
+      "Object_32",
+      "Object_130",
+      "Object_136"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.788,
+      0.345,
+      1.22
+     ],
+     "radius": 0.345,
+     "width": 0.256,
+     "nodes": [
+      "Object_33",
+      "Object_34",
+      "Object_131",
+      "Object_138"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.788,
+      0.345,
+      -1.288
+     ],
+     "radius": 0.345,
+     "width": 0.256,
+     "nodes": [
+      "Object_35",
+      "Object_36",
+      "Object_128",
+      "Object_132"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.788,
+      0.345,
+      -1.288
+     ],
+     "radius": 0.345,
+     "width": 0.256,
+     "nodes": [
+      "Object_37",
+      "Object_38",
+      "Object_129",
+      "Object_134"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.703,
+     0
+    ],
+    "halfExtents": [
+     0.994,
+     0.703,
+     2.095
+    ]
+   },
+   "glass": [
+    "Black_glass",
+    "Glass",
+    "Headlight_glass",
+    "Red_glass"
+   ],
+   "paint": [
+    "Car_paint_flip_flop.001"
+   ]
+  },
+  {
+   "id": "audi-audi-e-tron-gt",
+   "maker": "audi",
+   "make": "Audi",
+   "model": "e-tron GT",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/audi/audi-e-tron-gt.glb",
+   "lods": [
+    "models/vehicles/audi/audi-e-tron-gt.glb",
+    "models/vehicles/audi/audi-e-tron-gt.lod1.glb",
+    "models/vehicles/audi/audi-e-tron-gt.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "gbarzu",
+   "credit": "Audi e-Tron GT - made with Blender by gbarzu",
+   "size": [
+    2.263,
+    1.639,
+    4.99
+   ],
+   "wheels": [
+    {
+     "pos": "RB",
+     "center": [
+      0.813,
+      0.359,
+      -1.4
+     ],
+     "radius": 0.301,
+     "width": 0.362,
+     "nodes": [
+      "Cylinder.007_DiskBlack.001_0",
+      "Cylinder.007_DiskMEtalLight.001_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.82,
+     0
+    ],
+    "halfExtents": [
+     1.131,
+     0.82,
+     2.495
+    ]
+   },
+   "glass": [
+    "TintedWindows",
+    "Windows",
+    "HeadlightsGlassEevee",
+    "TintedWindows2"
+   ],
+   "paint": [
+    "Body_plastic.001",
+    "BodyMain",
+    "BodyMainPatterned"
+   ]
+  },
+  {
+   "id": "audi-audi-r8-v10-tfsi-2016",
+   "maker": "audi",
+   "make": "Audi",
+   "model": "R8 V10 TFSI",
+   "years": "2016",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/audi/audi-r8-v10-tfsi-2016.glb",
+   "lods": [
+    "models/vehicles/audi/audi-r8-v10-tfsi-2016.glb",
+    "models/vehicles/audi/audi-r8-v10-tfsi-2016.lod1.glb",
+    "models/vehicles/audi/audi-r8-v10-tfsi-2016.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "arthurlondais",
+   "credit": "Audi R8 V10 TFSI 2016 by arthurlondais",
+   "size": [
+    1.943,
+    1.25,
+    4.43
+   ],
+   "wheels": [
+    {
+     "pos": "LF",
+     "center": [
+      -0.79,
+      0.339,
+      1.434
+     ],
+     "radius": 0.339,
+     "width": 0.301,
+     "nodes": [
+      "Pneu_Pneu1_0",
+      "Disque_Frein_Disque_0",
+      "Jante_Argent_Jante_0",
+      "Jante_Jante_Noire_0",
+      "Jante_lambert1_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.799,
+      0.34,
+      -1.198
+     ],
+     "radius": 0.339,
+     "width": 0.24,
+     "nodes": [
+      "Pneu_Pneu1_0",
+      "Etrier_Frein_Etrier_0",
+      "Disque_Frein_Disque_0",
+      "Jante_Argent_Jante_0",
+      "Jante_Jante_Noire_0",
+      "Jante_lambert1_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.803,
+      0.339,
+      -1.198
+     ],
+     "radius": 0.339,
+     "width": 0.238,
+     "nodes": [
+      "Pneu_Pneu1_0",
+      "pCube3_lambert1_0",
+      "Disque_lambert1_0",
+      "Jante_Argent_Jante_0",
+      "Jante_Jante_Noire_0"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.789,
+      0.34,
+      1.434
+     ],
+     "radius": 0.339,
+     "width": 0.3,
+     "nodes": [
+      "Pneu_Pneu1_0",
+      "Disque_lambert1_0",
+      "Jante_Argent_Jante_0",
+      "Jante_Jante_Noire_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.625,
+     0
+    ],
+    "halfExtents": [
+     0.971,
+     0.625,
+     2.215
+    ]
+   },
+   "glass": [
+    "Vitre"
+   ],
+   "paint": []
+  },
+  {
+   "id": "audi-audi-rs6-avant",
+   "maker": "audi",
+   "make": "Audi",
+   "model": "RS6 Avant",
+   "years": "",
+   "tint": "#5d6a75",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/audi/audi-rs6-avant.glb",
+   "lods": [
+    "models/vehicles/audi/audi-rs6-avant.glb",
+    "models/vehicles/audi/audi-rs6-avant.lod1.glb",
+    "models/vehicles/audi/audi-rs6-avant.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "mexiflush",
+   "credit": "Audi RS6 Avant by mexiflush",
+   "size": [
+    2.13,
+    1.463,
+    4.99
+   ],
+   "wheels": [
+    {
+     "pos": "LF",
+     "center": [
+      -0.803,
+      0.348,
+      1.575
+     ],
+     "radius": 0.342,
+     "width": 0.273,
+     "nodes": [
+      "Object_12",
+      "Object_14",
+      "Object_15",
+      "Object_16"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.812,
+      0.348,
+      1.57
+     ],
+     "radius": 0.342,
+     "width": 0.273,
+     "nodes": [
+      "Object_76",
+      "Object_78",
+      "Object_79",
+      "Object_80"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.815,
+      0.348,
+      -1.365
+     ],
+     "radius": 0.342,
+     "width": 0.273,
+     "nodes": [
+      "Object_82",
+      "Object_84",
+      "Object_85",
+      "Object_86"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.806,
+      0.348,
+      -1.369
+     ],
+     "radius": 0.342,
+     "width": 0.273,
+     "nodes": [
+      "Object_88",
+      "Object_90",
+      "Object_91",
+      "Object_92"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.731,
+     0
+    ],
+    "halfExtents": [
+     1.065,
+     0.731,
+     2.495
+    ]
+   },
+   "glass": [
+    "glass.001",
+    "glass.002"
+   ],
+   "paint": []
+  },
+  {
+   "id": "bentley-bentley-continental-gt",
+   "maker": "bentley",
+   "make": "Bentley",
+   "model": "Continental GT",
+   "years": "",
+   "tint": "#1c2d26",
+   "status": "review",
+   "qa": "wide-body kit, stray wheel node",
+   "file": "models/vehicles/bentley/bentley-continental-gt.glb",
+   "lods": [
+    "models/vehicles/bentley/bentley-continental-gt.glb",
+    "models/vehicles/bentley/bentley-continental-gt.lod1.glb",
+    "models/vehicles/bentley/bentley-continental-gt.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Sxi.Sai",
+   "credit": "Bentley Continental Gt Fbx 1660153459 by Sxi.Sai",
+   "size": [
+    2.082,
+    1.617,
+    4.85
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.809,
+     0
+    ],
+    "halfExtents": [
+     1.041,
+     0.809,
+     2.425
+    ]
+   },
+   "glass": [],
+   "paint": [
+    "body"
+   ]
+  },
+  {
+   "id": "bmw-2021-bmw-m5cs",
+   "maker": "bmw",
+   "make": "BMW",
+   "model": "M5 CS",
+   "years": "2021",
+   "tint": "#2b3f5c",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/bmw/2021-bmw-m5cs.glb",
+   "lods": [
+    "models/vehicles/bmw/2021-bmw-m5cs.glb",
+    "models/vehicles/bmw/2021-bmw-m5cs.lod1.glb",
+    "models/vehicles/bmw/2021-bmw-m5cs.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "RADMATTER12",
+   "credit": "2021 Bmw M5cs by RADMATTER12",
+   "size": [
+    2.058,
+    1.469,
+    4.97
+   ],
+   "wheels": [
+    {
+     "pos": "LB",
+     "center": [
+      -0.792,
+      0.339,
+      -1.389
+     ],
+     "radius": 0.269,
+     "width": 0.261,
+     "nodes": [
+      "Object_25"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.792,
+      0.339,
+      -1.389
+     ],
+     "radius": 0.269,
+     "width": 0.261,
+     "nodes": [
+      "Object_27"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.789,
+      0.339,
+      1.576
+     ],
+     "radius": 0.339,
+     "width": 0.261,
+     "nodes": [
+      "Object_32"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.734,
+     0
+    ],
+    "halfExtents": [
+     1.029,
+     0.734,
+     2.485
+    ]
+   },
+   "glass": [
+    "Meshesglass0061Mtl",
+    "Meshesglass0121Mtl"
+   ],
+   "paint": [
+    "Meshes1paint0061Mtl"
+   ]
+  },
+  {
+   "id": "bmw-bmw-i8",
+   "maker": "bmw",
+   "make": "BMW",
+   "model": "i8",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/bmw/bmw-i8.glb",
+   "lods": [
+    "models/vehicles/bmw/bmw-i8.glb",
+    "models/vehicles/bmw/bmw-i8.lod1.glb",
+    "models/vehicles/bmw/bmw-i8.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "zaxo",
+   "credit": "BMW i8 by zaxo",
+   "size": [
+    1.925,
+    1.291,
+    4.69
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.852,
+      0.372,
+      1.401
+     ],
+     "radius": 0.372,
+     "width": 0.215,
+     "nodes": [
+      "Plane32_Material__32_0",
+      "Plane36_Material__32_0",
+      "Cylinder03_15___Default_0",
+      "Torus01_Material__48_0",
+      "Torus01_Material__49_0",
+      "Torus01_belt_0",
+      "Tube16_wire_085028177_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.852,
+      0.372,
+      -1.513
+     ],
+     "radius": 0.372,
+     "width": 0.215,
+     "nodes": [
+      "Plane37_Material__32_0",
+      "Plane41_Material__32_0",
+      "Cylinder26_15___Default_0",
+      "Torus02_Material__48_0",
+      "Torus02_Material__49_0",
+      "Torus02_belt_0",
+      "Tube17_wire_085028177_0"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.852,
+      0.372,
+      1.401
+     ],
+     "radius": 0.372,
+     "width": 0.215,
+     "nodes": [
+      "Torus03_Material__48_0",
+      "Torus03_Material__49_0",
+      "Torus03_belt_0",
+      "Plane44_Material__32_0",
+      "Plane45_Material__32_0",
+      "Cylinder28_15___Default_0",
+      "Tube18_wire_085028177_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.852,
+      0.372,
+      -1.513
+     ],
+     "radius": 0.372,
+     "width": 0.215,
+     "nodes": [
+      "Torus04_Material__48_0",
+      "Torus04_Material__49_0",
+      "Torus04_belt_0",
+      "Plane47_Material__32_0",
+      "Plane51_Material__32_0",
+      "Cylinder29_15___Default_0",
+      "Tube19_wire_085028177_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.645,
+     0
+    ],
+    "halfExtents": [
+     0.963,
+     0.645,
+     2.345
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "bmw-bmw-m3-e92",
+   "maker": "bmw",
+   "make": "BMW",
+   "model": "M3 (E92)",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/bmw/bmw-m3-e92.glb",
+   "lods": [
+    "models/vehicles/bmw/bmw-m3-e92.glb",
+    "models/vehicles/bmw/bmw-m3-e92.lod1.glb",
+    "models/vehicles/bmw/bmw-m3-e92.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "David_Holiday",
+   "credit": "BMW M3 E92 by David_Holiday",
+   "size": [
+    1.983,
+    1.406,
+    4.58
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.703,
+     0
+    ],
+    "halfExtents": [
+     0.991,
+     0.703,
+     2.29
+    ]
+   },
+   "glass": [
+    "Decals_R",
+    "Material__588",
+    "Material__595",
+    "Material__597",
+    "Material__5970",
+    "Material__5971",
+    "Material__5972",
+    "Material__599"
+   ],
+   "paint": [
+    "Body_paint",
+    "Body_paint0",
+    "Body_paint1",
+    "Body_paint2",
+    "Body_paint3",
+    "Body_paint4",
+    "Body_paint5",
+    "Body_paint6",
+    "Body_paint7",
+    "Body_paint8",
+    "Body_paint9"
+   ]
+  },
+  {
+   "id": "bmw-bmw-m4-csl",
+   "maker": "bmw",
+   "make": "BMW",
+   "model": "M4 CSL",
+   "years": "2023",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/bmw/bmw-m4-csl.glb",
+   "lods": [
+    "models/vehicles/bmw/bmw-m4-csl.glb",
+    "models/vehicles/bmw/bmw-m4-csl.lod1.glb",
+    "models/vehicles/bmw/bmw-m4-csl.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Black Snow",
+   "credit": "BMW m4 CSL 2023",
+   "size": [
+    2.078,
+    1.498,
+    4.79
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.778,
+      0.367,
+      1.524
+     ],
+     "radius": 0.367,
+     "width": 0.321,
+     "nodes": [
+      "M4xNME_wheels_enkeif_M4xNME_Black_0",
+      "Object_4.003_Scene_-_Root.002_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.778,
+      0.367,
+      -1.322
+     ],
+     "radius": 0.367,
+     "width": 0.321,
+     "nodes": [
+      "M4xNME_wheels_enkeif.001_M4xNME_Black_0",
+      "Object_4.001_Scene_-_Root.002_0"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.776,
+      0.367,
+      1.524
+     ],
+     "radius": 0.367,
+     "width": 0.321,
+     "nodes": [
+      "M4xNME_wheels_enkeif.002_M4xNME_Black_0",
+      "Object_4.002_Scene_-_Root.002_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.776,
+      0.367,
+      -1.322
+     ],
+     "radius": 0.367,
+     "width": 0.321,
+     "nodes": [
+      "M4xNME_wheels_enkeif.003_M4xNME_Black_0",
+      "Object_4.004_Scene_-_Root.002_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.749,
+     0
+    ],
+    "halfExtents": [
+     1.039,
+     0.749,
+     2.395
+    ]
+   },
+   "glass": [
+    "M4xNME_GlassClear.005",
+    "M4xNME_GlassClear",
+    "M4xNME_GlassClear.004"
+   ],
+   "paint": [
+    "M4xNME_Paint",
+    "M4xNME_Paint2",
+    "M4xNME_Paint2.002"
+   ]
+  },
+  {
+   "id": "bmw-bmw-m8-2018",
+   "maker": "bmw",
+   "make": "BMW",
+   "model": "M8",
+   "years": "2018",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/bmw/bmw-m8-2018.glb",
+   "lods": [
+    "models/vehicles/bmw/bmw-m8-2018.glb",
+    "models/vehicles/bmw/bmw-m8-2018.lod1.glb",
+    "models/vehicles/bmw/bmw-m8-2018.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "SergioRafaelH",
+   "credit": "BMW M8 2018 by SergioRafaelH",
+   "size": [
+    2.132,
+    1.383,
+    4.87
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.692,
+     0
+    ],
+    "halfExtents": [
+     1.066,
+     0.692,
+     2.435
+    ]
+   },
+   "glass": [
+    "Retrovisor",
+    "CRISTAL"
+   ],
+   "paint": []
+  },
+  {
+   "id": "bugatti-bugatti-chiron-super-sport-sim-th-nh-t",
+   "maker": "bugatti",
+   "make": "Bugatti",
+   "model": "Chiron Super Sport",
+   "years": "",
+   "tint": null,
+   "status": "review",
+   "qa": "body clipped by studio-junk cleanup; needs manual node cleanup",
+   "file": "models/vehicles/bugatti/bugatti-chiron-super-sport-sim-th-nh-t.glb",
+   "lods": [
+    "models/vehicles/bugatti/bugatti-chiron-super-sport-sim-th-nh-t.glb",
+    "models/vehicles/bugatti/bugatti-chiron-super-sport-sim-th-nh-t.lod1.glb",
+    "models/vehicles/bugatti/bugatti-chiron-super-sport-sim-th-nh-t.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "simthanhdat",
+   "credit": "Bugatti Chiron Super Sport - Sim Th\u00e0nh \u0110\u1ea1t by simthanhdat",
+   "size": [
+    2.427,
+    1.154,
+    4.54
+   ],
+   "wheels": [
+    {
+     "pos": "LF",
+     "center": [
+      -0.566,
+      0.354,
+      1.463
+     ],
+     "radius": 0.275,
+     "width": 0.29,
+     "nodes": [
+      "Object_58",
+      "Object_71"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.577,
+     0
+    ],
+    "halfExtents": [
+     1.213,
+     0.577,
+     2.27
+    ]
+   },
+   "glass": [
+    "front_window.004",
+    "glass_front.004",
+    "headlight_glass.004",
+    "red_glass"
+   ],
+   "paint": []
+  },
+  {
+   "id": "bugatti-bugatti-divo",
+   "maker": "bugatti",
+   "make": "Bugatti",
+   "model": "Divo",
+   "years": "",
+   "tint": null,
+   "status": "review",
+   "qa": "renders as see-through cage; materials need review",
+   "file": "models/vehicles/bugatti/bugatti-divo.glb",
+   "lods": [
+    "models/vehicles/bugatti/bugatti-divo.glb",
+    "models/vehicles/bugatti/bugatti-divo.lod1.glb",
+    "models/vehicles/bugatti/bugatti-divo.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Jonrss",
+   "credit": "Bugati Divo",
+   "size": [
+    2.074,
+    1.199,
+    4.39
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.6,
+     0
+    ],
+    "halfExtents": [
+     1.037,
+     0.6,
+     2.195
+    ]
+   },
+   "glass": [
+    "1920"
+   ],
+   "paint": []
+  },
+  {
+   "id": "bugatti-bugatti-veyron-16-4-super-sport",
+   "maker": "bugatti",
+   "make": "Bugatti",
+   "model": "Veyron 16.4 Super Sport",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/bugatti/bugatti-veyron-16-4-super-sport.glb",
+   "lods": [
+    "models/vehicles/bugatti/bugatti-veyron-16-4-super-sport.glb",
+    "models/vehicles/bugatti/bugatti-veyron-16-4-super-sport.lod1.glb",
+    "models/vehicles/bugatti/bugatti-veyron-16-4-super-sport.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "andikapratamaw",
+   "credit": "Bugatti Veyron 16.4 Super Sport - Lowpoly by andikapratamaw",
+   "size": [
+    2.036,
+    1.221,
+    4.46
+   ],
+   "wheels": [
+    {
+     "pos": "RB",
+     "center": [
+      0.839,
+      0.35,
+      -1.376
+     ],
+     "radius": 0.35,
+     "width": 0.357,
+     "nodes": [
+      "Object_13",
+      "Object_15"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.839,
+      0.35,
+      -1.383
+     ],
+     "radius": 0.35,
+     "width": 0.357,
+     "nodes": [
+      "Object_18",
+      "Object_20"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.839,
+      0.35,
+      1.323
+     ],
+     "radius": 0.35,
+     "width": 0.357,
+     "nodes": [
+      "Object_23",
+      "Object_25"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.839,
+      0.35,
+      1.316
+     ],
+     "radius": 0.35,
+     "width": 0.357,
+     "nodes": [
+      "Object_28",
+      "Object_30"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.61,
+     0
+    ],
+    "halfExtents": [
+     1.018,
+     0.61,
+     2.23
+    ]
+   },
+   "glass": [
+    "M_Glass_Hitam"
+   ],
+   "paint": []
+  },
+  {
+   "id": "corvette-2019-chevrolet-corvette-c8-stingray",
+   "maker": "corvette",
+   "make": "Chevrolet Corvette",
+   "model": "Corvette C8 Stingray",
+   "years": "2019",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/corvette/2019-chevrolet-corvette-c8-stingray.glb",
+   "lods": [
+    "models/vehicles/corvette/2019-chevrolet-corvette-c8-stingray.glb",
+    "models/vehicles/corvette/2019-chevrolet-corvette-c8-stingray.lod1.glb",
+    "models/vehicles/corvette/2019-chevrolet-corvette-c8-stingray.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "592818",
+   "credit": "2019 Chevrolet Corvette C8 Stingray by 592818",
+   "size": [
+    2.143,
+    1.187,
+    4.63
+   ],
+   "wheels": [
+    {
+     "pos": "LF",
+     "center": [
+      -0.819,
+      0.323,
+      1.28
+     ],
+     "radius": 0.322,
+     "width": 0.275,
+     "nodes": [
+      "Front_Right_Wheel_Painted_Black_0",
+      "Front_Right_Wheel_Brake_Disc_0",
+      "Front_Right_Wheel_Tire_Treads_0",
+      "Front_Right_Wheel_Tire_Sidewall_0",
+      "Front_Right_Wheel_Rim_0"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.819,
+      0.323,
+      1.28
+     ],
+     "radius": 0.322,
+     "width": 0.275,
+     "nodes": [
+      "Front_Left_Wheel_Painted_Black_0",
+      "Front_Left_Wheel_Brake_Disc_0",
+      "Front_Left_Wheel_Tire_Treads_0",
+      "Front_Left_Wheel_Tire_Sidewall_0",
+      "Front_Left_Wheel_Rim_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.816,
+      0.339,
+      -1.438
+     ],
+     "radius": 0.338,
+     "width": 0.275,
+     "nodes": [
+      "Rear_Right_Wheel_Painted_Black_0",
+      "Rear_Right_Wheel_Brake_Disc_0",
+      "Rear_Right_Wheel_Tire_Treads_0",
+      "Rear_Right_Wheel_Tire_Sidewall_0",
+      "Rear_Right_Wheel_Rim_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.816,
+      0.338,
+      -1.437
+     ],
+     "radius": 0.338,
+     "width": 0.275,
+     "nodes": [
+      "Rear_Left_Wheel_Painted_Black_0",
+      "Rear_Left_Wheel_Brake_Disc_0",
+      "Rear_Left_Wheel_Tire_Treads_0",
+      "Rear_Left_Wheel_Tire_Sidewall_0",
+      "Rear_Left_Wheel_Rim_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.594,
+     0
+    ],
+    "halfExtents": [
+     1.072,
+     0.594,
+     2.315
+    ]
+   },
+   "glass": [
+    "Windshield",
+    "Other_Glasses_than_Windshield",
+    "Dark_Engine_View_Glass"
+   ],
+   "paint": [
+    "Body_Color"
+   ]
+  },
+  {
+   "id": "corvette-chevrolet-corvette-c2-1963",
+   "maker": "corvette",
+   "make": "Chevrolet Corvette",
+   "model": "Corvette C2",
+   "years": "1963",
+   "tint": "#7d1f24",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/corvette/chevrolet-corvette-c2-1963.glb",
+   "lods": [
+    "models/vehicles/corvette/chevrolet-corvette-c2-1963.glb",
+    "models/vehicles/corvette/chevrolet-corvette-c2-1963.lod1.glb",
+    "models/vehicles/corvette/chevrolet-corvette-c2-1963.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "jpo1703",
+   "credit": "Chevrolet Corvette (C2) 1963 by jpo1703",
+   "size": [
+    1.761,
+    1.287,
+    4.45
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.643,
+     0
+    ],
+    "halfExtents": [
+     0.881,
+     0.643,
+     2.225
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "corvette-chevy-corvette-c7",
+   "maker": "corvette",
+   "make": "Chevrolet Corvette",
+   "model": "Corvette C7",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/corvette/chevy-corvette-c7.glb",
+   "lods": [
+    "models/vehicles/corvette/chevy-corvette-c7.glb",
+    "models/vehicles/corvette/chevy-corvette-c7.lod1.glb",
+    "models/vehicles/corvette/chevy-corvette-c7.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "David_Holiday",
+   "credit": "Chevy Corvette C7 by David_Holiday",
+   "size": [
+    2.146,
+    1.22,
+    4.49
+   ],
+   "wheels": [
+    {
+     "pos": "LF",
+     "center": [
+      -0.82,
+      0.327,
+      1.309
+     ],
+     "radius": 0.327,
+     "width": 0.253,
+     "nodes": [
+      "wheel_thread_0",
+      "wheel_tyres_0",
+      "wheel_wheels_0",
+      "wheel_disc_0"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.82,
+      0.327,
+      1.309
+     ],
+     "radius": 0.327,
+     "width": 0.253,
+     "nodes": [
+      "wheel01_thread_0",
+      "wheel01_tyres_0",
+      "wheel01_wheels_0",
+      "wheel01_disc_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.845,
+      0.327,
+      -1.352
+     ],
+     "radius": 0.327,
+     "width": 0.253,
+     "nodes": [
+      "wheel02_thread_0",
+      "wheel02_tyres_0",
+      "wheel02_wheels_0",
+      "wheel02_disc_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.844,
+      0.327,
+      -1.352
+     ],
+     "radius": 0.327,
+     "width": 0.253,
+     "nodes": [
+      "wheel03_thread_0",
+      "wheel03_tyres_0",
+      "wheel03_wheels_0",
+      "wheel03_disc_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.61,
+     0
+    ],
+    "halfExtents": [
+     1.073,
+     0.61,
+     2.245
+    ]
+   },
+   "glass": [
+    "glass1",
+    "glass2"
+   ],
+   "paint": [
+    "Paint"
+   ]
+  },
+  {
+   "id": "ferrari-1964-ferrari-250-gto",
+   "maker": "ferrari",
+   "make": "Ferrari",
+   "model": "250 GTO",
+   "years": "1964",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/ferrari/1964-ferrari-250-gto.glb",
+   "lods": [
+    "models/vehicles/ferrari/1964-ferrari-250-gto.glb",
+    "models/vehicles/ferrari/1964-ferrari-250-gto.lod1.glb",
+    "models/vehicles/ferrari/1964-ferrari-250-gto.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "dagtholander",
+   "credit": "1964 Ferrari 250 GTO by dagtholander",
+   "size": [
+    1.749,
+    1.211,
+    4.35
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.606,
+     0
+    ],
+    "halfExtents": [
+     0.875,
+     0.606,
+     2.175
+    ]
+   },
+   "glass": [
+    "glass"
+   ],
+   "paint": [
+    "body"
+   ]
+  },
+  {
+   "id": "ferrari-ferrari-458-italia",
+   "maker": "ferrari",
+   "make": "Ferrari",
+   "model": "458 Italia",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/ferrari/ferrari-458-italia.glb",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-458-italia.glb",
+    "models/vehicles/ferrari/ferrari-458-italia.lod1.glb",
+    "models/vehicles/ferrari/ferrari-458-italia.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Antonis_zks",
+   "credit": "ferrari 458 italia by Antonis_zks",
+   "size": [
+    1.969,
+    1.184,
+    4.53
+   ],
+   "wheels": [
+    {
+     "pos": "LF",
+     "center": [
+      -0.83,
+      0.349,
+      1.148
+     ],
+     "radius": 0.349,
+     "width": 0.234,
+     "nodes": [
+      "Object_5",
+      "Object_7",
+      "Object_9"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.83,
+      0.349,
+      1.148
+     ],
+     "radius": 0.349,
+     "width": 0.234,
+     "nodes": [
+      "Object_60",
+      "Object_62",
+      "Object_64"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.83,
+      0.349,
+      -1.503
+     ],
+     "radius": 0.349,
+     "width": 0.234,
+     "nodes": [
+      "Object_73",
+      "Object_75",
+      "Object_77"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.83,
+      0.349,
+      -1.503
+     ],
+     "radius": 0.349,
+     "width": 0.234,
+     "nodes": [
+      "Object_86",
+      "Object_88",
+      "Object_90"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.592,
+     0
+    ],
+    "halfExtents": [
+     0.985,
+     0.592,
+     2.265
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "ferrari-ferrari-enzo",
+   "maker": "ferrari",
+   "make": "Ferrari",
+   "model": "Enzo",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/ferrari/ferrari-enzo.glb",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-enzo.glb",
+    "models/vehicles/ferrari/ferrari-enzo.lod1.glb",
+    "models/vehicles/ferrari/ferrari-enzo.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Carlos.Maciel",
+   "credit": "Ferrari Enzo by Carlos.Maciel",
+   "size": [
+    2.184,
+    1.151,
+    4.7
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.575,
+     0
+    ],
+    "halfExtents": [
+     1.092,
+     0.575,
+     2.35
+    ]
+   },
+   "glass": [
+    "Glass_Coated_Black",
+    "Glass_Tinted_Black"
+   ],
+   "paint": [
+    "Carpaint_Flakes_Wine_Red"
+   ]
+  },
+  {
+   "id": "ferrari-ferrari-f40",
+   "maker": "ferrari",
+   "make": "Ferrari",
+   "model": "F40",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/ferrari/ferrari-f40.glb",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-f40.glb",
+    "models/vehicles/ferrari/ferrari-f40.lod1.glb",
+    "models/vehicles/ferrari/ferrari-f40.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "3Duae",
+   "credit": "( FREE ) Ferrari F40 SDC by 3Duae",
+   "size": [
+    2.17,
+    1.137,
+    4.43
+   ],
+   "wheels": [
+    {
+     "pos": "LB",
+     "center": [
+      -0.862,
+      0.339,
+      -1.345
+     ],
+     "radius": 0.339,
+     "width": 0.308,
+     "nodes": [
+      "Object_40",
+      "Object_42",
+      "Object_47",
+      "Object_52"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.841,
+      0.339,
+      -1.345
+     ],
+     "radius": 0.339,
+     "width": 0.308,
+     "nodes": [
+      "Object_44",
+      "Object_49",
+      "Object_50"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.852,
+      0.339,
+      1.171
+     ],
+     "radius": 0.314,
+     "width": 0.465,
+     "nodes": [
+      "Object_54",
+      "Object_58",
+      "Object_59",
+      "Object_60",
+      "Object_61",
+      "Object_63",
+      "Object_64",
+      "Object_65"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.85,
+      0.339,
+      1.2
+     ],
+     "radius": 0.314,
+     "width": 0.47,
+     "nodes": [
+      "Object_67",
+      "Object_71",
+      "Object_72",
+      "Object_73",
+      "Object_74",
+      "Object_76",
+      "Object_77",
+      "Object_78"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.569,
+     0
+    ],
+    "halfExtents": [
+     1.085,
+     0.569,
+     2.215
+    ]
+   },
+   "glass": [
+    "Material.013"
+   ],
+   "paint": []
+  },
+  {
+   "id": "ferrari-ferrari-laferrari",
+   "maker": "ferrari",
+   "make": "Ferrari",
+   "model": "LaFerrari",
+   "years": "",
+   "tint": "#a40f14",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/ferrari/ferrari-laferrari.glb",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-laferrari.glb",
+    "models/vehicles/ferrari/ferrari-laferrari.lod1.glb",
+    "models/vehicles/ferrari/ferrari-laferrari.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "lukas.ohmer",
+   "credit": "Ferrari-laferrari by lukas.ohmer",
+   "size": [
+    2.104,
+    1.139,
+    4.7
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.569,
+     0
+    ],
+    "halfExtents": [
+     1.052,
+     0.569,
+     2.35
+    ]
+   },
+   "glass": [],
+   "paint": [
+    "car_paint",
+    "car_paint.001"
+   ]
+  },
+  {
+   "id": "ferrari-ferrari-sf90-stradale",
+   "maker": "ferrari",
+   "make": "Ferrari",
+   "model": "SF90 Stradale",
+   "years": "",
+   "tint": "#b5121b",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/ferrari/ferrari-sf90-stradale.glb",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-sf90-stradale.glb",
+    "models/vehicles/ferrari/ferrari-sf90-stradale.lod1.glb",
+    "models/vehicles/ferrari/ferrari-sf90-stradale.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "lev224838",
+   "credit": "Ferrari SF90 Stradale by lev224838",
+   "size": [
+    2.214,
+    1.183,
+    4.71
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.592,
+     0
+    ],
+    "halfExtents": [
+     1.107,
+     0.592,
+     2.355
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "ferrari-ferrari-testarossa",
+   "maker": "ferrari",
+   "make": "Ferrari",
+   "model": "Testarossa",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/ferrari/ferrari-testarossa.glb",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-testarossa.glb",
+    "models/vehicles/ferrari/ferrari-testarossa.lod1.glb",
+    "models/vehicles/ferrari/ferrari-testarossa.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Lexyc16",
+   "credit": "Ferrari Testarossa by Lexyc16",
+   "size": [
+    1.922,
+    1.139,
+    4.49
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.732,
+      0.32,
+      1.156
+     ],
+     "radius": 0.32,
+     "width": 0.247,
+     "nodes": [
+      "Object_21",
+      "Object_22",
+      "Object_23"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.8,
+      0.32,
+      -1.421
+     ],
+     "radius": 0.32,
+     "width": 0.323,
+     "nodes": [
+      "Object_25",
+      "Object_26",
+      "Object_27"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.8,
+      0.32,
+      -1.421
+     ],
+     "radius": 0.32,
+     "width": 0.323,
+     "nodes": [
+      "Object_35",
+      "Object_36",
+      "Object_37"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.734,
+      0.32,
+      1.156
+     ],
+     "radius": 0.32,
+     "width": 0.247,
+     "nodes": [
+      "Object_39",
+      "Object_40",
+      "Object_41"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.57,
+     0
+    ],
+    "halfExtents": [
+     0.961,
+     0.57,
+     2.245
+    ]
+   },
+   "glass": [
+    "Material.018"
+   ],
+   "paint": []
+  },
+  {
+   "id": "lamborghini-2020-lamborghini-sian-fkp37",
+   "maker": "lamborghini",
+   "make": "Lamborghini",
+   "model": "Si\u00e1n FKP 37",
+   "years": "2020",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/lamborghini/2020-lamborghini-sian-fkp37.glb",
+   "lods": [
+    "models/vehicles/lamborghini/2020-lamborghini-sian-fkp37.glb",
+    "models/vehicles/lamborghini/2020-lamborghini-sian-fkp37.lod1.glb",
+    "models/vehicles/lamborghini/2020-lamborghini-sian-fkp37.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Hari31",
+   "credit": "2020 Lamborghini Sian FKP37 [Texture Reupload] by Hari31",
+   "size": [
+    2.276,
+    1.135,
+    4.98
+   ],
+   "wheels": [
+    {
+     "pos": "LF",
+     "center": [
+      -0.891,
+      0.337,
+      1.249
+     ],
+     "radius": 0.335,
+     "width": 0.276,
+     "nodes": [
+      "Front Right Wheel_Wheels_0",
+      "Front Right Inner Brake Disc_Wheels_0"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.891,
+      0.337,
+      1.249
+     ],
+     "radius": 0.335,
+     "width": 0.276,
+     "nodes": [
+      "Front Left Wheel_Wheels_0",
+      "Front Left Inner Brake Disc_Wheels_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.863,
+      0.355,
+      -1.444
+     ],
+     "radius": 0.355,
+     "width": 0.377,
+     "nodes": [
+      "Rear Right Wheel_Wheels_0",
+      "Rear Left Inner Brake Disc_Wheels_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.863,
+      0.355,
+      -1.444
+     ],
+     "radius": 0.355,
+     "width": 0.377,
+     "nodes": [
+      "Rear Left Wheel_Wheels_0",
+      "Rear Left Inner Brake Disc.001_Wheels_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.567,
+     0
+    ],
+    "halfExtents": [
+     1.138,
+     0.567,
+     2.49
+    ]
+   },
+   "glass": [
+    "Glass",
+    "Red_Glasses",
+    "Dark_Glasses",
+    "Reverse_Lights_Glass_0.5_Alpha"
+   ],
+   "paint": [
+    "Body_Color"
+   ]
+  },
+  {
+   "id": "lamborghini-2021-lamborghini-countach-lpi-800-4",
+   "maker": "lamborghini",
+   "make": "Lamborghini",
+   "model": "Countach LPI 800-4",
+   "years": "2021",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/lamborghini/2021-lamborghini-countach-lpi-800-4.glb",
+   "lods": [
+    "models/vehicles/lamborghini/2021-lamborghini-countach-lpi-800-4.glb",
+    "models/vehicles/lamborghini/2021-lamborghini-countach-lpi-800-4.lod1.glb",
+    "models/vehicles/lamborghini/2021-lamborghini-countach-lpi-800-4.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Lexyc16",
+   "credit": "2021 Lamborghini Countach LPI 800-4 by Lexyc16",
+   "size": [
+    2.31,
+    1.128,
+    4.87
+   ],
+   "wheels": [
+    {
+     "pos": "LF",
+     "center": [
+      -0.889,
+      0.348,
+      1.241
+     ],
+     "radius": 0.336,
+     "width": 0.318,
+     "nodes": [
+      "Object_23",
+      "Object_35",
+      "Object_39"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.889,
+      0.348,
+      1.241
+     ],
+     "radius": 0.336,
+     "width": 0.318,
+     "nodes": [
+      "Object_24",
+      "Object_36"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.891,
+      0.368,
+      -1.564
+     ],
+     "radius": 0.368,
+     "width": 0.371,
+     "nodes": [
+      "Object_25",
+      "Object_37"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.892,
+      0.368,
+      -1.565
+     ],
+     "radius": 0.368,
+     "width": 0.371,
+     "nodes": [
+      "Object_26",
+      "Object_38"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.564,
+     0
+    ],
+    "halfExtents": [
+     1.155,
+     0.564,
+     2.435
+    ]
+   },
+   "glass": [
+    "Material.004",
+    "Material.008",
+    "Material.009"
+   ],
+   "paint": []
+  },
+  {
+   "id": "lamborghini-lamborghini-aventador-svj",
+   "maker": "lamborghini",
+   "make": "Lamborghini",
+   "model": "Aventador SVJ",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/lamborghini/lamborghini-aventador-svj.glb",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-aventador-svj.glb",
+    "models/vehicles/lamborghini/lamborghini-aventador-svj.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-aventador-svj.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "3Duae",
+   "credit": "Lamborghini Aventador SVJ SDC ( FREE ) by 3Duae",
+   "size": [
+    2.274,
+    1.144,
+    4.94
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.844,
+      0.331,
+      1.232
+     ],
+     "radius": 0.329,
+     "width": 0.464,
+     "nodes": [
+      "Object_46",
+      "Object_47",
+      "Object_49",
+      "Object_51"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.852,
+      0.331,
+      1.252
+     ],
+     "radius": 0.329,
+     "width": 0.471,
+     "nodes": [
+      "Object_53",
+      "Object_73",
+      "Object_74",
+      "Object_76"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.572,
+     0
+    ],
+    "halfExtents": [
+     1.137,
+     0.572,
+     2.47
+    ]
+   },
+   "glass": [
+    "GLASS",
+    "GlassLights",
+    "HdLightsLens",
+    "GlassRedLights",
+    "GlassOrangeLights",
+    "GlassWhite"
+   ],
+   "paint": [
+    "ExteriorDetailTex"
+   ]
+  },
+  {
+   "id": "lamborghini-lamborghini-centenario-lp-770",
+   "maker": "lamborghini",
+   "make": "Lamborghini",
+   "model": "Centenario LP 770-4",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/lamborghini/lamborghini-centenario-lp-770.glb",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-centenario-lp-770.glb",
+    "models/vehicles/lamborghini/lamborghini-centenario-lp-770.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-centenario-lp-770.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "3Duae",
+   "credit": "( FREE ) Lamborghini Centenario LP-770 by 3Duae",
+   "size": [
+    2.243,
+    1.165,
+    4.92
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.582,
+     0
+    ],
+    "halfExtents": [
+     1.122,
+     0.582,
+     2.46
+    ]
+   },
+   "glass": [
+    "Glass"
+   ],
+   "paint": []
+  },
+  {
+   "id": "lamborghini-lamborghini-diablo-sv-1998",
+   "maker": "lamborghini",
+   "make": "Lamborghini",
+   "model": "Diablo SV",
+   "years": "1998",
+   "tint": null,
+   "status": "review",
+   "qa": "width 3.3 m: oversized node in source; needs manual fix",
+   "file": "models/vehicles/lamborghini/lamborghini-diablo-sv-1998.glb",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-diablo-sv-1998.glb",
+    "models/vehicles/lamborghini/lamborghini-diablo-sv-1998.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-diablo-sv-1998.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Samantha_Smith",
+   "credit": "Lamborghini Diablo SV 1998 by Samantha_Smith",
+   "size": [
+    3.336,
+    1.076,
+    4.46
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.538,
+     0
+    ],
+    "halfExtents": [
+     1.668,
+     0.538,
+     2.23
+    ]
+   },
+   "glass": [
+    "window_rr"
+   ],
+   "paint": [
+    "bodyshell",
+    "bodyshell_2"
+   ]
+  },
+  {
+   "id": "lamborghini-lamborghini-gallardo-2004",
+   "maker": "lamborghini",
+   "make": "Lamborghini",
+   "model": "Gallardo",
+   "years": "2004",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/lamborghini/lamborghini-gallardo-2004.glb",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-gallardo-2004.glb",
+    "models/vehicles/lamborghini/lamborghini-gallardo-2004.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-gallardo-2004.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Desiccated_Lemon",
+   "credit": "Free Lamborghini Gallardo 2004 by Desiccated_Lemon",
+   "size": [
+    2.086,
+    1.159,
+    4.3
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.579,
+     0
+    ],
+    "halfExtents": [
+     1.043,
+     0.579,
+     2.15
+    ]
+   },
+   "glass": [
+    "Headlights_Glass",
+    "Tail_lights_Glass",
+    "Tail_lights_Glass_white",
+    "WindshieldWindows",
+    "Material"
+   ],
+   "paint": [
+    "Main_Body"
+   ]
+  },
+  {
+   "id": "lamborghini-lamborghini-huracan-sto-2020",
+   "maker": "lamborghini",
+   "make": "Lamborghini",
+   "model": "Hurac\u00e1n STO",
+   "years": "2020",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/lamborghini/lamborghini-huracan-sto-2020.glb",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-huracan-sto-2020.glb",
+    "models/vehicles/lamborghini/lamborghini-huracan-sto-2020.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-huracan-sto-2020.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Raakesh.Madan",
+   "credit": "Lamborghini Huracan STO 2020 by Raakesh.Madan",
+   "size": [
+    2.234,
+    1.221,
+    4.55
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.611,
+     0
+    ],
+    "halfExtents": [
+     1.117,
+     0.611,
+     2.275
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "lamborghini-lamborghini-miura",
+   "maker": "lamborghini",
+   "make": "Lamborghini",
+   "model": "Miura",
+   "years": "",
+   "tint": "#c9a227",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/lamborghini/lamborghini-miura.glb",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-miura.glb",
+    "models/vehicles/lamborghini/lamborghini-miura.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-miura.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "jpo1703",
+   "credit": "Lamborghini Miura by jpo1703",
+   "size": [
+    1.812,
+    1.126,
+    4.36
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.563,
+     0
+    ],
+    "halfExtents": [
+     0.906,
+     0.563,
+     2.18
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "lamborghini-lamborghini-revuelto",
+   "maker": "lamborghini",
+   "make": "Lamborghini",
+   "model": "Revuelto",
+   "years": "",
+   "tint": null,
+   "status": "failed",
+   "qa": "source GLB fails to decode (meshopt error); also CC BY-NC",
+   "file": "models/vehicles/lamborghini/lamborghini-revuelto.glb",
+   "lods": null,
+   "license": "CC BY-NC 4.0",
+   "author": "Outlaw Games",
+   "credit": "Lamborghini Revuelto",
+   "size": null,
+   "wheels": [],
+   "collision": null,
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "maserati-maserati-boomerang",
+   "maker": "maserati",
+   "make": "Maserati",
+   "model": "Boomerang",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/maserati/maserati-boomerang.glb",
+   "lods": [
+    "models/vehicles/maserati/maserati-boomerang.glb",
+    "models/vehicles/maserati/maserati-boomerang.lod1.glb",
+    "models/vehicles/maserati/maserati-boomerang.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "RodrigoS3D",
+   "credit": "Maserati Boomerang by RodrigoS3D",
+   "size": [
+    1.707,
+    0.983,
+    4.17
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.711,
+      0.306,
+      1.027
+     ],
+     "radius": 0.306,
+     "width": 0.255,
+     "nodes": [
+      "front_l_tire_tires_MAT_0",
+      "front_l_tire_rim_rims_MAT_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.7,
+      0.306,
+      -1.426
+     ],
+     "radius": 0.306,
+     "width": 0.302,
+     "nodes": [
+      "rear_l_tire_tires_MAT_0",
+      "rear_l_tire_rim_rims_MAT_0"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.714,
+      0.306,
+      1.027
+     ],
+     "radius": 0.306,
+     "width": 0.255,
+     "nodes": [
+      "front_r_tire_tires_MAT_0",
+      "front_r_tire_rim_rims_MAT_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.703,
+      0.306,
+      -1.426
+     ],
+     "radius": 0.306,
+     "width": 0.302,
+     "nodes": [
+      "rear_r_tire_tires_MAT_0",
+      "rear_r_tire_rim_rims_MAT_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.492,
+     0
+    ],
+    "halfExtents": [
+     0.854,
+     0.492,
+     2.085
+    ]
+   },
+   "glass": [
+    "windows_MAT"
+   ],
+   "paint": [
+    "body_MAT"
+   ]
+  },
+  {
+   "id": "maserati-maserati-granturismo-mc-stradale",
+   "maker": "maserati",
+   "make": "Maserati",
+   "model": "GranTurismo MC Stradale",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/maserati/maserati-granturismo-mc-stradale.glb",
+   "lods": [
+    "models/vehicles/maserati/maserati-granturismo-mc-stradale.glb",
+    "models/vehicles/maserati/maserati-granturismo-mc-stradale.lod1.glb",
+    "models/vehicles/maserati/maserati-granturismo-mc-stradale.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "MarcosGigena",
+   "credit": "Maserati Granturismo Mc Stradale by MarcosGigena",
+   "size": [
+    2.11,
+    1.378,
+    4.93
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.808,
+      0.343,
+      1.546
+     ],
+     "radius": 0.291,
+     "width": 0.257,
+     "nodes": [
+      "Object_23",
+      "Object_29"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.808,
+      0.343,
+      1.546
+     ],
+     "radius": 0.291,
+     "width": 0.259,
+     "nodes": [
+      "Object_24",
+      "Object_30"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.811,
+      0.362,
+      -1.398
+     ],
+     "radius": 0.307,
+     "width": 0.276,
+     "nodes": [
+      "Object_31"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.811,
+      0.362,
+      -1.398
+     ],
+     "radius": 0.308,
+     "width": 0.278,
+     "nodes": [
+      "Object_32"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.689,
+     0
+    ],
+    "halfExtents": [
+     1.055,
+     0.689,
+     2.465
+    ]
+   },
+   "glass": [
+    "Vidrio-Faros-Traseros",
+    "Vidrio-Luces-Delanteras",
+    "Vidrio-Opticas-Delanteras",
+    "Vidrio-Ventanas"
+   ],
+   "paint": []
+  },
+  {
+   "id": "maserati-maserati-mc20",
+   "maker": "maserati",
+   "make": "Maserati",
+   "model": "MC20",
+   "years": "2021",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/maserati/maserati-mc20.glb",
+   "lods": [
+    "models/vehicles/maserati/maserati-mc20.glb",
+    "models/vehicles/maserati/maserati-mc20.lod1.glb",
+    "models/vehicles/maserati/maserati-mc20.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "vecarz",
+   "credit": "Maserati MC20 2021 by vecarz - https://sketchfab.com/3d-models/maserati-mc20-2021-wwwvecarzcom-ee25c7254e0641e6b1cedbe68b4e329f",
+   "size": [
+    2.158,
+    1.219,
+    4.67
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.839,
+      0.347,
+      1.219
+     ],
+     "radius": 0.337,
+     "width": 0.283,
+     "nodes": [
+      ""
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.839,
+      0.345,
+      1.217
+     ],
+     "radius": 0.338,
+     "width": 0.283,
+     "nodes": [
+      ""
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.809,
+      0.372,
+      -1.493
+     ],
+     "radius": 0.372,
+     "width": 0.351,
+     "nodes": [
+      ""
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.809,
+      0.372,
+      -1.493
+     ],
+     "radius": 0.372,
+     "width": 0.352,
+     "nodes": [
+      ""
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.61,
+     0
+    ],
+    "halfExtents": [
+     1.079,
+     0.61,
+     2.335
+    ]
+   },
+   "glass": [
+    "r_glass",
+    "glass",
+    "toner",
+    "d_glass",
+    "d_glass_0",
+    "glass_hud"
+   ],
+   "paint": []
+  },
+  {
+   "id": "mclaren-mclaren-570s",
+   "maker": "mclaren",
+   "make": "McLaren",
+   "model": "570S",
+   "years": "",
+   "tint": "#d86a1a",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mclaren/mclaren-570s.glb",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-570s.glb",
+    "models/vehicles/mclaren/mclaren-570s.lod1.glb",
+    "models/vehicles/mclaren/mclaren-570s.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "sebastian33",
+   "credit": "McLaren 570s by sebastian33",
+   "size": [
+    2.096,
+    1.186,
+    4.53
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.593,
+     0
+    ],
+    "halfExtents": [
+     1.048,
+     0.593,
+     2.265
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "mclaren-mclaren-mp4-12c",
+   "maker": "mclaren",
+   "make": "McLaren",
+   "model": "MP4-12C",
+   "years": "",
+   "tint": "#b8bcc0",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mclaren/mclaren-mp4-12c.glb",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-mp4-12c.glb",
+    "models/vehicles/mclaren/mclaren-mp4-12c.lod1.glb",
+    "models/vehicles/mclaren/mclaren-mp4-12c.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "JacobCarson",
+   "credit": "McLaren MP4-12C by JacobCarson",
+   "size": [
+    2.087,
+    1.203,
+    4.51
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.602,
+     0
+    ],
+    "halfExtents": [
+     1.044,
+     0.602,
+     2.255
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "mclaren-mclaren-p1",
+   "maker": "mclaren",
+   "make": "McLaren",
+   "model": "P1",
+   "years": "",
+   "tint": "#c8ccce",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mclaren/mclaren-p1.glb",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-p1.glb",
+    "models/vehicles/mclaren/mclaren-p1.lod1.glb",
+    "models/vehicles/mclaren/mclaren-p1.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "subholax",
+   "credit": "McLaren P1 by subholax",
+   "size": [
+    2.154,
+    1.199,
+    4.59
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.6,
+     0
+    ],
+    "halfExtents": [
+     1.077,
+     0.6,
+     2.295
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "mclaren-mclaren-senna-2019",
+   "maker": "mclaren",
+   "make": "McLaren",
+   "model": "Senna",
+   "years": "2019",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mclaren/mclaren-senna-2019.glb",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-senna-2019.glb",
+    "models/vehicles/mclaren/mclaren-senna-2019.lod1.glb",
+    "models/vehicles/mclaren/mclaren-senna-2019.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "MdMahib",
+   "credit": "Mclaren Senna 2019 by MdMahib",
+   "size": [
+    2.158,
+    1.215,
+    4.74
+   ],
+   "wheels": [
+    {
+     "pos": "LF",
+     "center": [
+      -0.78,
+      0.34,
+      1.153
+     ],
+     "radius": 0.34,
+     "width": 0.324,
+     "nodes": [
+      "wheels_plastic_0",
+      "wheels_grey__3rd_env_11_spec__0",
+      "wheels_thread_0",
+      "wheels_sidewall_0",
+      "wheels_discbrake_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.607,
+     0
+    ],
+    "halfExtents": [
+     1.079,
+     0.607,
+     2.37
+    ]
+   },
+   "glass": [],
+   "paint": [
+    "underbody"
+   ]
+  },
+  {
+   "id": "mclaren-mclaren-speedtail",
+   "maker": "mclaren",
+   "make": "McLaren",
+   "model": "Speedtail",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mclaren/mclaren-speedtail.glb",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-speedtail.glb",
+    "models/vehicles/mclaren/mclaren-speedtail.lod1.glb",
+    "models/vehicles/mclaren/mclaren-speedtail.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "592818",
+   "credit": "Mclaren Speedtail by 592818",
+   "size": [
+    1.957,
+    1.196,
+    5.14
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.598,
+     0
+    ],
+    "halfExtents": [
+     0.978,
+     0.598,
+     2.57
+    ]
+   },
+   "glass": [],
+   "paint": [
+    "Paint2Mtl"
+   ]
+  },
+  {
+   "id": "mercedes-2012-mercedes-benz-sls-amg-roadster",
+   "maker": "mercedes",
+   "make": "Mercedes-Benz",
+   "model": "SLS AMG Roadster",
+   "years": "2012",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mercedes/2012-mercedes-benz-sls-amg-roadster.glb",
+   "lods": [
+    "models/vehicles/mercedes/2012-mercedes-benz-sls-amg-roadster.glb",
+    "models/vehicles/mercedes/2012-mercedes-benz-sls-amg-roadster.lod1.glb",
+    "models/vehicles/mercedes/2012-mercedes-benz-sls-amg-roadster.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "the_86_guy",
+   "credit": "2012 Mercedes Benz SLS AMG Roadster by the_86_guy",
+   "size": [
+    1.948,
+    1.271,
+    4.64
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.837,
+      0.335,
+      1.379
+     ],
+     "radius": 0.335,
+     "width": 0.271,
+     "nodes": [
+      "Mercedes Benz FL wheel_Rim_0",
+      "Mercedes Benz FL wheel_Diamond cut_0",
+      "Mercedes Benz FL wheel_Tread_0",
+      "Mercedes Benz FL wheel_Tire_0"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.837,
+      0.335,
+      1.379
+     ],
+     "radius": 0.335,
+     "width": 0.271,
+     "nodes": [
+      "Mercedes Benz FR wheel_Rim_0",
+      "Mercedes Benz FR wheel_Diamond cut_0",
+      "Mercedes Benz FR wheel_Tread_0",
+      "Mercedes Benz FR wheel_Tire_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.837,
+      0.335,
+      -1.31
+     ],
+     "radius": 0.335,
+     "width": 0.271,
+     "nodes": [
+      "Mercedes Benz RL wheel_Rim_0",
+      "Mercedes Benz RL wheel_Diamond cut_0",
+      "Mercedes Benz RL wheel_Tread_0",
+      "Mercedes Benz RL wheel_Tire_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.837,
+      0.335,
+      -1.31
+     ],
+     "radius": 0.335,
+     "width": 0.271,
+     "nodes": [
+      "Mercedes Benz RR wheel_Rim_0",
+      "Mercedes Benz RR wheel_Diamond cut_0",
+      "Mercedes Benz RR wheel_Tread_0",
+      "Mercedes Benz RR wheel_Tire_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.635,
+     0
+    ],
+    "halfExtents": [
+     0.974,
+     0.635,
+     2.32
+    ]
+   },
+   "glass": [
+    "light_glass",
+    "Glass"
+   ],
+   "paint": [
+    "Paint"
+   ]
+  },
+  {
+   "id": "mercedes-mercedes-amg-gt-black-series-2021",
+   "maker": "mercedes",
+   "make": "Mercedes-Benz",
+   "model": "AMG GT Black Series",
+   "years": "2021",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mercedes/mercedes-amg-gt-black-series-2021.glb",
+   "lods": [
+    "models/vehicles/mercedes/mercedes-amg-gt-black-series-2021.glb",
+    "models/vehicles/mercedes/mercedes-amg-gt-black-series-2021.lod1.glb",
+    "models/vehicles/mercedes/mercedes-amg-gt-black-series-2021.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "GY4N",
+   "credit": "Mercedes-AMG GT Black Series 2021 by GY4N",
+   "size": [
+    2.051,
+    1.294,
+    4.55
+   ],
+   "wheels": [
+    {
+     "pos": "LB",
+     "center": [
+      -0.837,
+      0.348,
+      -1.261
+     ],
+     "radius": 0.348,
+     "width": 0.304,
+     "nodes": [
+      "Object_7"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.811,
+      0.348,
+      1.346
+     ],
+     "radius": 0.337,
+     "width": 0.294,
+     "nodes": [
+      "Object_11"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.811,
+      0.348,
+      1.346
+     ],
+     "radius": 0.337,
+     "width": 0.294,
+     "nodes": [
+      "Object_25"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.837,
+      0.348,
+      -1.261
+     ],
+     "radius": 0.348,
+     "width": 0.304,
+     "nodes": [
+      "Object_46"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.647,
+     0
+    ],
+    "halfExtents": [
+     1.026,
+     0.647,
+     2.275
+    ]
+   },
+   "glass": [],
+   "paint": []
+  },
+  {
+   "id": "mercedes-mercedes-amg-project-one",
+   "maker": "mercedes",
+   "make": "Mercedes-Benz",
+   "model": "AMG Project One",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mercedes/mercedes-amg-project-one.glb",
+   "lods": [
+    "models/vehicles/mercedes/mercedes-amg-project-one.glb",
+    "models/vehicles/mercedes/mercedes-amg-project-one.lod1.glb",
+    "models/vehicles/mercedes/mercedes-amg-project-one.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "srush651",
+   "credit": "Mercedes Amg Project One by srush651",
+   "size": [
+    2.093,
+    1.22,
+    4.75
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.61,
+     0
+    ],
+    "halfExtents": [
+     1.047,
+     0.61,
+     2.375
+    ]
+   },
+   "glass": [
+    "window",
+    "window_0",
+    "window_1",
+    "window_b"
+   ],
+   "paint": [
+    "body_color"
+   ]
+  },
+  {
+   "id": "mercedes-mercedes-benz-300-sl-gullwing",
+   "maker": "mercedes",
+   "make": "Mercedes-Benz",
+   "model": "300 SL Gullwing",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mercedes/mercedes-benz-300-sl-gullwing.glb",
+   "lods": [
+    "models/vehicles/mercedes/mercedes-benz-300-sl-gullwing.glb",
+    "models/vehicles/mercedes/mercedes-benz-300-sl-gullwing.lod1.glb",
+    "models/vehicles/mercedes/mercedes-benz-300-sl-gullwing.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Lexyc16",
+   "credit": "Mercedes-Benz 300 SL Gullwing by Lexyc16",
+   "size": [
+    1.806,
+    1.265,
+    4.57
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.633,
+     0
+    ],
+    "halfExtents": [
+     0.903,
+     0.633,
+     2.285
+    ]
+   },
+   "glass": [
+    "Material",
+    "Material.003",
+    "Material.004"
+   ],
+   "paint": []
+  },
+  {
+   "id": "mercedes-mercedes-benz-slr-mclaren",
+   "maker": "mercedes",
+   "make": "Mercedes-Benz",
+   "model": "SLR McLaren",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/mercedes/mercedes-benz-slr-mclaren.glb",
+   "lods": [
+    "models/vehicles/mercedes/mercedes-benz-slr-mclaren.glb",
+    "models/vehicles/mercedes/mercedes-benz-slr-mclaren.lod1.glb",
+    "models/vehicles/mercedes/mercedes-benz-slr-mclaren.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "IPfuentes",
+   "credit": "Mercedes Benz SLR Mclaren 3D model by IPfuentes",
+   "size": [
+    1.967,
+    1.303,
+    4.66
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.652,
+     0
+    ],
+    "halfExtents": [
+     0.984,
+     0.652,
+     2.33
+    ]
+   },
+   "glass": [
+    "back_lights",
+    "back_lights_mb.001",
+    "back_lights.002",
+    "back_lights_mb",
+    "glass",
+    "glass_lights.001",
+    "glass_lights.002"
+   ],
+   "paint": []
+  },
+  {
+   "id": "porsche-2005-porsche-carrera-gt",
+   "maker": "porsche",
+   "make": "Porsche",
+   "model": "Carrera GT",
+   "years": "2005",
+   "tint": "#c4c7ca",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/porsche/2005-porsche-carrera-gt.glb",
+   "lods": [
+    "models/vehicles/porsche/2005-porsche-carrera-gt.glb",
+    "models/vehicles/porsche/2005-porsche-carrera-gt.lod1.glb",
+    "models/vehicles/porsche/2005-porsche-carrera-gt.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "koyd",
+   "credit": "2005 Porsche Carrera GT by koyd",
+   "size": [
+    1.982,
+    1.129,
+    4.61
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.564,
+     0
+    ],
+    "halfExtents": [
+     0.991,
+     0.564,
+     2.305
+    ]
+   },
+   "glass": [
+    "Union14Mtl",
+    "Union20Mtl"
+   ],
+   "paint": []
+  },
+  {
+   "id": "porsche-2018-porsche-911-gt3-rs-weissach",
+   "maker": "porsche",
+   "make": "Porsche",
+   "model": "911 GT3 RS Weissach",
+   "years": "2018",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/porsche/2018-porsche-911-gt3-rs-weissach.glb",
+   "lods": [
+    "models/vehicles/porsche/2018-porsche-911-gt3-rs-weissach.glb",
+    "models/vehicles/porsche/2018-porsche-911-gt3-rs-weissach.lod1.glb",
+    "models/vehicles/porsche/2018-porsche-911-gt3-rs-weissach.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "890244234",
+   "credit": "2018 Porsche 911 GT3 RS Weissach\u2122 by 890244234",
+   "size": [
+    1.979,
+    1.294,
+    4.55
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.647,
+     0
+    ],
+    "halfExtents": [
+     0.99,
+     0.647,
+     2.275
+    ]
+   },
+   "glass": [
+    "auto_21",
+    "auto_23",
+    "auto_22",
+    "auto_14",
+    "Translucent_Glass_Gray_2"
+   ],
+   "paint": []
+  },
+  {
+   "id": "porsche-2020-porsche-taycan",
+   "maker": "porsche",
+   "make": "Porsche",
+   "model": "Taycan",
+   "years": "2020",
+   "tint": "#e8e6e0",
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/porsche/2020-porsche-taycan.glb",
+   "lods": [
+    "models/vehicles/porsche/2020-porsche-taycan.glb",
+    "models/vehicles/porsche/2020-porsche-taycan.lod1.glb",
+    "models/vehicles/porsche/2020-porsche-taycan.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "martin002",
+   "credit": "2020 Porsche Taycan by martin002",
+   "size": [
+    2.144,
+    1.412,
+    4.96
+   ],
+   "wheels": [],
+   "collision": {
+    "center": [
+     0,
+     0.706,
+     0
+    ],
+    "halfExtents": [
+     1.072,
+     0.706,
+     2.48
+    ]
+   },
+   "glass": [
+    "BlueGlass",
+    "Glass",
+    "GlassMatRedLights",
+    "GlassRedLights",
+    "GlassWinds"
+   ],
+   "paint": []
+  },
+  {
+   "id": "porsche-porsche-718-cayman-gt4-rs",
+   "maker": "porsche",
+   "make": "Porsche",
+   "model": "718 Cayman GT4 RS",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/porsche/porsche-718-cayman-gt4-rs.glb",
+   "lods": [
+    "models/vehicles/porsche/porsche-718-cayman-gt4-rs.glb",
+    "models/vehicles/porsche/porsche-718-cayman-gt4-rs.lod1.glb",
+    "models/vehicles/porsche/porsche-718-cayman-gt4-rs.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Khetog",
+   "credit": "Porsche 718 Cayman GT4 RS by Khetog",
+   "size": [
+    1.854,
+    1.168,
+    4.44
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.805,
+      0.288,
+      1.064
+     ],
+     "radius": 0.288,
+     "width": 0.218,
+     "nodes": [
+      "Cylinder090_Material #3_0",
+      "Cylinder091__0",
+      "Object075_Material #51_0"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.805,
+      0.288,
+      -1.357
+     ],
+     "radius": 0.288,
+     "width": 0.218,
+     "nodes": [
+      "Cylinder099_Material #3_0",
+      "Cylinder100__0",
+      "Object078_Material #51_0"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.78,
+      0.288,
+      1.064
+     ],
+     "radius": 0.288,
+     "width": 0.218,
+     "nodes": [
+      "Cylinder108_Material #3_0",
+      "Cylinder109__0",
+      "Object081_Material #51_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.78,
+      0.288,
+      -1.357
+     ],
+     "radius": 0.288,
+     "width": 0.218,
+     "nodes": [
+      "Cylinder117_Material #3_0",
+      "Cylinder118__0",
+      "Object084_Material #51_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.584,
+     0
+    ],
+    "halfExtents": [
+     0.927,
+     0.584,
+     2.22
+    ]
+   },
+   "glass": [
+    "Material_136",
+    "windows"
+   ],
+   "paint": [
+    "pink_car_paint",
+    "black_car_paint"
+   ]
+  },
+  {
+   "id": "porsche-porsche-911-993-rwb-gt2-rauh-welt",
+   "maker": "porsche",
+   "make": "Porsche",
+   "model": "911 (993) RWB GT2",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/porsche/porsche-911-993-rwb-gt2-rauh-welt.glb",
+   "lods": [
+    "models/vehicles/porsche/porsche-911-993-rwb-gt2-rauh-welt.glb",
+    "models/vehicles/porsche/porsche-911-993-rwb-gt2-rauh-welt.lod1.glb",
+    "models/vehicles/porsche/porsche-911-993-rwb-gt2-rauh-welt.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Hyena-Kerfuffle",
+   "credit": "Porsche 911 993 RWB GT2 (RAUH_Welt) by Hyena-Kerfuffle",
+   "size": [
+    1.841,
+    1.23,
+    4.25
+   ],
+   "wheels": [
+    {
+     "pos": "RB",
+     "center": [
+      0.75,
+      0.28,
+      -0.803
+     ],
+     "radius": 0.28,
+     "width": 0.288,
+     "nodes": [
+      "xRim2_Physical_0"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.724,
+      0.28,
+      1.238
+     ],
+     "radius": 0.28,
+     "width": 0.288,
+     "nodes": [
+      "xRim3_Physical_0"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.75,
+      0.28,
+      -0.803
+     ],
+     "radius": 0.28,
+     "width": 0.288,
+     "nodes": [
+      "xRim_Physical_0"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.724,
+      0.282,
+      1.238
+     ],
+     "radius": 0.28,
+     "width": 0.288,
+     "nodes": [
+      "xRim1_Physical_0"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.615,
+     0
+    ],
+    "halfExtents": [
+     0.921,
+     0.615,
+     2.125
+    ]
+   },
+   "glass": [
+    "glass"
+   ],
+   "paint": []
+  },
+  {
+   "id": "porsche-porsche-911-turbo-s-2020",
+   "maker": "porsche",
+   "make": "Porsche",
+   "model": "911 Turbo S",
+   "years": "2020",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/porsche/porsche-911-turbo-s-2020.glb",
+   "lods": [
+    "models/vehicles/porsche/porsche-911-turbo-s-2020.glb",
+    "models/vehicles/porsche/porsche-911-turbo-s-2020.lod1.glb",
+    "models/vehicles/porsche/porsche-911-turbo-s-2020.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "zh.200.c",
+   "credit": "Porsche 911 Turbo S 2020 by zh.200.c",
+   "size": [
+    2.038,
+    1.269,
+    4.54
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.754,
+      0.358,
+      1.231
+     ],
+     "radius": 0.357,
+     "width": 0.358,
+     "nodes": [
+      "Object_154",
+      "Object_162",
+      "Object_167",
+      "Object_168",
+      "Object_182"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.739,
+      0.358,
+      1.231
+     ],
+     "radius": 0.357,
+     "width": 0.352,
+     "nodes": [
+      "Object_156",
+      "Object_208",
+      "Object_213",
+      "Object_214",
+      "Object_223"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.781,
+      0.348,
+      -1.214
+     ],
+     "radius": 0.348,
+     "width": 0.343,
+     "nodes": [
+      "Object_184",
+      "Object_189",
+      "Object_190",
+      "Object_199"
+     ]
+    },
+    {
+     "pos": "LB",
+     "center": [
+      -0.77,
+      0.348,
+      -1.214
+     ],
+     "radius": 0.348,
+     "width": 0.343,
+     "nodes": [
+      "Object_230",
+      "Object_233",
+      "Object_234",
+      "Object_243"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.635,
+     0
+    ],
+    "halfExtents": [
+     1.019,
+     0.635,
+     2.27
+    ]
+   },
+   "glass": [
+    "Material.013",
+    "Material.019",
+    "Material.026",
+    "Material.022"
+   ],
+   "paint": []
+  },
+  {
+   "id": "porsche-porsche-918-spyder",
+   "maker": "porsche",
+   "make": "Porsche",
+   "model": "918 Spyder",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/porsche/porsche-918-spyder.glb",
+   "lods": [
+    "models/vehicles/porsche/porsche-918-spyder.glb",
+    "models/vehicles/porsche/porsche-918-spyder.lod1.glb",
+    "models/vehicles/porsche/porsche-918-spyder.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "srush651",
+   "credit": "Porsche 918 Spyder by srush651",
+   "size": [
+    2.054,
+    1.179,
+    4.64
+   ],
+   "wheels": [
+    {
+     "pos": "RF",
+     "center": [
+      0.831,
+      0.349,
+      1.275
+     ],
+     "radius": 0.349,
+     "width": 0.27,
+     "nodes": [
+      "Object_140",
+      "Object_142"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.59,
+     0
+    ],
+    "halfExtents": [
+     1.027,
+     0.59,
+     2.32
+    ]
+   },
+   "glass": [
+    "edge_color000255",
+    "Color_L05",
+    "Window_Glass",
+    "Translucent_Glass_Gray",
+    "edge_color1281281280",
+    "Inner_Glass",
+    "Translucent_Glass_Gray_2",
+    "edge_color363731255",
+    "edge_color13823247255",
+    "Glass_Light",
+    "Translucent_Glass_Gray_1",
+    "Glass",
+    "INT_gauge_Glass",
+    "INT_touch_Glass",
+    "edge_color272727255",
+    "edge_color196196196255",
+    "edge_color414141255"
+   ],
+   "paint": [
+    "EXT_Car_Paint",
+    "Carpaint2M8"
+   ]
+  },
+  {
+   "id": "porsche-porsche-959",
+   "maker": "porsche",
+   "make": "Porsche",
+   "model": "959",
+   "years": "",
+   "tint": null,
+   "status": "ready",
+   "qa": "",
+   "file": "models/vehicles/porsche/porsche-959.glb",
+   "lods": [
+    "models/vehicles/porsche/porsche-959.glb",
+    "models/vehicles/porsche/porsche-959.lod1.glb",
+    "models/vehicles/porsche/porsche-959.lod2.glb"
+   ],
+   "license": "CC BY 4.0",
+   "author": "Alexios_Apokaukos",
+   "credit": "Porsche 959 by Alexios_Apokaukos",
+   "size": [
+    1.856,
+    1.282,
+    4.26
+   ],
+   "wheels": [
+    {
+     "pos": "LB",
+     "center": [
+      -0.773,
+      0.32,
+      -1.064
+     ],
+     "radius": 0.32,
+     "width": 0.287,
+     "nodes": [
+      "Object_20",
+      "Object_21",
+      "Object_22",
+      "Object_25"
+     ]
+    },
+    {
+     "pos": "RF",
+     "center": [
+      0.76,
+      0.32,
+      1.211
+     ],
+     "radius": 0.32,
+     "width": 0.256,
+     "nodes": [
+      "Object_32",
+      "Object_33",
+      "Object_34",
+      "Object_35",
+      "Object_37"
+     ]
+    },
+    {
+     "pos": "LF",
+     "center": [
+      -0.76,
+      0.32,
+      1.211
+     ],
+     "radius": 0.32,
+     "width": 0.256,
+     "nodes": [
+      "Object_44",
+      "Object_45",
+      "Object_46",
+      "Object_49"
+     ]
+    },
+    {
+     "pos": "RB",
+     "center": [
+      0.773,
+      0.32,
+      -1.064
+     ],
+     "radius": 0.32,
+     "width": 0.287,
+     "nodes": [
+      "Object_55",
+      "Object_56",
+      "Object_57",
+      "Object_58",
+      "Object_61"
+     ]
+    }
+   ],
+   "collision": {
+    "center": [
+     0,
+     0.641,
+     0
+    ],
+    "halfExtents": [
+     0.928,
+     0.641,
+     2.13
+    ]
+   },
+   "glass": [
+    "headlights",
+    "window"
+   ],
+   "paint": [
+    "body"
+   ]
+  }
+ ]
+}

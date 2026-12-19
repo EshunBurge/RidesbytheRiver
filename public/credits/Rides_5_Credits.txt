@@ -1,0 +1,41 @@
+Rides by the River | Additional models
+Keep the credits and license links. Files supplied unchanged from the listed repositories. Credits reflect source metadata, not independent rights verification. The Revuelto is marked noncommercial. For Three.js use GLTFLoader with MeshoptDecoder for files requiring EXT_meshopt_compression.
+
+BMW_M4_CSL.glb
+BMW m4 CSL 2023
+Black Snow (https://sketchfab.com/BlackSnow02)
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/bmw-m4-csl-2023-26d05968e63b4fc28205cbb9abb0ea41
+https://raw.githubusercontent.com/rudarsharma382-cell/Bmw-m4-csl/HEAD/assets/bmw_m4_csl_2023.glb
+Required extensions: []
+
+Aston_Martin_One_77.glb
+2010 Aston Martin One-77
+DisneyCars (https://sketchfab.com/supercarmodels)
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/2010-aston-martin-one-77-f67f0d87fa654033b4cd28bd270d1f6c
+https://raw.githubusercontent.com/Buisness93/site/HEAD/uploads/2010_aston_martin_one-77.glb
+Required extensions: ['EXT_meshopt_compression', 'EXT_texture_webp', 'KHR_mesh_quantization']
+
+Maserati_MC20.glb
+Maserati MC20 2021 by vecarz - https://sketchfab.com/3d-models/maserati-mc20-2021-wwwvecarzcom-ee25c7254e0641e6b1cedbe68b4e329f
+License: CC Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized (wheels separated, simplified, textures compressed) for the game.
+
+https://raw.githubusercontent.com/cubercaat/yoldosh-ai/HEAD/simulator/public/models/vehicles/mc20/mc20.glb
+Required extensions: ['KHR_mesh_quantization', 'EXT_meshopt_compression']
+
+Bugatti_Divo.glb
+Bugati Divo
+Jonrss (https://sketchfab.com/huy14320000006)
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/bugati-divo-dca375fefc65461d8a383172b235d0a9
+https://raw.githubusercontent.com/GameREX1/Turbo_City/HEAD/bugati_divo.glb
+Required extensions: []
+
+Lamborghini_Revuelto.glb
+Lamborghini Revuelto
+Outlaw Games™ (https://sketchfab.com/Outlaw_Games)
+CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+https://sketchfab.com/3d-models/lamborghini-revuelto-4258ff5b559c45f2a470344f0e04c8cd
+https://raw.githubusercontent.com/Buisness93/site/HEAD/uploads/lamborghini_revuelto.glb
+Required extensions: ['EXT_meshopt_compression', 'EXT_texture_webp', 'KHR_mesh_quantization']

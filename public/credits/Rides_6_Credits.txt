@@ -1,0 +1,75 @@
+Rides by the River | Additional cars | Part 6
+
+Unmodified GLB files from Objaverse. License labels and uploader names from archived Sketchfab metadata. Keep credits and verify rights before publishing. Files imported into Blender for geometry checks. Appearance, scale and driving rigs need separate testing.
+
+ferrari_458_italia.glb
+ferrari 458 italia by Antonis_zks | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/9fc3bebac5ee4ad1a7fb1d743e0db7d3
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-011/9fc3bebac5ee4ad1a7fb1d743e0db7d3.glb
+Meshes 44 | Embedded images 0 | Extensions []
+
+McLaren_MP4_12C.glb
+McLaren MP4-12C by JacobCarson | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/af95c87b69314f37833ba4a9659c2deb
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-017/af95c87b69314f37833ba4a9659c2deb.glb
+Meshes 24 | Embedded images 0 | Extensions []
+
+2019_Chevrolet_Corvette_C8_Stingray.glb
+2019 Chevrolet Corvette C8 Stingray by 592818 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/e9406c1c582f47299d0729c385ff332f
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-039/e9406c1c582f47299d0729c385ff332f.glb
+Meshes 119 | Embedded images 24 | Extensions []
+
+1980_Audi_Ur_Quattro.glb
+1980 Audi Ur Quattro by RDoman | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/b9ccdd8ddc154ee99ab153794042fd07
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-041/b9ccdd8ddc154ee99ab153794042fd07.glb
+Meshes 18 | Embedded images 56 | Extensions []
+
+Porsche_718_Cayman_GT4_RS.glb
+Porsche 718 Cayman GT4 RS by Khetog | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/a71b6d54f71f43e28c019cdb42be55b9
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-048/a71b6d54f71f43e28c019cdb42be55b9.glb
+Meshes 85 | Embedded images 4 | Extensions []
+
+BMW_M3_E92.glb
+BMW M3 E92 by David_Holiday | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/5d5d35f670b9460bbd7fbd725f0bd114
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-052/5d5d35f670b9460bbd7fbd725f0bd114.glb
+Meshes 87 | Embedded images 16 | Extensions []
+
+Aston_Martin_DB5.glb
+Aston Martin DB5 by AngryBearr | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/bf1fe23e1578417ab11db67dc89fbe32
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/bf1fe23e1578417ab11db67dc89fbe32.glb
+Meshes 21 | Embedded images 12 | Extensions []
+
+Aston_Martin_V8_Vantage_Obj.glb
+Aston Martin V8 Vantage Obj by Sxi.Sai | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/66d90db234e141609d8fb14da63160e4
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-067/66d90db234e141609d8fb14da63160e4.glb
+Meshes 17 | Embedded images 4 | Extensions []
+
+2017_Aston_Martin_DB11_5_2L_Twin_Turbo_V12.glb
+2017 Aston Martin DB11 [5.2L Twin-Turbo V12] by Hari31 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/936854ba7dde46f09a47d355d433808c
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-074/936854ba7dde46f09a47d355d433808c.glb
+Meshes 164 | Embedded images 20 | Extensions []
+
+Lamborghini_Diablo_SV_1998.glb
+Lamborghini Diablo SV 1998 by Samantha_Smith | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/ebbd0d5fab0f4d088a8af10b4b94ac54
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-087/ebbd0d5fab0f4d088a8af10b4b94ac54.glb
+Meshes 16 | Embedded images 39 | Extensions []
+
+McLaren_570s.glb
+McLaren 570s by sebastian33 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/6b49b629d1b64b3ca85f15b89679d383
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-095/6b49b629d1b64b3ca85f15b89679d383.glb
+Meshes 1 | Embedded images 0 | Extensions []
+
+Maserati_Boomerang.glb
+Maserati Boomerang by RodrigoS3D | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/e8c5e6c126b743a4bebf4eb9173369b0
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-109/e8c5e6c126b743a4bebf4eb9173369b0.glb
+Meshes 25 | Embedded images 0 | Extensions []

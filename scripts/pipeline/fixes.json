@@ -1,0 +1,14 @@
+{
+ "lamborghini-lamborghini-aventador-svj": {
+  "yaw": 0
+ },
+ "porsche-porsche-718-cayman-gt4-rs": {
+  "yaw": 90
+ },
+ "bugatti-bugatti-chiron-super-sport-sim-th-nh-t": {
+  "drop": [
+   "^Object_84 "
+  ],
+  "keepWithin": "^Object_42 "
+ }
+}

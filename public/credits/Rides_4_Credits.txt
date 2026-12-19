@@ -1,0 +1,52 @@
+Rides by the River | Part 4
+Unmodified GLBs from Objaverse. License labels from archive metadata. Verify original rights and version before publication. Keep creator credits.
+Geometry and embedded resources checked structurally. No driving rigs or visual quality tests. Model names are creator descriptions.
+Part 3 includes the AMG Project One concept. Part 4 contains alternatives only. Exact trims unverified. Audi R8 creator marks it unfinished.
+
+2021_Bmw_M5cs.glb
+2021 Bmw M5cs by RADMATTER12 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/238f73474e984021ad598f483f197c1f
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-105/238f73474e984021ad598f483f197c1f.glb
+Meshes 56 | Embedded images 0 | Extensions []
+
+BMW_M8_2018.glb
+BMW M8 2018 by SergioRafaelH | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/e59dfecc00b349a0a4c55f448fc1164c
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-054/e59dfecc00b349a0a4c55f448fc1164c.glb
+Meshes 20 | Embedded images 36 | Extensions []
+
+Bentley_Continental_Gt_Fbx_1660153459.glb
+Bentley Continental Gt Fbx 1660153459 by Sxi.Sai | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/44bda6a76072426697b986ad7f43d6f8
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-137/44bda6a76072426697b986ad7f43d6f8.glb
+Meshes 190 | Embedded images 14 | Extensions []
+
+Aston_Martin_DBS.glb
+Aston Martin DBS by AlexanderChen394 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/0e75a0df3a284feb9fbc143febc0aec4
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-089/0e75a0df3a284feb9fbc143febc0aec4.glb
+Meshes 5 | Embedded images 0 | Extensions []
+
+Audi_RS6_Avant.glb
+Audi RS6 Avant by mexiflush | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/5cd2957f114742729290f1f499d2f60d
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-034/5cd2957f114742729290f1f499d2f60d.glb
+Meshes 151 | Embedded images 10 | Extensions ['KHR_materials_pbrSpecularGlossiness']
+
+Maserati_Granturismo_Mc_Stradale.glb
+Maserati Granturismo Mc Stradale by MarcosGigena | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/c4aa1cf6461048e3b75a77ff027f90c6
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-009/c4aa1cf6461048e3b75a77ff027f90c6.glb
+Meshes 56 | Embedded images 6 | Extensions []
+
+Audi_e_Tron_GT_made_with_Blender.glb
+Audi e-Tron GT - made with Blender by gbarzu | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/a48a8c4ac4474c47b8ddf5bba754db40
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-083/a48a8c4ac4474c47b8ddf5bba754db40.glb
+Meshes 127 | Embedded images 5 | Extensions []
+
+Audi_R8_V10_TFSI_2016.glb
+Audi R8 V10 TFSI 2016 by arthurlondais | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/d9210cbde65543b2b67b708ad5d7218f
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-008/d9210cbde65543b2b67b708ad5d7218f.glb
+Meshes 236 | Embedded images 0 | Extensions []

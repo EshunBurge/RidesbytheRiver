@@ -1,0 +1,58 @@
+Rides by the River | Part 1
+Unmodified GLBs from Objaverse. License labels from archive metadata. Verify original rights and version before publication. Keep creator credits.
+Geometry and embedded resources checked structurally. No driving rigs or visual quality tests. Model names are creator descriptions.
+911 Turbo S lacks interior. GT3 RS is the 2018 Weissach version. SF90 trim unconfirmed. SLS is a Roadster.
+
+2018_Audi_TT_RS.glb
+2018 Audi TT RS by sinnik | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/d00ae4bc719249bb9bd1e2fc06853bec
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-012/d00ae4bc719249bb9bd1e2fc06853bec.glb
+Meshes 138 | Embedded images 0 | Extensions []
+
+Mercedes_Benz_SLR_Mclaren_3D_model.glb
+Mercedes Benz SLR Mclaren 3D model by IPfuentes | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/378c7f3227a24ebe9859b4f9b936b2ef
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-125/378c7f3227a24ebe9859b4f9b936b2ef.glb
+Meshes 78 | Embedded images 3 | Extensions []
+
+Lamborghini_Huracan_STO_2020.glb
+Lamborghini Huracan STO 2020 by Raakesh.Madan | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/1d10481ff96246d4b67242bddd394d43
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-155/1d10481ff96246d4b67242bddd394d43.glb
+Meshes 40 | Embedded images 27 | Extensions []
+
+Ferrari_laferrari.glb
+Ferrari-laferrari by lukas.ohmer | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/f5913fc8cafa41ca83234d1d13b55867
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-007/f5913fc8cafa41ca83234d1d13b55867.glb
+Meshes 51 | Embedded images 0 | Extensions []
+
+Mclaren_Senna_2019.glb
+Mclaren Senna 2019 by MdMahib | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/350c13c0d6324acb8fdc354ef527c6ae
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-015/350c13c0d6324acb8fdc354ef527c6ae.glb
+Meshes 127 | Embedded images 28 | Extensions []
+
+BMW_i8.glb
+BMW i8 by zaxo | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/fdf7c77dd9d54686ad431b14394a4837
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-003/fdf7c77dd9d54686ad431b14394a4837.glb
+Meshes 204 | Embedded images 0 | Extensions []
+
+McLaren_P1.glb
+McLaren P1 by subholax | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/f3c3e3298033428892ee5c761c7e2ca5
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-010/f3c3e3298033428892ee5c761c7e2ca5.glb
+Meshes 24 | Embedded images 0 | Extensions []
+
+Lamborghini_Aventador_SVJ_SDC_FREE.glb
+Lamborghini Aventador SVJ SDC ( FREE ) by 3Duae | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/784e4656aca649cca55d6b18740a19b2
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-012/784e4656aca649cca55d6b18740a19b2.glb
+Meshes 62 | Embedded images 1 | Extensions []
+
+Porsche_911_Turbo_S_2020.glb
+Porsche 911 Turbo S 2020 by zh.200.c | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/68d8ef218d7e42adbd4425dc43629705
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-023/68d8ef218d7e42adbd4425dc43629705.glb
+Meshes 148 | Embedded images 1 | Extensions []

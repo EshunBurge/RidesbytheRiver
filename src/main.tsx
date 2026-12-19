@@ -1,0 +1,10 @@
+import { createRoot } from 'react-dom/client'
+import '@fontsource/bodoni-moda/400.css'
+import '@fontsource/bodoni-moda/500.css'
+import '@fontsource/manrope/400.css'
+import '@fontsource/manrope/500.css'
+import '@fontsource/manrope/600.css'
+import '@fontsource/ibm-plex-mono/400.css'
+import App from './App'
+import './ui/ui.css'
+createRoot(document.getElementById('root')!).render(<App />)

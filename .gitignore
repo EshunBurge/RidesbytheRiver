@@ -1,0 +1,9 @@
+node_modules
+dist
+_import
+vehicles-src
+data-src/tampa_osm.json
+scripts/out
+*.tar.gz
+testwrite*.txt
+.DS_Store

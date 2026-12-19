@@ -1,0 +1,75 @@
+Rides by the River | Additional cars | Part 7
+
+Unmodified GLB files from Objaverse. License labels and uploader names from archived Sketchfab metadata. Keep credits and verify rights before publishing. Files imported into Blender for geometry checks. Appearance, scale and driving rigs need separate testing.
+
+2020_Porsche_Taycan.glb
+2020 Porsche Taycan by martin002 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/875072396ef541e3b106152e6dea6978
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-014/875072396ef541e3b106152e6dea6978.glb
+Meshes 56 | Embedded images 0 | Extensions []
+
+Ferrari_Enzo.glb
+Ferrari Enzo by Carlos.Maciel | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/96c16ea6d7704ad397a8f02bf0250bff
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-029/96c16ea6d7704ad397a8f02bf0250bff.glb
+Meshes 141 | Embedded images 6 | Extensions []
+
+Porsche_911_993_RWB_GT2_RAUH_Welt.glb
+Porsche 911 993 RWB GT2 (RAUH_Welt) by Hyena-Kerfuffle | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/d2134da7512c4a4ea3acb5efc038939c
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-040/d2134da7512c4a4ea3acb5efc038939c.glb
+Meshes 112 | Embedded images 28 | Extensions []
+
+Mercedes_Benz_300_SL_Gullwing.glb
+Mercedes-Benz 300 SL Gullwing by Lexyc16 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/505241c829c540a4921533000736904e
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-042/505241c829c540a4921533000736904e.glb
+Meshes 17 | Embedded images 3 | Extensions []
+
+1964_Ferrari_250_GTO.glb
+1964 Ferrari 250 GTO by dagtholander | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/849c88c65911496d92363dc2980f6f4e
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-050/849c88c65911496d92363dc2980f6f4e.glb
+Meshes 7 | Embedded images 12 | Extensions []
+
+Chevy_Corvette_C7.glb
+Chevy Corvette C7 by David_Holiday | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/7ce5334103864398a0cceccadacfeddc
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/7ce5334103864398a0cceccadacfeddc.glb
+Meshes 80 | Embedded images 12 | Extensions []
+
+Lamborghini_Miura.glb
+Lamborghini Miura by jpo1703 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/b66505649b6944bba4e5b4f04d748eb7
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-060/b66505649b6944bba4e5b4f04d748eb7.glb
+Meshes 16 | Embedded images 0 | Extensions []
+
+Free_Lamborghini_Gallardo_2004.glb
+Free Lamborghini Gallardo 2004 by Desiccated_Lemon | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/e6a7d7e98f4c46ca841eb930184b0f09
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-071/e6a7d7e98f4c46ca841eb930184b0f09.glb
+Meshes 43 | Embedded images 36 | Extensions []
+
+2020_Lamborghini_Sian_FKP37_Texture_Reupload.glb
+2020 Lamborghini Sian FKP37 [Texture Reupload] by Hari31 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/f59fafa2f66841988cd35a089c3067ca
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-077/f59fafa2f66841988cd35a089c3067ca.glb
+Meshes 136 | Embedded images 39 | Extensions []
+
+Ferrari_Testarossa.glb
+Ferrari Testarossa by Lexyc16 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/82b38bec977044be82822ce598abafc6
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-095/82b38bec977044be82822ce598abafc6.glb
+Meshes 29 | Embedded images 3 | Extensions []
+
+FREE_Lamborghini_Centenario_LP_770.glb
+( FREE ) Lamborghini Centenario LP-770 by 3Duae | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/f70732dbd53c4c9daef0b9904d51dd5a
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-108/f70732dbd53c4c9daef0b9904d51dd5a.glb
+Meshes 37 | Embedded images 3 | Extensions []
+
+Porsche_959.glb
+Porsche 959 by Alexios_Apokaukos | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/0530aa8fa4b74427a71c961a5bdd7087
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-117/0530aa8fa4b74427a71c961a5bdd7087.glb
+Meshes 50 | Embedded images 35 | Extensions []

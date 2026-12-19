@@ -1,0 +1,4617 @@
+{
+ "makers": [
+  {
+   "id": "porsche",
+   "name": "Porsche"
+  },
+  {
+   "id": "ferrari",
+   "name": "Ferrari"
+  },
+  {
+   "id": "mercedes",
+   "name": "Mercedes-Benz"
+  },
+  {
+   "id": "maserati",
+   "name": "Maserati"
+  },
+  {
+   "id": "corvette",
+   "name": "Chevrolet Corvette"
+  },
+  {
+   "id": "lamborghini",
+   "name": "Lamborghini"
+  },
+  {
+   "id": "mclaren",
+   "name": "McLaren"
+  },
+  {
+   "id": "aston-martin",
+   "name": "Aston Martin"
+  },
+  {
+   "id": "bugatti",
+   "name": "Bugatti"
+  },
+  {
+   "id": "bmw",
+   "name": "BMW"
+  },
+  {
+   "id": "audi",
+   "name": "Audi"
+  },
+  {
+   "id": "bentley",
+   "name": "Bentley"
+  }
+ ],
+ "vehicles": [
+  {
+   "id": "aston-martin-2017-aston-martin-db11-5-2l-twin-turbo-v12",
+   "maker": "aston-martin",
+   "slug": "2017-aston-martin-db11-5-2l-twin-turbo-v12",
+   "file": "models/vehicles/aston-martin/2017-aston-martin-db11-5-2l-twin-turbo-v12.glb",
+   "sourceFile": "2017_Aston_Martin_DB11_5_2L_Twin_Turbo_V12.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 14430044,
+   "license": "CC BY",
+   "credit": "2017 Aston Martin DB11 [5.2L Twin-Turbo V12] by Hari31 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/936854ba7dde46f09a47d355d433808c\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-074/936854ba7dde46f09a47d355d433808c.glb\nMeshes 164 | Embedded images 20 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/aston-martin/2017-aston-martin-db11-5-2l-twin-turbo-v12.glb",
+    "models/vehicles/aston-martin/2017-aston-martin-db11-5-2l-twin-turbo-v12.lod1.glb",
+    "models/vehicles/aston-martin/2017-aston-martin-db11-5-2l-twin-turbo-v12.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.147,
+     1.223,
+     4.74
+    ],
+    "yawDeg": 180,
+    "frontMethod": "names",
+    "wheels": [
+     {
+      "pos": "RB",
+      "center": [
+       0.845,
+       0.327,
+       -1.374
+      ],
+      "radius": 0.327,
+      "width": 0.251,
+      "nodes": [
+       "Rear Left Wheel_Painted Black_0",
+       "Rear Left Wheel_Rim White_0",
+       "Rear Left Wheel_Tire Treads_0",
+       "Rear Left Wheel_Tire Sidewall_0",
+       "Rear Left Wheel_Brake Disc_0"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.832,
+       0.327,
+       1.417
+      ],
+      "radius": 0.327,
+      "width": 0.247,
+      "nodes": [
+       "Front Left Wheel_Painted Black_0",
+       "Front Left Wheel_Rim White_0",
+       "Front Left Wheel_Tire Treads_0",
+       "Front Left Wheel_Tire Sidewall_0",
+       "Front Left Wheel_Brake Disc_0"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.832,
+       0.327,
+       1.417
+      ],
+      "radius": 0.327,
+      "width": 0.247,
+      "nodes": [
+       "Front Right Wheel_Painted Black_0",
+       "Front Right Wheel_Rim White_0",
+       "Front Right Wheel_Tire Treads_0",
+       "Front Right Wheel_Tire Sidewall_0",
+       "Front Right Wheel_Brake Disc_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.845,
+       0.327,
+       -1.374
+      ],
+      "radius": 0.327,
+      "width": 0.251,
+      "nodes": [
+       "Rear Right Wheel_Painted Black_0",
+       "Rear Right Wheel_Rim White_0",
+       "Rear Right Wheel_Tire Treads_0",
+       "Rear Right Wheel_Tire Sidewall_0",
+       "Rear Right Wheel_Brake Disc_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.612,
+      0
+     ],
+     "halfExtents": [
+      1.073,
+      0.612,
+      2.37
+     ]
+    },
+    "glass": [
+     "Lights_Glass",
+     "Glass"
+    ],
+    "paint": [
+     "Painted_Black",
+     "Body_Color"
+    ],
+    "warnings": []
+   }
+  },
+  {
+   "id": "aston-martin-aston-martin-db5",
+   "maker": "aston-martin",
+   "slug": "aston-martin-db5",
+   "file": "models/vehicles/aston-martin/aston-martin-db5.glb",
+   "sourceFile": "Aston_Martin_DB5.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 5436000,
+   "license": "CC BY",
+   "credit": "Aston Martin DB5 by AngryBearr | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/bf1fe23e1578417ab11db67dc89fbe32\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/bf1fe23e1578417ab11db67dc89fbe32.glb\nMeshes 21 | Embedded images 12 | Extensions []",
+   "status": "review",
+   "qa": "stray wheel node under car",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-db5.glb",
+    "models/vehicles/aston-martin/aston-martin-db5.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-db5.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.726,
+     1.607,
+     4.59
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names-front",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.804,
+      0
+     ],
+     "halfExtents": [
+      0.863,
+      0.804,
+      2.295
+     ]
+    },
+    "glass": [
+     "Transparent_Glass"
+    ],
+    "paint": [
+     "Car_paint_coated"
+    ],
+    "warnings": [
+     "removed junk nodes: Object_4",
+     "generated normals for 2 primitives",
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "aston-martin-aston-martin-dbs",
+   "maker": "aston-martin",
+   "slug": "aston-martin-dbs",
+   "file": "models/vehicles/aston-martin/aston-martin-dbs.glb",
+   "sourceFile": "Aston_Martin_DBS.glb",
+   "sourceArchive": "Rides_4.zip",
+   "bytes": 5859632,
+   "license": "CC BY",
+   "credit": "Aston Martin DBS by AlexanderChen394 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/0e75a0df3a284feb9fbc143febc0aec4\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-089/0e75a0df3a284feb9fbc143febc0aec4.glb\nMeshes 5 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-dbs.glb",
+    "models/vehicles/aston-martin/aston-martin-dbs.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-dbs.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.934,
+     1.302,
+     4.72
+    ],
+    "yawDeg": 90,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.77,
+       0.363,
+       1.328
+      ],
+      "radius": 0.363,
+      "width": 0.287,
+      "nodes": [
+       "pCylinder10_lambert1_0"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.77,
+       0.363,
+       1.328
+      ],
+      "radius": 0.363,
+      "width": 0.287,
+      "nodes": [
+       "pCylinder11_lambert1_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.77,
+       0.363,
+       -1.39
+      ],
+      "radius": 0.363,
+      "width": 0.287,
+      "nodes": [
+       "pCylinder12_lambert1_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.77,
+       0.363,
+       -1.39
+      ],
+      "radius": 0.363,
+      "width": 0.287,
+      "nodes": [
+       "pCylinder13_lambert1_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.651,
+      0
+     ],
+     "halfExtents": [
+      0.967,
+      0.651,
+      2.36
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "aston-martin-aston-martin-one-77",
+   "maker": "aston-martin",
+   "slug": "aston-martin-one-77",
+   "file": "models/vehicles/aston-martin/aston-martin-one-77.glb",
+   "sourceFile": "Aston_Martin_One_77.glb",
+   "sourceArchive": "Rides_5.zip",
+   "bytes": 4936984,
+   "license": "CC-BY-4.0",
+   "credit": "2010 Aston Martin One-77\nDisneyCars (https://sketchfab.com/supercarmodels)\nCC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)\nhttps://sketchfab.com/3d-models/2010-aston-martin-one-77-f67f0d87fa654033b4cd28bd270d1f6c\nhttps://raw.githubusercontent.com/Buisness93/site/HEAD/uploads/2010_aston_martin_one-77.glb\nRequired extensions: ['EXT_meshopt_compression', 'EXT_texture_webp', 'KHR_mesh_quantization']",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-one-77.glb",
+    "models/vehicles/aston-martin/aston-martin-one-77.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-one-77.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.205,
+     1.24,
+     4.6
+    ],
+    "yawDeg": 270,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.62,
+      0
+     ],
+     "halfExtents": [
+      1.103,
+      0.62,
+      2.3
+     ]
+    },
+    "glass": [
+     "Doorlfok0081Mtl",
+     "Skirt0021Mtl"
+    ],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "aston-martin-aston-martin-v8-vantage",
+   "maker": "aston-martin",
+   "slug": "aston-martin-v8-vantage",
+   "file": "models/vehicles/aston-martin/aston-martin-v8-vantage.glb",
+   "sourceFile": "Aston_Martin_V8_Vantage_Obj.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 5251188,
+   "license": "CC BY",
+   "credit": "Aston Martin V8 Vantage Obj by Sxi.Sai | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/66d90db234e141609d8fb14da63160e4\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-067/66d90db234e141609d8fb14da63160e4.glb\nMeshes 17 | Embedded images 4 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-v8-vantage.glb",
+    "models/vehicles/aston-martin/aston-martin-v8-vantage.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-v8-vantage.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.764,
+     1.378,
+     4.38
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.689,
+      0
+     ],
+     "halfExtents": [
+      0.882,
+      0.689,
+      2.19
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "aston-martin-aston-martin-valkyrie",
+   "maker": "aston-martin",
+   "slug": "aston-martin-valkyrie",
+   "file": "models/vehicles/aston-martin/aston-martin-valkyrie.glb",
+   "sourceFile": "Aston_Martin_Valkyrie.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 79002760,
+   "license": "CC BY",
+   "credit": "Aston Martin Valkyrie by Jojoking0611 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/62925942d1b94097bd778c320cb0439a\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-036/62925942d1b94097bd778c320cb0439a.glb\nMeshes 27 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/aston-martin/aston-martin-valkyrie.glb",
+    "models/vehicles/aston-martin/aston-martin-valkyrie.lod1.glb",
+    "models/vehicles/aston-martin/aston-martin-valkyrie.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.134,
+     1.18,
+     4.95
+    ],
+    "yawDeg": 180,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.865,
+       0.396,
+       1.451
+      ],
+      "radius": 0.382,
+      "width": 0.346,
+      "nodes": [
+       "Mesh1__auto__0",
+       "Mesh1_VALK_TIRES1_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.88,
+       0.405,
+       -1.597
+      ],
+      "radius": 0.405,
+      "width": 0.375,
+      "nodes": [
+       "Mesh2__auto__0",
+       "Mesh2_VALK_TIRES1_0"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.865,
+       0.396,
+       1.451
+      ],
+      "radius": 0.382,
+      "width": 0.346,
+      "nodes": [
+       "Mesh3__auto__0",
+       "Mesh3_VALK_TIRES1_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.88,
+       0.405,
+       -1.597
+      ],
+      "radius": 0.405,
+      "width": 0.375,
+      "nodes": [
+       "Mesh4__auto__0",
+       "Mesh4_VALK_TIRES1_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.59,
+      0
+     ],
+     "halfExtents": [
+      1.067,
+      0.59,
+      2.475
+     ]
+    },
+    "glass": [
+     "VALK_WINDSHIELD"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "audi-1980-audi-ur-quattro",
+   "maker": "audi",
+   "slug": "1980-audi-ur-quattro",
+   "file": "models/vehicles/audi/1980-audi-ur-quattro.glb",
+   "sourceFile": "1980_Audi_Ur_Quattro.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 7870924,
+   "license": "CC BY",
+   "credit": "1980 Audi Ur Quattro by RDoman | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/b9ccdd8ddc154ee99ab153794042fd07\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-041/b9ccdd8ddc154ee99ab153794042fd07.glb\nMeshes 18 | Embedded images 56 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/audi/1980-audi-ur-quattro.glb",
+    "models/vehicles/audi/1980-audi-ur-quattro.lod1.glb",
+    "models/vehicles/audi/1980-audi-ur-quattro.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.844,
+     1.308,
+     4.4
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names-rear",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.654,
+      0
+     ],
+     "halfExtents": [
+      0.922,
+      0.654,
+      2.2
+     ]
+    },
+    "glass": [
+     "Glass"
+    ],
+    "paint": [
+     "SilverPaint",
+     "RedPaint",
+     "BlackPaint"
+    ],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "audi-2018-audi-tt-rs",
+   "maker": "audi",
+   "slug": "2018-audi-tt-rs",
+   "file": "models/vehicles/audi/2018-audi-tt-rs.glb",
+   "sourceFile": "2018_Audi_TT_RS.glb",
+   "sourceArchive": "Rides_1.zip",
+   "bytes": 139830936,
+   "license": "CC BY",
+   "credit": "2018 Audi TT RS by sinnik | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/d00ae4bc719249bb9bd1e2fc06853bec\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-012/d00ae4bc719249bb9bd1e2fc06853bec.glb\nMeshes 138 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/audi/2018-audi-tt-rs.glb",
+    "models/vehicles/audi/2018-audi-tt-rs.lod1.glb",
+    "models/vehicles/audi/2018-audi-tt-rs.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.988,
+     1.405,
+     4.19
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names-front",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.788,
+       0.345,
+       1.22
+      ],
+      "radius": 0.345,
+      "width": 0.256,
+      "nodes": [
+       "Object_31",
+       "Object_32",
+       "Object_130",
+       "Object_136"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.788,
+       0.345,
+       1.22
+      ],
+      "radius": 0.345,
+      "width": 0.256,
+      "nodes": [
+       "Object_33",
+       "Object_34",
+       "Object_131",
+       "Object_138"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.788,
+       0.345,
+       -1.288
+      ],
+      "radius": 0.345,
+      "width": 0.256,
+      "nodes": [
+       "Object_35",
+       "Object_36",
+       "Object_128",
+       "Object_132"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.788,
+       0.345,
+       -1.288
+      ],
+      "radius": 0.345,
+      "width": 0.256,
+      "nodes": [
+       "Object_37",
+       "Object_38",
+       "Object_129",
+       "Object_134"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.703,
+      0
+     ],
+     "halfExtents": [
+      0.994,
+      0.703,
+      2.095
+     ]
+    },
+    "glass": [
+     "Black_glass",
+     "Glass",
+     "Headlight_glass",
+     "Red_glass"
+    ],
+    "paint": [
+     "Car_paint_flip_flop.001"
+    ],
+    "warnings": [
+     "generated normals for 1 primitives"
+    ]
+   }
+  },
+  {
+   "id": "audi-audi-e-tron-gt",
+   "maker": "audi",
+   "slug": "audi-e-tron-gt",
+   "file": "models/vehicles/audi/audi-e-tron-gt.glb",
+   "sourceFile": "Audi_e_Tron_GT_made_with_Blender.glb",
+   "sourceArchive": "Rides_4.zip",
+   "bytes": 44399460,
+   "license": "CC BY",
+   "credit": "Audi e-Tron GT - made with Blender by gbarzu | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/a48a8c4ac4474c47b8ddf5bba754db40\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-083/a48a8c4ac4474c47b8ddf5bba754db40.glb\nMeshes 127 | Embedded images 5 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/audi/audi-e-tron-gt.glb",
+    "models/vehicles/audi/audi-e-tron-gt.lod1.glb",
+    "models/vehicles/audi/audi-e-tron-gt.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.263,
+     1.639,
+     4.99
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names",
+    "wheels": [
+     {
+      "pos": "RB",
+      "center": [
+       0.813,
+       0.359,
+       -1.4
+      ],
+      "radius": 0.301,
+      "width": 0.362,
+      "nodes": [
+       "Cylinder.007_DiskBlack.001_0",
+       "Cylinder.007_DiskMEtalLight.001_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.82,
+      0
+     ],
+     "halfExtents": [
+      1.131,
+      0.82,
+      2.495
+     ]
+    },
+    "glass": [
+     "TintedWindows",
+     "Windows",
+     "HeadlightsGlassEevee",
+     "TintedWindows2"
+    ],
+    "paint": [
+     "Body_plastic.001",
+     "BodyMain",
+     "BodyMainPatterned"
+    ],
+    "warnings": [
+     "removed junk nodes: Cylinder.009_Ground_0 Cylinder.009_Ground_0 Ground",
+     "found 1/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "audi-audi-r8-v10-tfsi-2016",
+   "maker": "audi",
+   "slug": "audi-r8-v10-tfsi-2016",
+   "file": "models/vehicles/audi/audi-r8-v10-tfsi-2016.glb",
+   "sourceFile": "Audi_R8_V10_TFSI_2016.glb",
+   "sourceArchive": "Rides_4.zip",
+   "bytes": 19849484,
+   "license": "CC BY",
+   "credit": "Audi R8 V10 TFSI 2016 by arthurlondais | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/d9210cbde65543b2b67b708ad5d7218f\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-008/d9210cbde65543b2b67b708ad5d7218f.glb\nMeshes 236 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/audi/audi-r8-v10-tfsi-2016.glb",
+    "models/vehicles/audi/audi-r8-v10-tfsi-2016.lod1.glb",
+    "models/vehicles/audi/audi-r8-v10-tfsi-2016.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.943,
+     1.25,
+     4.43
+    ],
+    "yawDeg": 180,
+    "frontMethod": "names-front",
+    "wheels": [
+     {
+      "pos": "LF",
+      "center": [
+       -0.79,
+       0.339,
+       1.434
+      ],
+      "radius": 0.339,
+      "width": 0.301,
+      "nodes": [
+       "Pneu_Pneu1_0",
+       "Disque_Frein_Disque_0",
+       "Jante_Argent_Jante_0",
+       "Jante_Jante_Noire_0",
+       "Jante_lambert1_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.799,
+       0.34,
+       -1.198
+      ],
+      "radius": 0.339,
+      "width": 0.24,
+      "nodes": [
+       "Pneu_Pneu1_0",
+       "Etrier_Frein_Etrier_0",
+       "Disque_Frein_Disque_0",
+       "Jante_Argent_Jante_0",
+       "Jante_Jante_Noire_0",
+       "Jante_lambert1_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.803,
+       0.339,
+       -1.198
+      ],
+      "radius": 0.339,
+      "width": 0.238,
+      "nodes": [
+       "Pneu_Pneu1_0",
+       "pCube3_lambert1_0",
+       "Disque_lambert1_0",
+       "Jante_Argent_Jante_0",
+       "Jante_Jante_Noire_0"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.789,
+       0.34,
+       1.434
+      ],
+      "radius": 0.339,
+      "width": 0.3,
+      "nodes": [
+       "Pneu_Pneu1_0",
+       "Disque_lambert1_0",
+       "Jante_Argent_Jante_0",
+       "Jante_Jante_Noire_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.625,
+      0
+     ],
+     "halfExtents": [
+      0.971,
+      0.625,
+      2.215
+     ]
+    },
+    "glass": [
+     "Vitre"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "audi-audi-rs6-avant",
+   "maker": "audi",
+   "slug": "audi-rs6-avant",
+   "file": "models/vehicles/audi/audi-rs6-avant.glb",
+   "sourceFile": "Audi_RS6_Avant.glb",
+   "sourceArchive": "Rides_4.zip",
+   "bytes": 7906852,
+   "license": "CC BY",
+   "credit": "Audi RS6 Avant by mexiflush | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/5cd2957f114742729290f1f499d2f60d\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-034/5cd2957f114742729290f1f499d2f60d.glb\nMeshes 151 | Embedded images 10 | Extensions ['KHR_materials_pbrSpecularGlossiness']",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/audi/audi-rs6-avant.glb",
+    "models/vehicles/audi/audi-rs6-avant.lod1.glb",
+    "models/vehicles/audi/audi-rs6-avant.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.13,
+     1.463,
+     4.99
+    ],
+    "yawDeg": 90,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "LF",
+      "center": [
+       -0.803,
+       0.348,
+       1.575
+      ],
+      "radius": 0.342,
+      "width": 0.273,
+      "nodes": [
+       "Object_12",
+       "Object_14",
+       "Object_15",
+       "Object_16"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.812,
+       0.348,
+       1.57
+      ],
+      "radius": 0.342,
+      "width": 0.273,
+      "nodes": [
+       "Object_76",
+       "Object_78",
+       "Object_79",
+       "Object_80"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.815,
+       0.348,
+       -1.365
+      ],
+      "radius": 0.342,
+      "width": 0.273,
+      "nodes": [
+       "Object_82",
+       "Object_84",
+       "Object_85",
+       "Object_86"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.806,
+       0.348,
+       -1.369
+      ],
+      "radius": 0.342,
+      "width": 0.273,
+      "nodes": [
+       "Object_88",
+       "Object_90",
+       "Object_91",
+       "Object_92"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.731,
+      0
+     ],
+     "halfExtents": [
+      1.065,
+      0.731,
+      2.495
+     ]
+    },
+    "glass": [
+     "glass.001",
+     "glass.002"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "bentley-bentley-continental-gt",
+   "maker": "bentley",
+   "slug": "bentley-continental-gt",
+   "file": "models/vehicles/bentley/bentley-continental-gt.glb",
+   "sourceFile": "Bentley_Continental_Gt_Fbx_1660153459.glb",
+   "sourceArchive": "Rides_4.zip",
+   "bytes": 8192768,
+   "license": "CC BY",
+   "credit": "Bentley Continental Gt Fbx 1660153459 by Sxi.Sai | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/44bda6a76072426697b986ad7f43d6f8\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-137/44bda6a76072426697b986ad7f43d6f8.glb\nMeshes 190 | Embedded images 14 | Extensions []",
+   "status": "review",
+   "qa": "wide-body kit, stray wheel node",
+   "lods": [
+    "models/vehicles/bentley/bentley-continental-gt.glb",
+    "models/vehicles/bentley/bentley-continental-gt.lod1.glb",
+    "models/vehicles/bentley/bentley-continental-gt.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.082,
+     1.617,
+     4.85
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.809,
+      0
+     ],
+     "halfExtents": [
+      1.041,
+      0.809,
+      2.425
+     ]
+    },
+    "glass": [],
+    "paint": [
+     "body"
+    ],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "bmw-2021-bmw-m5cs",
+   "maker": "bmw",
+   "slug": "2021-bmw-m5cs",
+   "file": "models/vehicles/bmw/2021-bmw-m5cs.glb",
+   "sourceFile": "2021_Bmw_M5cs.glb",
+   "sourceArchive": "Rides_4.zip",
+   "bytes": 14302136,
+   "license": "CC BY",
+   "credit": "2021 Bmw M5cs by RADMATTER12 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/238f73474e984021ad598f483f197c1f\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-105/238f73474e984021ad598f483f197c1f.glb\nMeshes 56 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/bmw/2021-bmw-m5cs.glb",
+    "models/vehicles/bmw/2021-bmw-m5cs.lod1.glb",
+    "models/vehicles/bmw/2021-bmw-m5cs.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.058,
+     1.469,
+     4.97
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names-front",
+    "wheels": [
+     {
+      "pos": "LB",
+      "center": [
+       -0.792,
+       0.339,
+       -1.389
+      ],
+      "radius": 0.269,
+      "width": 0.261,
+      "nodes": [
+       "Object_25"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.792,
+       0.339,
+       -1.389
+      ],
+      "radius": 0.269,
+      "width": 0.261,
+      "nodes": [
+       "Object_27"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.789,
+       0.339,
+       1.576
+      ],
+      "radius": 0.339,
+      "width": 0.261,
+      "nodes": [
+       "Object_32"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.734,
+      0
+     ],
+     "halfExtents": [
+      1.029,
+      0.734,
+      2.485
+     ]
+    },
+    "glass": [
+     "Meshesglass0061Mtl",
+     "Meshesglass0121Mtl"
+    ],
+    "paint": [
+     "Meshes1paint0061Mtl"
+    ],
+    "warnings": [
+     "found 3/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "bmw-bmw-i8",
+   "maker": "bmw",
+   "slug": "bmw-i8",
+   "file": "models/vehicles/bmw/bmw-i8.glb",
+   "sourceFile": "BMW_i8.glb",
+   "sourceArchive": "Rides_1.zip",
+   "bytes": 16916376,
+   "license": "CC BY",
+   "credit": "BMW i8 by zaxo | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/fdf7c77dd9d54686ad431b14394a4837\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-003/fdf7c77dd9d54686ad431b14394a4837.glb\nMeshes 204 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/bmw/bmw-i8.glb",
+    "models/vehicles/bmw/bmw-i8.lod1.glb",
+    "models/vehicles/bmw/bmw-i8.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.925,
+     1.291,
+     4.69
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.852,
+       0.372,
+       1.401
+      ],
+      "radius": 0.372,
+      "width": 0.215,
+      "nodes": [
+       "Plane32_Material__32_0",
+       "Plane36_Material__32_0",
+       "Cylinder03_15___Default_0",
+       "Torus01_Material__48_0",
+       "Torus01_Material__49_0",
+       "Torus01_belt_0",
+       "Tube16_wire_085028177_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.852,
+       0.372,
+       -1.513
+      ],
+      "radius": 0.372,
+      "width": 0.215,
+      "nodes": [
+       "Plane37_Material__32_0",
+       "Plane41_Material__32_0",
+       "Cylinder26_15___Default_0",
+       "Torus02_Material__48_0",
+       "Torus02_Material__49_0",
+       "Torus02_belt_0",
+       "Tube17_wire_085028177_0"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.852,
+       0.372,
+       1.401
+      ],
+      "radius": 0.372,
+      "width": 0.215,
+      "nodes": [
+       "Torus03_Material__48_0",
+       "Torus03_Material__49_0",
+       "Torus03_belt_0",
+       "Plane44_Material__32_0",
+       "Plane45_Material__32_0",
+       "Cylinder28_15___Default_0",
+       "Tube18_wire_085028177_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.852,
+       0.372,
+       -1.513
+      ],
+      "radius": 0.372,
+      "width": 0.215,
+      "nodes": [
+       "Torus04_Material__48_0",
+       "Torus04_Material__49_0",
+       "Torus04_belt_0",
+       "Plane47_Material__32_0",
+       "Plane51_Material__32_0",
+       "Cylinder29_15___Default_0",
+       "Tube19_wire_085028177_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.645,
+      0
+     ],
+     "halfExtents": [
+      0.963,
+      0.645,
+      2.345
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "bmw-bmw-m3-e92",
+   "maker": "bmw",
+   "slug": "bmw-m3-e92",
+   "file": "models/vehicles/bmw/bmw-m3-e92.glb",
+   "sourceFile": "BMW_M3_E92.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 3652180,
+   "license": "CC BY",
+   "credit": "BMW M3 E92 by David_Holiday | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/5d5d35f670b9460bbd7fbd725f0bd114\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-052/5d5d35f670b9460bbd7fbd725f0bd114.glb\nMeshes 87 | Embedded images 16 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/bmw/bmw-m3-e92.glb",
+    "models/vehicles/bmw/bmw-m3-e92.lod1.glb",
+    "models/vehicles/bmw/bmw-m3-e92.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.983,
+     1.406,
+     4.58
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.703,
+      0
+     ],
+     "halfExtents": [
+      0.991,
+      0.703,
+      2.29
+     ]
+    },
+    "glass": [
+     "Decals_R",
+     "Material__588",
+     "Material__595",
+     "Material__597",
+     "Material__5970",
+     "Material__5971",
+     "Material__5972",
+     "Material__599"
+    ],
+    "paint": [
+     "Body_paint",
+     "Body_paint0",
+     "Body_paint1",
+     "Body_paint2",
+     "Body_paint3",
+     "Body_paint4",
+     "Body_paint5",
+     "Body_paint6",
+     "Body_paint7",
+     "Body_paint8",
+     "Body_paint9"
+    ],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "bmw-bmw-m4-csl",
+   "maker": "bmw",
+   "slug": "bmw-m4-csl",
+   "file": "models/vehicles/bmw/bmw-m4-csl.glb",
+   "sourceFile": "BMW_M4_CSL.glb",
+   "sourceArchive": "Rides_5.zip",
+   "bytes": 19659728,
+   "license": "CC-BY-4.0",
+   "credit": "BMW m4 CSL 2023\nBlack Snow (https://sketchfab.com/BlackSnow02)\nCC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)\nhttps://sketchfab.com/3d-models/bmw-m4-csl-2023-26d05968e63b4fc28205cbb9abb0ea41\nhttps://raw.githubusercontent.com/rudarsharma382-cell/Bmw-m4-csl/HEAD/assets/bmw_m4_csl_2023.glb\nRequired extensions: []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/bmw/bmw-m4-csl.glb",
+    "models/vehicles/bmw/bmw-m4-csl.lod1.glb",
+    "models/vehicles/bmw/bmw-m4-csl.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.078,
+     1.498,
+     4.79
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.778,
+       0.367,
+       1.524
+      ],
+      "radius": 0.367,
+      "width": 0.321,
+      "nodes": [
+       "M4xNME_wheels_enkeif_M4xNME_Black_0",
+       "Object_4.003_Scene_-_Root.002_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.778,
+       0.367,
+       -1.322
+      ],
+      "radius": 0.367,
+      "width": 0.321,
+      "nodes": [
+       "M4xNME_wheels_enkeif.001_M4xNME_Black_0",
+       "Object_4.001_Scene_-_Root.002_0"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.776,
+       0.367,
+       1.524
+      ],
+      "radius": 0.367,
+      "width": 0.321,
+      "nodes": [
+       "M4xNME_wheels_enkeif.002_M4xNME_Black_0",
+       "Object_4.002_Scene_-_Root.002_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.776,
+       0.367,
+       -1.322
+      ],
+      "radius": 0.367,
+      "width": 0.321,
+      "nodes": [
+       "M4xNME_wheels_enkeif.003_M4xNME_Black_0",
+       "Object_4.004_Scene_-_Root.002_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.749,
+      0
+     ],
+     "halfExtents": [
+      1.039,
+      0.749,
+      2.395
+     ]
+    },
+    "glass": [
+     "M4xNME_GlassClear.005",
+     "M4xNME_GlassClear",
+     "M4xNME_GlassClear.004"
+    ],
+    "paint": [
+     "M4xNME_Paint",
+     "M4xNME_Paint2",
+     "M4xNME_Paint2.002"
+    ],
+    "warnings": []
+   }
+  },
+  {
+   "id": "bmw-bmw-m8-2018",
+   "maker": "bmw",
+   "slug": "bmw-m8-2018",
+   "file": "models/vehicles/bmw/bmw-m8-2018.glb",
+   "sourceFile": "BMW_M8_2018.glb",
+   "sourceArchive": "Rides_4.zip",
+   "bytes": 3416320,
+   "license": "CC BY",
+   "credit": "BMW M8 2018 by SergioRafaelH | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/e59dfecc00b349a0a4c55f448fc1164c\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-054/e59dfecc00b349a0a4c55f448fc1164c.glb\nMeshes 20 | Embedded images 36 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/bmw/bmw-m8-2018.glb",
+    "models/vehicles/bmw/bmw-m8-2018.lod1.glb",
+    "models/vehicles/bmw/bmw-m8-2018.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.132,
+     1.383,
+     4.87
+    ],
+    "yawDeg": 90,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.692,
+      0
+     ],
+     "halfExtents": [
+      1.066,
+      0.692,
+      2.435
+     ]
+    },
+    "glass": [
+     "Retrovisor",
+     "CRISTAL"
+    ],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "bugatti-bugatti-chiron-super-sport-sim-th-nh-t",
+   "maker": "bugatti",
+   "slug": "bugatti-chiron-super-sport-sim-th-nh-t",
+   "file": "models/vehicles/bugatti/bugatti-chiron-super-sport-sim-th-nh-t.glb",
+   "sourceFile": "Bugatti_Chiron_Super_Sport_Sim_Th_nh_t.glb",
+   "sourceArchive": "Rides_3.zip",
+   "bytes": 59094364,
+   "license": "CC BY",
+   "credit": "Bugatti Chiron Super Sport - Sim Th\u00e0nh \u0110\u1ea1t by simthanhdat | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/5908a6cfd3ca43158f28c0a16eee7d1b\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-079/5908a6cfd3ca43158f28c0a16eee7d1b.glb\nMeshes 83 | Embedded images 0 | Extensions []",
+   "status": "review",
+   "qa": "body clipped by studio-junk cleanup; needs manual node cleanup",
+   "lods": [
+    "models/vehicles/bugatti/bugatti-chiron-super-sport-sim-th-nh-t.glb",
+    "models/vehicles/bugatti/bugatti-chiron-super-sport-sim-th-nh-t.lod1.glb",
+    "models/vehicles/bugatti/bugatti-chiron-super-sport-sim-th-nh-t.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.427,
+     1.154,
+     4.54
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names",
+    "wheels": [
+     {
+      "pos": "LF",
+      "center": [
+       -0.566,
+       0.354,
+       1.463
+      ],
+      "radius": 0.275,
+      "width": 0.29,
+      "nodes": [
+       "Object_58",
+       "Object_71"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.577,
+      0
+     ],
+     "halfExtents": [
+      1.213,
+      0.577,
+      2.27
+     ]
+    },
+    "glass": [
+     "front_window.004",
+     "glass_front.004",
+     "headlight_glass.004",
+     "red_glass"
+    ],
+    "paint": [],
+    "warnings": [
+     "removed junk nodes: Object_7 Object_5 Studio_Lights.004, Object_8 Object_6 back_drop.004, Object_25 Object_23 Studio_Lights.005, Object_44 Object_42 Studio_Lights.004, manual Object_84 Object_82 material, clipped Object_3 Object_1 Trim.004, clipped Object_6 Object_4 Mirrors, clipped Object_17 Object_15 glass_front.004, clipped Object_22 Object_20 reflective_coat.004, clipped Object_29 Object_27 BLUE.002, clipped Object_30 Object_28 BLUE.002, clipped Object_39 Object_37 GRILL.004, clipped Object_40 Object_38 GRILL.004, clipped Object_43 Object_41 NAVY, clipped Object_52 Object_50 None, clipped Object_60 Object_58 breaks, clipped Object_72 Object_70 rim_blue.004, clipped Object_74 Object_72 tyre.004, clipped Object_76 Object_74 rim_silver.004, clipped Object_83 Object_81 silver_door_strip.00",
+     "width 2.43 m outside plausible range",
+     "generated normals for 6 primitives",
+     "found 1/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "bugatti-bugatti-divo",
+   "maker": "bugatti",
+   "slug": "bugatti-divo",
+   "file": "models/vehicles/bugatti/bugatti-divo.glb",
+   "sourceFile": "Bugatti_Divo.glb",
+   "sourceArchive": "Rides_5.zip",
+   "bytes": 16360492,
+   "license": "CC-BY-4.0",
+   "credit": "Bugati Divo\nJonrss (https://sketchfab.com/huy14320000006)\nCC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)\nhttps://sketchfab.com/3d-models/bugati-divo-dca375fefc65461d8a383172b235d0a9\nhttps://raw.githubusercontent.com/GameREX1/Turbo_City/HEAD/bugati_divo.glb\nRequired extensions: []",
+   "status": "review",
+   "qa": "renders as see-through cage; materials need review",
+   "lods": [
+    "models/vehicles/bugatti/bugatti-divo.glb",
+    "models/vehicles/bugatti/bugatti-divo.lod1.glb",
+    "models/vehicles/bugatti/bugatti-divo.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.074,
+     1.199,
+     4.39
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.6,
+      0
+     ],
+     "halfExtents": [
+      1.037,
+      0.6,
+      2.195
+     ]
+    },
+    "glass": [
+     "1920"
+    ],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "bugatti-bugatti-veyron-16-4-super-sport",
+   "maker": "bugatti",
+   "slug": "bugatti-veyron-16-4-super-sport",
+   "file": "models/vehicles/bugatti/bugatti-veyron-16-4-super-sport.glb",
+   "sourceFile": "Bugatti_Veyron_16_4_Super_Sport_Lowpoly.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 6828384,
+   "license": "CC BY",
+   "credit": "Bugatti Veyron 16.4 Super Sport - Lowpoly by andikapratamaw | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/0ee4c65face949efa4500deb17c79150\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/0ee4c65face949efa4500deb17c79150.glb\nMeshes 23 | Embedded images 3 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/bugatti/bugatti-veyron-16-4-super-sport.glb",
+    "models/vehicles/bugatti/bugatti-veyron-16-4-super-sport.lod1.glb",
+    "models/vehicles/bugatti/bugatti-veyron-16-4-super-sport.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.036,
+     1.221,
+     4.46
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "RB",
+      "center": [
+       0.839,
+       0.35,
+       -1.376
+      ],
+      "radius": 0.35,
+      "width": 0.357,
+      "nodes": [
+       "Object_13",
+       "Object_15"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.839,
+       0.35,
+       -1.383
+      ],
+      "radius": 0.35,
+      "width": 0.357,
+      "nodes": [
+       "Object_18",
+       "Object_20"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.839,
+       0.35,
+       1.323
+      ],
+      "radius": 0.35,
+      "width": 0.357,
+      "nodes": [
+       "Object_23",
+       "Object_25"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.839,
+       0.35,
+       1.316
+      ],
+      "radius": 0.35,
+      "width": 0.357,
+      "nodes": [
+       "Object_28",
+       "Object_30"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.61,
+      0
+     ],
+     "halfExtents": [
+      1.018,
+      0.61,
+      2.23
+     ]
+    },
+    "glass": [
+     "M_Glass_Hitam"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "corvette-2019-chevrolet-corvette-c8-stingray",
+   "maker": "corvette",
+   "slug": "2019-chevrolet-corvette-c8-stingray",
+   "file": "models/vehicles/corvette/2019-chevrolet-corvette-c8-stingray.glb",
+   "sourceFile": "2019_Chevrolet_Corvette_C8_Stingray.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 12688204,
+   "license": "CC BY",
+   "credit": "2019 Chevrolet Corvette C8 Stingray by 592818 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/e9406c1c582f47299d0729c385ff332f\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-039/e9406c1c582f47299d0729c385ff332f.glb\nMeshes 119 | Embedded images 24 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/corvette/2019-chevrolet-corvette-c8-stingray.glb",
+    "models/vehicles/corvette/2019-chevrolet-corvette-c8-stingray.lod1.glb",
+    "models/vehicles/corvette/2019-chevrolet-corvette-c8-stingray.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.143,
+     1.187,
+     4.63
+    ],
+    "yawDeg": 180,
+    "frontMethod": "names",
+    "wheels": [
+     {
+      "pos": "LF",
+      "center": [
+       -0.819,
+       0.323,
+       1.28
+      ],
+      "radius": 0.322,
+      "width": 0.275,
+      "nodes": [
+       "Front_Right_Wheel_Painted_Black_0",
+       "Front_Right_Wheel_Brake_Disc_0",
+       "Front_Right_Wheel_Tire_Treads_0",
+       "Front_Right_Wheel_Tire_Sidewall_0",
+       "Front_Right_Wheel_Rim_0"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.819,
+       0.323,
+       1.28
+      ],
+      "radius": 0.322,
+      "width": 0.275,
+      "nodes": [
+       "Front_Left_Wheel_Painted_Black_0",
+       "Front_Left_Wheel_Brake_Disc_0",
+       "Front_Left_Wheel_Tire_Treads_0",
+       "Front_Left_Wheel_Tire_Sidewall_0",
+       "Front_Left_Wheel_Rim_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.816,
+       0.339,
+       -1.438
+      ],
+      "radius": 0.338,
+      "width": 0.275,
+      "nodes": [
+       "Rear_Right_Wheel_Painted_Black_0",
+       "Rear_Right_Wheel_Brake_Disc_0",
+       "Rear_Right_Wheel_Tire_Treads_0",
+       "Rear_Right_Wheel_Tire_Sidewall_0",
+       "Rear_Right_Wheel_Rim_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.816,
+       0.338,
+       -1.437
+      ],
+      "radius": 0.338,
+      "width": 0.275,
+      "nodes": [
+       "Rear_Left_Wheel_Painted_Black_0",
+       "Rear_Left_Wheel_Brake_Disc_0",
+       "Rear_Left_Wheel_Tire_Treads_0",
+       "Rear_Left_Wheel_Tire_Sidewall_0",
+       "Rear_Left_Wheel_Rim_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.594,
+      0
+     ],
+     "halfExtents": [
+      1.072,
+      0.594,
+      2.315
+     ]
+    },
+    "glass": [
+     "Windshield",
+     "Other_Glasses_than_Windshield",
+     "Dark_Engine_View_Glass"
+    ],
+    "paint": [
+     "Body_Color"
+    ],
+    "warnings": []
+   }
+  },
+  {
+   "id": "corvette-chevrolet-corvette-c2-1963",
+   "maker": "corvette",
+   "slug": "chevrolet-corvette-c2-1963",
+   "file": "models/vehicles/corvette/chevrolet-corvette-c2-1963.glb",
+   "sourceFile": "Chevrolet_Corvette_C2_1963.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 8059264,
+   "license": "CC BY",
+   "credit": "Chevrolet Corvette (C2) 1963 by jpo1703 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/e087bd34f95840aa8afc006b48b147bc\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/e087bd34f95840aa8afc006b48b147bc.glb\nMeshes 20 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/corvette/chevrolet-corvette-c2-1963.glb",
+    "models/vehicles/corvette/chevrolet-corvette-c2-1963.lod1.glb",
+    "models/vehicles/corvette/chevrolet-corvette-c2-1963.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.761,
+     1.287,
+     4.45
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.643,
+      0
+     ],
+     "halfExtents": [
+      0.881,
+      0.643,
+      2.225
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "corvette-chevy-corvette-c7",
+   "maker": "corvette",
+   "slug": "chevy-corvette-c7",
+   "file": "models/vehicles/corvette/chevy-corvette-c7.glb",
+   "sourceFile": "Chevy_Corvette_C7.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 7899860,
+   "license": "CC BY",
+   "credit": "Chevy Corvette C7 by David_Holiday | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/7ce5334103864398a0cceccadacfeddc\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/7ce5334103864398a0cceccadacfeddc.glb\nMeshes 80 | Embedded images 12 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/corvette/chevy-corvette-c7.glb",
+    "models/vehicles/corvette/chevy-corvette-c7.lod1.glb",
+    "models/vehicles/corvette/chevy-corvette-c7.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.146,
+     1.22,
+     4.49
+    ],
+    "yawDeg": 180,
+    "frontMethod": "names",
+    "wheels": [
+     {
+      "pos": "LF",
+      "center": [
+       -0.82,
+       0.327,
+       1.309
+      ],
+      "radius": 0.327,
+      "width": 0.253,
+      "nodes": [
+       "wheel_thread_0",
+       "wheel_tyres_0",
+       "wheel_wheels_0",
+       "wheel_disc_0"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.82,
+       0.327,
+       1.309
+      ],
+      "radius": 0.327,
+      "width": 0.253,
+      "nodes": [
+       "wheel01_thread_0",
+       "wheel01_tyres_0",
+       "wheel01_wheels_0",
+       "wheel01_disc_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.845,
+       0.327,
+       -1.352
+      ],
+      "radius": 0.327,
+      "width": 0.253,
+      "nodes": [
+       "wheel02_thread_0",
+       "wheel02_tyres_0",
+       "wheel02_wheels_0",
+       "wheel02_disc_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.844,
+       0.327,
+       -1.352
+      ],
+      "radius": 0.327,
+      "width": 0.253,
+      "nodes": [
+       "wheel03_thread_0",
+       "wheel03_tyres_0",
+       "wheel03_wheels_0",
+       "wheel03_disc_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.61,
+      0
+     ],
+     "halfExtents": [
+      1.073,
+      0.61,
+      2.245
+     ]
+    },
+    "glass": [
+     "glass1",
+     "glass2"
+    ],
+    "paint": [
+     "Paint"
+    ],
+    "warnings": []
+   }
+  },
+  {
+   "id": "ferrari-1964-ferrari-250-gto",
+   "maker": "ferrari",
+   "slug": "1964-ferrari-250-gto",
+   "file": "models/vehicles/ferrari/1964-ferrari-250-gto.glb",
+   "sourceFile": "1964_Ferrari_250_GTO.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 7098696,
+   "license": "CC BY",
+   "credit": "1964 Ferrari 250 GTO by dagtholander | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/849c88c65911496d92363dc2980f6f4e\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-050/849c88c65911496d92363dc2980f6f4e.glb\nMeshes 7 | Embedded images 12 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/ferrari/1964-ferrari-250-gto.glb",
+    "models/vehicles/ferrari/1964-ferrari-250-gto.lod1.glb",
+    "models/vehicles/ferrari/1964-ferrari-250-gto.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.749,
+     1.211,
+     4.35
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.606,
+      0
+     ],
+     "halfExtents": [
+      0.875,
+      0.606,
+      2.175
+     ]
+    },
+    "glass": [
+     "glass"
+    ],
+    "paint": [
+     "body"
+    ],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "ferrari-ferrari-458-italia",
+   "maker": "ferrari",
+   "slug": "ferrari-458-italia",
+   "file": "models/vehicles/ferrari/ferrari-458-italia.glb",
+   "sourceFile": "ferrari_458_italia.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 14777800,
+   "license": "CC BY",
+   "credit": "ferrari 458 italia by Antonis_zks | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/9fc3bebac5ee4ad1a7fb1d743e0db7d3\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-011/9fc3bebac5ee4ad1a7fb1d743e0db7d3.glb\nMeshes 44 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-458-italia.glb",
+    "models/vehicles/ferrari/ferrari-458-italia.lod1.glb",
+    "models/vehicles/ferrari/ferrari-458-italia.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.969,
+     1.184,
+     4.53
+    ],
+    "yawDeg": 90,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "LF",
+      "center": [
+       -0.83,
+       0.349,
+       1.148
+      ],
+      "radius": 0.349,
+      "width": 0.234,
+      "nodes": [
+       "Object_5",
+       "Object_7",
+       "Object_9"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.83,
+       0.349,
+       1.148
+      ],
+      "radius": 0.349,
+      "width": 0.234,
+      "nodes": [
+       "Object_60",
+       "Object_62",
+       "Object_64"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.83,
+       0.349,
+       -1.503
+      ],
+      "radius": 0.349,
+      "width": 0.234,
+      "nodes": [
+       "Object_73",
+       "Object_75",
+       "Object_77"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.83,
+       0.349,
+       -1.503
+      ],
+      "radius": 0.349,
+      "width": 0.234,
+      "nodes": [
+       "Object_86",
+       "Object_88",
+       "Object_90"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.592,
+      0
+     ],
+     "halfExtents": [
+      0.985,
+      0.592,
+      2.265
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": [
+     "removed junk nodes: Object_45"
+    ]
+   }
+  },
+  {
+   "id": "ferrari-ferrari-enzo",
+   "maker": "ferrari",
+   "slug": "ferrari-enzo",
+   "file": "models/vehicles/ferrari/ferrari-enzo.glb",
+   "sourceFile": "Ferrari_Enzo.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 14257652,
+   "license": "CC BY",
+   "credit": "Ferrari Enzo by Carlos.Maciel | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/96c16ea6d7704ad397a8f02bf0250bff\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-029/96c16ea6d7704ad397a8f02bf0250bff.glb\nMeshes 141 | Embedded images 6 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-enzo.glb",
+    "models/vehicles/ferrari/ferrari-enzo.lod1.glb",
+    "models/vehicles/ferrari/ferrari-enzo.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.184,
+     1.151,
+     4.7
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names-rear",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.575,
+      0
+     ],
+     "halfExtents": [
+      1.092,
+      0.575,
+      2.35
+     ]
+    },
+    "glass": [
+     "Glass_Coated_Black",
+     "Glass_Tinted_Black"
+    ],
+    "paint": [
+     "Carpaint_Flakes_Wine_Red"
+    ],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "ferrari-ferrari-f40",
+   "maker": "ferrari",
+   "slug": "ferrari-f40",
+   "file": "models/vehicles/ferrari/ferrari-f40.glb",
+   "sourceFile": "FREE_Ferrari_F40_SDC.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 88606916,
+   "license": "CC BY",
+   "credit": "( FREE ) Ferrari F40 SDC by 3Duae | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/eb4aaa86c5224f58b3c2123860edc107\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-125/eb4aaa86c5224f58b3c2123860edc107.glb\nMeshes 70 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-f40.glb",
+    "models/vehicles/ferrari/ferrari-f40.lod1.glb",
+    "models/vehicles/ferrari/ferrari-f40.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.17,
+     1.137,
+     4.43
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "LB",
+      "center": [
+       -0.862,
+       0.339,
+       -1.345
+      ],
+      "radius": 0.339,
+      "width": 0.308,
+      "nodes": [
+       "Object_40",
+       "Object_42",
+       "Object_47",
+       "Object_52"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.841,
+       0.339,
+       -1.345
+      ],
+      "radius": 0.339,
+      "width": 0.308,
+      "nodes": [
+       "Object_44",
+       "Object_49",
+       "Object_50"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.852,
+       0.339,
+       1.171
+      ],
+      "radius": 0.314,
+      "width": 0.465,
+      "nodes": [
+       "Object_54",
+       "Object_58",
+       "Object_59",
+       "Object_60",
+       "Object_61",
+       "Object_63",
+       "Object_64",
+       "Object_65"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.85,
+       0.339,
+       1.2
+      ],
+      "radius": 0.314,
+      "width": 0.47,
+      "nodes": [
+       "Object_67",
+       "Object_71",
+       "Object_72",
+       "Object_73",
+       "Object_74",
+       "Object_76",
+       "Object_77",
+       "Object_78"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.569,
+      0
+     ],
+     "halfExtents": [
+      1.085,
+      0.569,
+      2.215
+     ]
+    },
+    "glass": [
+     "Material.013"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "ferrari-ferrari-laferrari",
+   "maker": "ferrari",
+   "slug": "ferrari-laferrari",
+   "file": "models/vehicles/ferrari/ferrari-laferrari.glb",
+   "sourceFile": "Ferrari_laferrari.glb",
+   "sourceArchive": "Rides_1.zip",
+   "bytes": 6811320,
+   "license": "CC BY",
+   "credit": "Ferrari-laferrari by lukas.ohmer | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/f5913fc8cafa41ca83234d1d13b55867\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-007/f5913fc8cafa41ca83234d1d13b55867.glb\nMeshes 51 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-laferrari.glb",
+    "models/vehicles/ferrari/ferrari-laferrari.lod1.glb",
+    "models/vehicles/ferrari/ferrari-laferrari.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.104,
+     1.139,
+     4.7
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.569,
+      0
+     ],
+     "halfExtents": [
+      1.052,
+      0.569,
+      2.35
+     ]
+    },
+    "glass": [],
+    "paint": [
+     "car_paint",
+     "car_paint.001"
+    ],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "ferrari-ferrari-sf90-stradale",
+   "maker": "ferrari",
+   "slug": "ferrari-sf90-stradale",
+   "file": "models/vehicles/ferrari/ferrari-sf90-stradale.glb",
+   "sourceFile": "Ferrari_SF90_Stradale.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 69494240,
+   "license": "CC BY",
+   "credit": "Ferrari SF90 Stradale by lev224838 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/6a0cecb3c5054622862686ac7806755c\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-093/6a0cecb3c5054622862686ac7806755c.glb\nMeshes 91 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-sf90-stradale.glb",
+    "models/vehicles/ferrari/ferrari-sf90-stradale.lod1.glb",
+    "models/vehicles/ferrari/ferrari-sf90-stradale.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.214,
+     1.183,
+     4.71
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.592,
+      0
+     ],
+     "halfExtents": [
+      1.107,
+      0.592,
+      2.355
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "ferrari-ferrari-testarossa",
+   "maker": "ferrari",
+   "slug": "ferrari-testarossa",
+   "file": "models/vehicles/ferrari/ferrari-testarossa.glb",
+   "sourceFile": "Ferrari_Testarossa.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 2354448,
+   "license": "CC BY",
+   "credit": "Ferrari Testarossa by Lexyc16 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/82b38bec977044be82822ce598abafc6\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-095/82b38bec977044be82822ce598abafc6.glb\nMeshes 29 | Embedded images 3 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/ferrari/ferrari-testarossa.glb",
+    "models/vehicles/ferrari/ferrari-testarossa.lod1.glb",
+    "models/vehicles/ferrari/ferrari-testarossa.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.922,
+     1.139,
+     4.49
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.732,
+       0.32,
+       1.156
+      ],
+      "radius": 0.32,
+      "width": 0.247,
+      "nodes": [
+       "Object_21",
+       "Object_22",
+       "Object_23"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.8,
+       0.32,
+       -1.421
+      ],
+      "radius": 0.32,
+      "width": 0.323,
+      "nodes": [
+       "Object_25",
+       "Object_26",
+       "Object_27"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.8,
+       0.32,
+       -1.421
+      ],
+      "radius": 0.32,
+      "width": 0.323,
+      "nodes": [
+       "Object_35",
+       "Object_36",
+       "Object_37"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.734,
+       0.32,
+       1.156
+      ],
+      "radius": 0.32,
+      "width": 0.247,
+      "nodes": [
+       "Object_39",
+       "Object_40",
+       "Object_41"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.57,
+      0
+     ],
+     "halfExtents": [
+      0.961,
+      0.57,
+      2.245
+     ]
+    },
+    "glass": [
+     "Material.018"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "lamborghini-2020-lamborghini-sian-fkp37",
+   "maker": "lamborghini",
+   "slug": "2020-lamborghini-sian-fkp37",
+   "file": "models/vehicles/lamborghini/2020-lamborghini-sian-fkp37.glb",
+   "sourceFile": "2020_Lamborghini_Sian_FKP37_Texture_Reupload.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 20338340,
+   "license": "CC BY",
+   "credit": "2020 Lamborghini Sian FKP37 [Texture Reupload] by Hari31 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/f59fafa2f66841988cd35a089c3067ca\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-077/f59fafa2f66841988cd35a089c3067ca.glb\nMeshes 136 | Embedded images 39 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/lamborghini/2020-lamborghini-sian-fkp37.glb",
+    "models/vehicles/lamborghini/2020-lamborghini-sian-fkp37.lod1.glb",
+    "models/vehicles/lamborghini/2020-lamborghini-sian-fkp37.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.276,
+     1.135,
+     4.98
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names",
+    "wheels": [
+     {
+      "pos": "LF",
+      "center": [
+       -0.891,
+       0.337,
+       1.249
+      ],
+      "radius": 0.335,
+      "width": 0.276,
+      "nodes": [
+       "Front Right Wheel_Wheels_0",
+       "Front Right Inner Brake Disc_Wheels_0"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.891,
+       0.337,
+       1.249
+      ],
+      "radius": 0.335,
+      "width": 0.276,
+      "nodes": [
+       "Front Left Wheel_Wheels_0",
+       "Front Left Inner Brake Disc_Wheels_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.863,
+       0.355,
+       -1.444
+      ],
+      "radius": 0.355,
+      "width": 0.377,
+      "nodes": [
+       "Rear Right Wheel_Wheels_0",
+       "Rear Left Inner Brake Disc_Wheels_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.863,
+       0.355,
+       -1.444
+      ],
+      "radius": 0.355,
+      "width": 0.377,
+      "nodes": [
+       "Rear Left Wheel_Wheels_0",
+       "Rear Left Inner Brake Disc.001_Wheels_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.567,
+      0
+     ],
+     "halfExtents": [
+      1.138,
+      0.567,
+      2.49
+     ]
+    },
+    "glass": [
+     "Glass",
+     "Red_Glasses",
+     "Dark_Glasses",
+     "Reverse_Lights_Glass_0.5_Alpha"
+    ],
+    "paint": [
+     "Body_Color"
+    ],
+    "warnings": []
+   }
+  },
+  {
+   "id": "lamborghini-2021-lamborghini-countach-lpi-800-4",
+   "maker": "lamborghini",
+   "slug": "2021-lamborghini-countach-lpi-800-4",
+   "file": "models/vehicles/lamborghini/2021-lamborghini-countach-lpi-800-4.glb",
+   "sourceFile": "2021_Lamborghini_Countach_LPI_800_4.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 13242320,
+   "license": "CC BY",
+   "credit": "2021 Lamborghini Countach LPI 800-4 by Lexyc16 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/d76b94884432422b966d1a7f8815afb5\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-052/d76b94884432422b966d1a7f8815afb5.glb\nMeshes 39 | Embedded images 10 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/lamborghini/2021-lamborghini-countach-lpi-800-4.glb",
+    "models/vehicles/lamborghini/2021-lamborghini-countach-lpi-800-4.lod1.glb",
+    "models/vehicles/lamborghini/2021-lamborghini-countach-lpi-800-4.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.31,
+     1.128,
+     4.87
+    ],
+    "yawDeg": 180,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "LF",
+      "center": [
+       -0.889,
+       0.348,
+       1.241
+      ],
+      "radius": 0.336,
+      "width": 0.318,
+      "nodes": [
+       "Object_23",
+       "Object_35",
+       "Object_39"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.889,
+       0.348,
+       1.241
+      ],
+      "radius": 0.336,
+      "width": 0.318,
+      "nodes": [
+       "Object_24",
+       "Object_36"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.891,
+       0.368,
+       -1.564
+      ],
+      "radius": 0.368,
+      "width": 0.371,
+      "nodes": [
+       "Object_25",
+       "Object_37"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.892,
+       0.368,
+       -1.565
+      ],
+      "radius": 0.368,
+      "width": 0.371,
+      "nodes": [
+       "Object_26",
+       "Object_38"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.564,
+      0
+     ],
+     "halfExtents": [
+      1.155,
+      0.564,
+      2.435
+     ]
+    },
+    "glass": [
+     "Material.004",
+     "Material.008",
+     "Material.009"
+    ],
+    "paint": [],
+    "warnings": [
+     "generated normals for 3 primitives"
+    ]
+   }
+  },
+  {
+   "id": "lamborghini-lamborghini-aventador-svj",
+   "maker": "lamborghini",
+   "slug": "lamborghini-aventador-svj",
+   "file": "models/vehicles/lamborghini/lamborghini-aventador-svj.glb",
+   "sourceFile": "Lamborghini_Aventador_SVJ_SDC_FREE.glb",
+   "sourceArchive": "Rides_1.zip",
+   "bytes": 18659352,
+   "license": "CC BY",
+   "credit": "Lamborghini Aventador SVJ SDC ( FREE ) by 3Duae | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/784e4656aca649cca55d6b18740a19b2\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-012/784e4656aca649cca55d6b18740a19b2.glb\nMeshes 62 | Embedded images 1 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-aventador-svj.glb",
+    "models/vehicles/lamborghini/lamborghini-aventador-svj.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-aventador-svj.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.274,
+     1.144,
+     4.94
+    ],
+    "yawDeg": 0,
+    "frontMethod": "manual",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.844,
+       0.331,
+       1.232
+      ],
+      "radius": 0.329,
+      "width": 0.464,
+      "nodes": [
+       "Object_46",
+       "Object_47",
+       "Object_49",
+       "Object_51"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.852,
+       0.331,
+       1.252
+      ],
+      "radius": 0.329,
+      "width": 0.471,
+      "nodes": [
+       "Object_53",
+       "Object_73",
+       "Object_74",
+       "Object_76"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.572,
+      0
+     ],
+     "halfExtents": [
+      1.137,
+      0.572,
+      2.47
+     ]
+    },
+    "glass": [
+     "GLASS",
+     "GlassLights",
+     "HdLightsLens",
+     "GlassRedLights",
+     "GlassOrangeLights",
+     "GlassWhite"
+    ],
+    "paint": [
+     "ExteriorDetailTex"
+    ],
+    "warnings": [
+     "found 2/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "lamborghini-lamborghini-centenario-lp-770",
+   "maker": "lamborghini",
+   "slug": "lamborghini-centenario-lp-770",
+   "file": "models/vehicles/lamborghini/lamborghini-centenario-lp-770.glb",
+   "sourceFile": "FREE_Lamborghini_Centenario_LP_770.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 15840188,
+   "license": "CC BY",
+   "credit": "( FREE ) Lamborghini Centenario LP-770 by 3Duae | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/f70732dbd53c4c9daef0b9904d51dd5a\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-108/f70732dbd53c4c9daef0b9904d51dd5a.glb\nMeshes 37 | Embedded images 3 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-centenario-lp-770.glb",
+    "models/vehicles/lamborghini/lamborghini-centenario-lp-770.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-centenario-lp-770.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.243,
+     1.165,
+     4.92
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.582,
+      0
+     ],
+     "halfExtents": [
+      1.122,
+      0.582,
+      2.46
+     ]
+    },
+    "glass": [
+     "Glass"
+    ],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "lamborghini-lamborghini-diablo-sv-1998",
+   "maker": "lamborghini",
+   "slug": "lamborghini-diablo-sv-1998",
+   "file": "models/vehicles/lamborghini/lamborghini-diablo-sv-1998.glb",
+   "sourceFile": "Lamborghini_Diablo_SV_1998.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 16537032,
+   "license": "CC BY",
+   "credit": "Lamborghini Diablo SV 1998 by Samantha_Smith | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/ebbd0d5fab0f4d088a8af10b4b94ac54\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-087/ebbd0d5fab0f4d088a8af10b4b94ac54.glb\nMeshes 16 | Embedded images 39 | Extensions []",
+   "status": "review",
+   "qa": "width 3.3 m: oversized node in source; needs manual fix",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-diablo-sv-1998.glb",
+    "models/vehicles/lamborghini/lamborghini-diablo-sv-1998.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-diablo-sv-1998.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     3.336,
+     1.076,
+     4.46
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.538,
+      0
+     ],
+     "halfExtents": [
+      1.668,
+      0.538,
+      2.23
+     ]
+    },
+    "glass": [
+     "window_rr"
+    ],
+    "paint": [
+     "bodyshell",
+     "bodyshell_2"
+    ],
+    "warnings": [
+     "width 3.34 m outside plausible range",
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "lamborghini-lamborghini-gallardo-2004",
+   "maker": "lamborghini",
+   "slug": "lamborghini-gallardo-2004",
+   "file": "models/vehicles/lamborghini/lamborghini-gallardo-2004.glb",
+   "sourceFile": "Free_Lamborghini_Gallardo_2004.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 6665604,
+   "license": "CC BY",
+   "credit": "Free Lamborghini Gallardo 2004 by Desiccated_Lemon | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/e6a7d7e98f4c46ca841eb930184b0f09\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-071/e6a7d7e98f4c46ca841eb930184b0f09.glb\nMeshes 43 | Embedded images 36 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-gallardo-2004.glb",
+    "models/vehicles/lamborghini/lamborghini-gallardo-2004.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-gallardo-2004.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.086,
+     1.159,
+     4.3
+    ],
+    "yawDeg": 180,
+    "frontMethod": "names",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.579,
+      0
+     ],
+     "halfExtents": [
+      1.043,
+      0.579,
+      2.15
+     ]
+    },
+    "glass": [
+     "Headlights_Glass",
+     "Tail_lights_Glass",
+     "Tail_lights_Glass_white",
+     "WindshieldWindows",
+     "Material"
+    ],
+    "paint": [
+     "Main_Body"
+    ],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "lamborghini-lamborghini-huracan-sto-2020",
+   "maker": "lamborghini",
+   "slug": "lamborghini-huracan-sto-2020",
+   "file": "models/vehicles/lamborghini/lamborghini-huracan-sto-2020.glb",
+   "sourceFile": "Lamborghini_Huracan_STO_2020.glb",
+   "sourceArchive": "Rides_1.zip",
+   "bytes": 21756816,
+   "license": "CC BY",
+   "credit": "Lamborghini Huracan STO 2020 by Raakesh.Madan | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/1d10481ff96246d4b67242bddd394d43\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-155/1d10481ff96246d4b67242bddd394d43.glb\nMeshes 40 | Embedded images 27 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-huracan-sto-2020.glb",
+    "models/vehicles/lamborghini/lamborghini-huracan-sto-2020.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-huracan-sto-2020.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.234,
+     1.221,
+     4.55
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.611,
+      0
+     ],
+     "halfExtents": [
+      1.117,
+      0.611,
+      2.275
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "lamborghini-lamborghini-miura",
+   "maker": "lamborghini",
+   "slug": "lamborghini-miura",
+   "file": "models/vehicles/lamborghini/lamborghini-miura.glb",
+   "sourceFile": "Lamborghini_Miura.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 7766336,
+   "license": "CC BY",
+   "credit": "Lamborghini Miura by jpo1703 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/b66505649b6944bba4e5b4f04d748eb7\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-060/b66505649b6944bba4e5b4f04d748eb7.glb\nMeshes 16 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/lamborghini/lamborghini-miura.glb",
+    "models/vehicles/lamborghini/lamborghini-miura.lod1.glb",
+    "models/vehicles/lamborghini/lamborghini-miura.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.812,
+     1.126,
+     4.36
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.563,
+      0
+     ],
+     "halfExtents": [
+      0.906,
+      0.563,
+      2.18
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "lamborghini-lamborghini-revuelto",
+   "maker": "lamborghini",
+   "slug": "lamborghini-revuelto",
+   "file": "models/vehicles/lamborghini/lamborghini-revuelto.glb",
+   "sourceFile": "Lamborghini_Revuelto.glb",
+   "sourceArchive": "Rides_5.zip",
+   "bytes": 6045784,
+   "license": "CC-BY-NC-4.0",
+   "credit": "Lamborghini Revuelto\nOutlaw Games\u2122 (https://sketchfab.com/Outlaw_Games)\nCC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)\nhttps://sketchfab.com/3d-models/lamborghini-revuelto-4258ff5b559c45f2a470344f0e04c8cd\nhttps://raw.githubusercontent.com/Buisness93/site/HEAD/uploads/lamborghini_revuelto.glb\nRequired extensions: ['EXT_meshopt_compression', 'EXT_texture_webp', 'KHR_mesh_quantization']",
+   "status": "failed",
+   "qa": "source GLB fails to decode (meshopt error); also CC BY-NC"
+  },
+  {
+   "id": "maserati-maserati-boomerang",
+   "maker": "maserati",
+   "slug": "maserati-boomerang",
+   "file": "models/vehicles/maserati/maserati-boomerang.glb",
+   "sourceFile": "Maserati_Boomerang.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 17009584,
+   "license": "CC BY",
+   "credit": "Maserati Boomerang by RodrigoS3D | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/e8c5e6c126b743a4bebf4eb9173369b0\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-109/e8c5e6c126b743a4bebf4eb9173369b0.glb\nMeshes 25 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/maserati/maserati-boomerang.glb",
+    "models/vehicles/maserati/maserati-boomerang.lod1.glb",
+    "models/vehicles/maserati/maserati-boomerang.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.707,
+     0.983,
+     4.17
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names-rear",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.711,
+       0.306,
+       1.027
+      ],
+      "radius": 0.306,
+      "width": 0.255,
+      "nodes": [
+       "front_l_tire_tires_MAT_0",
+       "front_l_tire_rim_rims_MAT_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.7,
+       0.306,
+       -1.426
+      ],
+      "radius": 0.306,
+      "width": 0.302,
+      "nodes": [
+       "rear_l_tire_tires_MAT_0",
+       "rear_l_tire_rim_rims_MAT_0"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.714,
+       0.306,
+       1.027
+      ],
+      "radius": 0.306,
+      "width": 0.255,
+      "nodes": [
+       "front_r_tire_tires_MAT_0",
+       "front_r_tire_rim_rims_MAT_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.703,
+       0.306,
+       -1.426
+      ],
+      "radius": 0.306,
+      "width": 0.302,
+      "nodes": [
+       "rear_r_tire_tires_MAT_0",
+       "rear_r_tire_rim_rims_MAT_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.492,
+      0
+     ],
+     "halfExtents": [
+      0.854,
+      0.492,
+      2.085
+     ]
+    },
+    "glass": [
+     "windows_MAT"
+    ],
+    "paint": [
+     "body_MAT"
+    ],
+    "warnings": []
+   }
+  },
+  {
+   "id": "maserati-maserati-granturismo-mc-stradale",
+   "maker": "maserati",
+   "slug": "maserati-granturismo-mc-stradale",
+   "file": "models/vehicles/maserati/maserati-granturismo-mc-stradale.glb",
+   "sourceFile": "Maserati_Granturismo_Mc_Stradale.glb",
+   "sourceArchive": "Rides_4.zip",
+   "bytes": 14126496,
+   "license": "CC BY",
+   "credit": "Maserati Granturismo Mc Stradale by MarcosGigena | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/c4aa1cf6461048e3b75a77ff027f90c6\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-009/c4aa1cf6461048e3b75a77ff027f90c6.glb\nMeshes 56 | Embedded images 6 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/maserati/maserati-granturismo-mc-stradale.glb",
+    "models/vehicles/maserati/maserati-granturismo-mc-stradale.lod1.glb",
+    "models/vehicles/maserati/maserati-granturismo-mc-stradale.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.11,
+     1.378,
+     4.93
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.808,
+       0.343,
+       1.546
+      ],
+      "radius": 0.291,
+      "width": 0.257,
+      "nodes": [
+       "Object_23",
+       "Object_29"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.808,
+       0.343,
+       1.546
+      ],
+      "radius": 0.291,
+      "width": 0.259,
+      "nodes": [
+       "Object_24",
+       "Object_30"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.811,
+       0.362,
+       -1.398
+      ],
+      "radius": 0.307,
+      "width": 0.276,
+      "nodes": [
+       "Object_31"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.811,
+       0.362,
+       -1.398
+      ],
+      "radius": 0.308,
+      "width": 0.278,
+      "nodes": [
+       "Object_32"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.689,
+      0
+     ],
+     "halfExtents": [
+      1.055,
+      0.689,
+      2.465
+     ]
+    },
+    "glass": [
+     "Vidrio-Faros-Traseros",
+     "Vidrio-Luces-Delanteras",
+     "Vidrio-Opticas-Delanteras",
+     "Vidrio-Ventanas"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "maserati-maserati-mc20",
+   "maker": "maserati",
+   "slug": "maserati-mc20",
+   "file": "models/vehicles/maserati/maserati-mc20.glb",
+   "sourceFile": "Maserati_MC20.glb",
+   "sourceArchive": "Rides_5.zip",
+   "bytes": 4692752,
+   "license": "CC Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized (wheels separated, simplified, textures compressed) for the game.",
+   "credit": "Maserati MC20 2021 by vecarz - https://sketchfab.com/3d-models/maserati-mc20-2021-wwwvecarzcom-ee25c7254e0641e6b1cedbe68b4e329f\nLicense: CC Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimized (wheels separated, simplified, textures compressed) for the game.",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/maserati/maserati-mc20.glb",
+    "models/vehicles/maserati/maserati-mc20.lod1.glb",
+    "models/vehicles/maserati/maserati-mc20.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.158,
+     1.219,
+     4.67
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names-front",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.839,
+       0.347,
+       1.219
+      ],
+      "radius": 0.337,
+      "width": 0.283,
+      "nodes": [
+       ""
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.839,
+       0.345,
+       1.217
+      ],
+      "radius": 0.338,
+      "width": 0.283,
+      "nodes": [
+       ""
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.809,
+       0.372,
+       -1.493
+      ],
+      "radius": 0.372,
+      "width": 0.351,
+      "nodes": [
+       ""
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.809,
+       0.372,
+       -1.493
+      ],
+      "radius": 0.372,
+      "width": 0.352,
+      "nodes": [
+       ""
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.61,
+      0
+     ],
+     "halfExtents": [
+      1.079,
+      0.61,
+      2.335
+     ]
+    },
+    "glass": [
+     "r_glass",
+     "glass",
+     "toner",
+     "d_glass",
+     "d_glass_0",
+     "glass_hud"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "mclaren-mclaren-570s",
+   "maker": "mclaren",
+   "slug": "mclaren-570s",
+   "file": "models/vehicles/mclaren/mclaren-570s.glb",
+   "sourceFile": "McLaren_570s.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 2107264,
+   "license": "CC BY",
+   "credit": "McLaren 570s by sebastian33 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/6b49b629d1b64b3ca85f15b89679d383\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-095/6b49b629d1b64b3ca85f15b89679d383.glb\nMeshes 1 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-570s.glb",
+    "models/vehicles/mclaren/mclaren-570s.lod1.glb",
+    "models/vehicles/mclaren/mclaren-570s.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.096,
+     1.186,
+     4.53
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.593,
+      0
+     ],
+     "halfExtents": [
+      1.048,
+      0.593,
+      2.265
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "mclaren-mclaren-mp4-12c",
+   "maker": "mclaren",
+   "slug": "mclaren-mp4-12c",
+   "file": "models/vehicles/mclaren/mclaren-mp4-12c.glb",
+   "sourceFile": "McLaren_MP4_12C.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 2377292,
+   "license": "CC BY",
+   "credit": "McLaren MP4-12C by JacobCarson | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/af95c87b69314f37833ba4a9659c2deb\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-017/af95c87b69314f37833ba4a9659c2deb.glb\nMeshes 24 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-mp4-12c.glb",
+    "models/vehicles/mclaren/mclaren-mp4-12c.lod1.glb",
+    "models/vehicles/mclaren/mclaren-mp4-12c.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.087,
+     1.203,
+     4.51
+    ],
+    "yawDeg": 180,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.602,
+      0
+     ],
+     "halfExtents": [
+      1.044,
+      0.602,
+      2.255
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "mclaren-mclaren-p1",
+   "maker": "mclaren",
+   "slug": "mclaren-p1",
+   "file": "models/vehicles/mclaren/mclaren-p1.glb",
+   "sourceFile": "McLaren_P1.glb",
+   "sourceArchive": "Rides_1.zip",
+   "bytes": 8882992,
+   "license": "CC BY",
+   "credit": "McLaren P1 by subholax | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/f3c3e3298033428892ee5c761c7e2ca5\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-010/f3c3e3298033428892ee5c761c7e2ca5.glb\nMeshes 24 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-p1.glb",
+    "models/vehicles/mclaren/mclaren-p1.lod1.glb",
+    "models/vehicles/mclaren/mclaren-p1.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.154,
+     1.199,
+     4.59
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.6,
+      0
+     ],
+     "halfExtents": [
+      1.077,
+      0.6,
+      2.295
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "mclaren-mclaren-senna-2019",
+   "maker": "mclaren",
+   "slug": "mclaren-senna-2019",
+   "file": "models/vehicles/mclaren/mclaren-senna-2019.glb",
+   "sourceFile": "Mclaren_Senna_2019.glb",
+   "sourceArchive": "Rides_1.zip",
+   "bytes": 11514864,
+   "license": "CC BY",
+   "credit": "Mclaren Senna 2019 by MdMahib | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/350c13c0d6324acb8fdc354ef527c6ae\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-015/350c13c0d6324acb8fdc354ef527c6ae.glb\nMeshes 127 | Embedded images 28 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-senna-2019.glb",
+    "models/vehicles/mclaren/mclaren-senna-2019.lod1.glb",
+    "models/vehicles/mclaren/mclaren-senna-2019.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.158,
+     1.215,
+     4.74
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names-front",
+    "wheels": [
+     {
+      "pos": "LF",
+      "center": [
+       -0.78,
+       0.34,
+       1.153
+      ],
+      "radius": 0.34,
+      "width": 0.324,
+      "nodes": [
+       "wheels_plastic_0",
+       "wheels_grey__3rd_env_11_spec__0",
+       "wheels_thread_0",
+       "wheels_sidewall_0",
+       "wheels_discbrake_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.607,
+      0
+     ],
+     "halfExtents": [
+      1.079,
+      0.607,
+      2.37
+     ]
+    },
+    "glass": [],
+    "paint": [
+     "underbody"
+    ],
+    "warnings": [
+     "found 1/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "mclaren-mclaren-speedtail",
+   "maker": "mclaren",
+   "slug": "mclaren-speedtail",
+   "file": "models/vehicles/mclaren/mclaren-speedtail.glb",
+   "sourceFile": "Mclaren_Speedtail.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 5968400,
+   "license": "CC BY",
+   "credit": "Mclaren Speedtail by 592818 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/5660de6d861f486abf870a5e332d73d8\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-044/5660de6d861f486abf870a5e332d73d8.glb\nMeshes 44 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mclaren/mclaren-speedtail.glb",
+    "models/vehicles/mclaren/mclaren-speedtail.lod1.glb",
+    "models/vehicles/mclaren/mclaren-speedtail.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.957,
+     1.196,
+     5.14
+    ],
+    "yawDeg": 90,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.598,
+      0
+     ],
+     "halfExtents": [
+      0.978,
+      0.598,
+      2.57
+     ]
+    },
+    "glass": [],
+    "paint": [
+     "Paint2Mtl"
+    ],
+    "warnings": [
+     "removed junk nodes: Object_29",
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "mercedes-2012-mercedes-benz-sls-amg-roadster",
+   "maker": "mercedes",
+   "slug": "2012-mercedes-benz-sls-amg-roadster",
+   "file": "models/vehicles/mercedes/2012-mercedes-benz-sls-amg-roadster.glb",
+   "sourceFile": "2012_Mercedes_Benz_SLS_AMG_Roadster.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 10648016,
+   "license": "CC BY",
+   "credit": "2012 Mercedes Benz SLS AMG Roadster by the_86_guy | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/d9dc4af4a6e645b19ebd7d423870e0f7\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-033/d9dc4af4a6e645b19ebd7d423870e0f7.glb\nMeshes 47 | Embedded images 8 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mercedes/2012-mercedes-benz-sls-amg-roadster.glb",
+    "models/vehicles/mercedes/2012-mercedes-benz-sls-amg-roadster.lod1.glb",
+    "models/vehicles/mercedes/2012-mercedes-benz-sls-amg-roadster.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.948,
+     1.271,
+     4.64
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.837,
+       0.335,
+       1.379
+      ],
+      "radius": 0.335,
+      "width": 0.271,
+      "nodes": [
+       "Mercedes Benz FL wheel_Rim_0",
+       "Mercedes Benz FL wheel_Diamond cut_0",
+       "Mercedes Benz FL wheel_Tread_0",
+       "Mercedes Benz FL wheel_Tire_0"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.837,
+       0.335,
+       1.379
+      ],
+      "radius": 0.335,
+      "width": 0.271,
+      "nodes": [
+       "Mercedes Benz FR wheel_Rim_0",
+       "Mercedes Benz FR wheel_Diamond cut_0",
+       "Mercedes Benz FR wheel_Tread_0",
+       "Mercedes Benz FR wheel_Tire_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.837,
+       0.335,
+       -1.31
+      ],
+      "radius": 0.335,
+      "width": 0.271,
+      "nodes": [
+       "Mercedes Benz RL wheel_Rim_0",
+       "Mercedes Benz RL wheel_Diamond cut_0",
+       "Mercedes Benz RL wheel_Tread_0",
+       "Mercedes Benz RL wheel_Tire_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.837,
+       0.335,
+       -1.31
+      ],
+      "radius": 0.335,
+      "width": 0.271,
+      "nodes": [
+       "Mercedes Benz RR wheel_Rim_0",
+       "Mercedes Benz RR wheel_Diamond cut_0",
+       "Mercedes Benz RR wheel_Tread_0",
+       "Mercedes Benz RR wheel_Tire_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.635,
+      0
+     ],
+     "halfExtents": [
+      0.974,
+      0.635,
+      2.32
+     ]
+    },
+    "glass": [
+     "light_glass",
+     "Glass"
+    ],
+    "paint": [
+     "Paint"
+    ],
+    "warnings": []
+   }
+  },
+  {
+   "id": "mercedes-mercedes-amg-gt-black-series-2021",
+   "maker": "mercedes",
+   "slug": "mercedes-amg-gt-black-series-2021",
+   "file": "models/vehicles/mercedes/mercedes-amg-gt-black-series-2021.glb",
+   "sourceFile": "Mercedes_AMG_GT_Black_Series_2021.glb",
+   "sourceArchive": "Rides_3.zip",
+   "bytes": 4290596,
+   "license": "CC BY",
+   "credit": "Mercedes-AMG GT Black Series 2021 by GY4N | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/20db8f28297044ecb864c2e9e9dc19ad\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-079/20db8f28297044ecb864c2e9e9dc19ad.glb\nMeshes 22 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mercedes/mercedes-amg-gt-black-series-2021.glb",
+    "models/vehicles/mercedes/mercedes-amg-gt-black-series-2021.lod1.glb",
+    "models/vehicles/mercedes/mercedes-amg-gt-black-series-2021.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.051,
+     1.294,
+     4.55
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "LB",
+      "center": [
+       -0.837,
+       0.348,
+       -1.261
+      ],
+      "radius": 0.348,
+      "width": 0.304,
+      "nodes": [
+       "Object_7"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.811,
+       0.348,
+       1.346
+      ],
+      "radius": 0.337,
+      "width": 0.294,
+      "nodes": [
+       "Object_11"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.811,
+       0.348,
+       1.346
+      ],
+      "radius": 0.337,
+      "width": 0.294,
+      "nodes": [
+       "Object_25"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.837,
+       0.348,
+       -1.261
+      ],
+      "radius": 0.348,
+      "width": 0.304,
+      "nodes": [
+       "Object_46"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.647,
+      0
+     ],
+     "halfExtents": [
+      1.026,
+      0.647,
+      2.275
+     ]
+    },
+    "glass": [],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "mercedes-mercedes-amg-project-one",
+   "maker": "mercedes",
+   "slug": "mercedes-amg-project-one",
+   "file": "models/vehicles/mercedes/mercedes-amg-project-one.glb",
+   "sourceFile": "Mercedes_Amg_Project_One.glb",
+   "sourceArchive": "Rides_3.zip",
+   "bytes": 3330672,
+   "license": "CC BY",
+   "credit": "Mercedes Amg Project One by srush651 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/15690215e244466f9c4ae0f3acc20020\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-109/15690215e244466f9c4ae0f3acc20020.glb\nMeshes 55 | Embedded images 6 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mercedes/mercedes-amg-project-one.glb",
+    "models/vehicles/mercedes/mercedes-amg-project-one.lod1.glb",
+    "models/vehicles/mercedes/mercedes-amg-project-one.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.093,
+     1.22,
+     4.75
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.61,
+      0
+     ],
+     "halfExtents": [
+      1.047,
+      0.61,
+      2.375
+     ]
+    },
+    "glass": [
+     "window",
+     "window_0",
+     "window_1",
+     "window_b"
+    ],
+    "paint": [
+     "body_color"
+    ],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "mercedes-mercedes-benz-300-sl-gullwing",
+   "maker": "mercedes",
+   "slug": "mercedes-benz-300-sl-gullwing",
+   "file": "models/vehicles/mercedes/mercedes-benz-300-sl-gullwing.glb",
+   "sourceFile": "Mercedes_Benz_300_SL_Gullwing.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 3492776,
+   "license": "CC BY",
+   "credit": "Mercedes-Benz 300 SL Gullwing by Lexyc16 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/505241c829c540a4921533000736904e\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-042/505241c829c540a4921533000736904e.glb\nMeshes 17 | Embedded images 3 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mercedes/mercedes-benz-300-sl-gullwing.glb",
+    "models/vehicles/mercedes/mercedes-benz-300-sl-gullwing.lod1.glb",
+    "models/vehicles/mercedes/mercedes-benz-300-sl-gullwing.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.806,
+     1.265,
+     4.57
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.633,
+      0
+     ],
+     "halfExtents": [
+      0.903,
+      0.633,
+      2.285
+     ]
+    },
+    "glass": [
+     "Material",
+     "Material.003",
+     "Material.004"
+    ],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "mercedes-mercedes-benz-slr-mclaren",
+   "maker": "mercedes",
+   "slug": "mercedes-benz-slr-mclaren",
+   "file": "models/vehicles/mercedes/mercedes-benz-slr-mclaren.glb",
+   "sourceFile": "Mercedes_Benz_SLR_Mclaren_3D_model.glb",
+   "sourceArchive": "Rides_1.zip",
+   "bytes": 27876280,
+   "license": "CC BY",
+   "credit": "Mercedes Benz SLR Mclaren 3D model by IPfuentes | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/378c7f3227a24ebe9859b4f9b936b2ef\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-125/378c7f3227a24ebe9859b4f9b936b2ef.glb\nMeshes 78 | Embedded images 3 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/mercedes/mercedes-benz-slr-mclaren.glb",
+    "models/vehicles/mercedes/mercedes-benz-slr-mclaren.lod1.glb",
+    "models/vehicles/mercedes/mercedes-benz-slr-mclaren.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.967,
+     1.303,
+     4.66
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.652,
+      0
+     ],
+     "halfExtents": [
+      0.984,
+      0.652,
+      2.33
+     ]
+    },
+    "glass": [
+     "back_lights",
+     "back_lights_mb.001",
+     "back_lights.002",
+     "back_lights_mb",
+     "glass",
+     "glass_lights.001",
+     "glass_lights.002"
+    ],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "porsche-2005-porsche-carrera-gt",
+   "maker": "porsche",
+   "slug": "2005-porsche-carrera-gt",
+   "file": "models/vehicles/porsche/2005-porsche-carrera-gt.glb",
+   "sourceFile": "2005_Porsche_Carrera_GT.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 1434844,
+   "license": "CC BY",
+   "credit": "2005 Porsche Carrera GT by koyd | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/0920bd50e34041269a6c5144eb1016e6\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/0920bd50e34041269a6c5144eb1016e6.glb\nMeshes 19 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/porsche/2005-porsche-carrera-gt.glb",
+    "models/vehicles/porsche/2005-porsche-carrera-gt.lod1.glb",
+    "models/vehicles/porsche/2005-porsche-carrera-gt.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.982,
+     1.129,
+     4.61
+    ],
+    "yawDeg": 180,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.564,
+      0
+     ],
+     "halfExtents": [
+      0.991,
+      0.564,
+      2.305
+     ]
+    },
+    "glass": [
+     "Union14Mtl",
+     "Union20Mtl"
+    ],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "porsche-2018-porsche-911-gt3-rs-weissach",
+   "maker": "porsche",
+   "slug": "2018-porsche-911-gt3-rs-weissach",
+   "file": "models/vehicles/porsche/2018-porsche-911-gt3-rs-weissach.glb",
+   "sourceFile": "2018_Porsche_911_GT3_RS_Weissach.glb",
+   "sourceArchive": "Rides_2.zip",
+   "bytes": 30205688,
+   "license": "CC BY",
+   "credit": "2018 Porsche 911 GT3 RS Weissach\u2122 by 890244234 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/dbc39a3eb046493fbaedba80b06ba30d\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-025/dbc39a3eb046493fbaedba80b06ba30d.glb\nMeshes 50 | Embedded images 8 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/porsche/2018-porsche-911-gt3-rs-weissach.glb",
+    "models/vehicles/porsche/2018-porsche-911-gt3-rs-weissach.lod1.glb",
+    "models/vehicles/porsche/2018-porsche-911-gt3-rs-weissach.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.979,
+     1.294,
+     4.55
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.647,
+      0
+     ],
+     "halfExtents": [
+      0.99,
+      0.647,
+      2.275
+     ]
+    },
+    "glass": [
+     "auto_21",
+     "auto_23",
+     "auto_22",
+     "auto_14",
+     "Translucent_Glass_Gray_2"
+    ],
+    "paint": [],
+    "warnings": [
+     "removed 15 SketchUp edge-line primitives",
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "porsche-2020-porsche-taycan",
+   "maker": "porsche",
+   "slug": "2020-porsche-taycan",
+   "file": "models/vehicles/porsche/2020-porsche-taycan.glb",
+   "sourceFile": "2020_Porsche_Taycan.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 12153756,
+   "license": "CC BY",
+   "credit": "2020 Porsche Taycan by martin002 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/875072396ef541e3b106152e6dea6978\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-014/875072396ef541e3b106152e6dea6978.glb\nMeshes 56 | Embedded images 0 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/porsche/2020-porsche-taycan.glb",
+    "models/vehicles/porsche/2020-porsche-taycan.lod1.glb",
+    "models/vehicles/porsche/2020-porsche-taycan.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.144,
+     1.412,
+     4.96
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [],
+    "collision": {
+     "center": [
+      0,
+      0.706,
+      0
+     ],
+     "halfExtents": [
+      1.072,
+      0.706,
+      2.48
+     ]
+    },
+    "glass": [
+     "BlueGlass",
+     "Glass",
+     "GlassMatRedLights",
+     "GlassRedLights",
+     "GlassWinds"
+    ],
+    "paint": [],
+    "warnings": [
+     "found 0/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "porsche-porsche-718-cayman-gt4-rs",
+   "maker": "porsche",
+   "slug": "porsche-718-cayman-gt4-rs",
+   "file": "models/vehicles/porsche/porsche-718-cayman-gt4-rs.glb",
+   "sourceFile": "Porsche_718_Cayman_GT4_RS.glb",
+   "sourceArchive": "Rides_6.zip",
+   "bytes": 2731860,
+   "license": "CC BY",
+   "credit": "Porsche 718 Cayman GT4 RS by Khetog | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/a71b6d54f71f43e28c019cdb42be55b9\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-048/a71b6d54f71f43e28c019cdb42be55b9.glb\nMeshes 85 | Embedded images 4 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/porsche/porsche-718-cayman-gt4-rs.glb",
+    "models/vehicles/porsche/porsche-718-cayman-gt4-rs.lod1.glb",
+    "models/vehicles/porsche/porsche-718-cayman-gt4-rs.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.854,
+     1.168,
+     4.44
+    ],
+    "yawDeg": 90,
+    "frontMethod": "manual",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.805,
+       0.288,
+       1.064
+      ],
+      "radius": 0.288,
+      "width": 0.218,
+      "nodes": [
+       "Cylinder090_Material #3_0",
+       "Cylinder091__0",
+       "Object075_Material #51_0"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.805,
+       0.288,
+       -1.357
+      ],
+      "radius": 0.288,
+      "width": 0.218,
+      "nodes": [
+       "Cylinder099_Material #3_0",
+       "Cylinder100__0",
+       "Object078_Material #51_0"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.78,
+       0.288,
+       1.064
+      ],
+      "radius": 0.288,
+      "width": 0.218,
+      "nodes": [
+       "Cylinder108_Material #3_0",
+       "Cylinder109__0",
+       "Object081_Material #51_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.78,
+       0.288,
+       -1.357
+      ],
+      "radius": 0.288,
+      "width": 0.218,
+      "nodes": [
+       "Cylinder117_Material #3_0",
+       "Cylinder118__0",
+       "Object084_Material #51_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.584,
+      0
+     ],
+     "halfExtents": [
+      0.927,
+      0.584,
+      2.22
+     ]
+    },
+    "glass": [
+     "Material_136",
+     "windows"
+    ],
+    "paint": [
+     "pink_car_paint",
+     "black_car_paint"
+    ],
+    "warnings": []
+   }
+  },
+  {
+   "id": "porsche-porsche-911-993-rwb-gt2-rauh-welt",
+   "maker": "porsche",
+   "slug": "porsche-911-993-rwb-gt2-rauh-welt",
+   "file": "models/vehicles/porsche/porsche-911-993-rwb-gt2-rauh-welt.glb",
+   "sourceFile": "Porsche_911_993_RWB_GT2_RAUH_Welt.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 13697996,
+   "license": "CC BY",
+   "credit": "Porsche 911 993 RWB GT2 (RAUH_Welt) by Hyena-Kerfuffle | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/d2134da7512c4a4ea3acb5efc038939c\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-040/d2134da7512c4a4ea3acb5efc038939c.glb\nMeshes 112 | Embedded images 28 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/porsche/porsche-911-993-rwb-gt2-rauh-welt.glb",
+    "models/vehicles/porsche/porsche-911-993-rwb-gt2-rauh-welt.lod1.glb",
+    "models/vehicles/porsche/porsche-911-993-rwb-gt2-rauh-welt.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.841,
+     1.23,
+     4.25
+    ],
+    "yawDeg": 180,
+    "frontMethod": "names",
+    "wheels": [
+     {
+      "pos": "RB",
+      "center": [
+       0.75,
+       0.28,
+       -0.803
+      ],
+      "radius": 0.28,
+      "width": 0.288,
+      "nodes": [
+       "xRim2_Physical_0"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.724,
+       0.28,
+       1.238
+      ],
+      "radius": 0.28,
+      "width": 0.288,
+      "nodes": [
+       "xRim3_Physical_0"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.75,
+       0.28,
+       -0.803
+      ],
+      "radius": 0.28,
+      "width": 0.288,
+      "nodes": [
+       "xRim_Physical_0"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.724,
+       0.282,
+       1.238
+      ],
+      "radius": 0.28,
+      "width": 0.288,
+      "nodes": [
+       "xRim1_Physical_0"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.615,
+      0
+     ],
+     "halfExtents": [
+      0.921,
+      0.615,
+      2.125
+     ]
+    },
+    "glass": [
+     "glass"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "porsche-porsche-911-turbo-s-2020",
+   "maker": "porsche",
+   "slug": "porsche-911-turbo-s-2020",
+   "file": "models/vehicles/porsche/porsche-911-turbo-s-2020.glb",
+   "sourceFile": "Porsche_911_Turbo_S_2020.glb",
+   "sourceArchive": "Rides_1.zip",
+   "bytes": 57937820,
+   "license": "CC BY",
+   "credit": "Porsche 911 Turbo S 2020 by zh.200.c | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/68d8ef218d7e42adbd4425dc43629705\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-023/68d8ef218d7e42adbd4425dc43629705.glb\nMeshes 148 | Embedded images 1 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/porsche/porsche-911-turbo-s-2020.glb",
+    "models/vehicles/porsche/porsche-911-turbo-s-2020.lod1.glb",
+    "models/vehicles/porsche/porsche-911-turbo-s-2020.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.038,
+     1.269,
+     4.54
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.754,
+       0.358,
+       1.231
+      ],
+      "radius": 0.357,
+      "width": 0.358,
+      "nodes": [
+       "Object_154",
+       "Object_162",
+       "Object_167",
+       "Object_168",
+       "Object_182"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.739,
+       0.358,
+       1.231
+      ],
+      "radius": 0.357,
+      "width": 0.352,
+      "nodes": [
+       "Object_156",
+       "Object_208",
+       "Object_213",
+       "Object_214",
+       "Object_223"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.781,
+       0.348,
+       -1.214
+      ],
+      "radius": 0.348,
+      "width": 0.343,
+      "nodes": [
+       "Object_184",
+       "Object_189",
+       "Object_190",
+       "Object_199"
+      ]
+     },
+     {
+      "pos": "LB",
+      "center": [
+       -0.77,
+       0.348,
+       -1.214
+      ],
+      "radius": 0.348,
+      "width": 0.343,
+      "nodes": [
+       "Object_230",
+       "Object_233",
+       "Object_234",
+       "Object_243"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.635,
+      0
+     ],
+     "halfExtents": [
+      1.019,
+      0.635,
+      2.27
+     ]
+    },
+    "glass": [
+     "Material.013",
+     "Material.019",
+     "Material.026",
+     "Material.022"
+    ],
+    "paint": [],
+    "warnings": []
+   }
+  },
+  {
+   "id": "porsche-porsche-918-spyder",
+   "maker": "porsche",
+   "slug": "porsche-918-spyder",
+   "file": "models/vehicles/porsche/porsche-918-spyder.glb",
+   "sourceFile": "Porsche_918_Spyder.glb",
+   "sourceArchive": "Rides_3.zip",
+   "bytes": 32951556,
+   "license": "CC BY",
+   "credit": "Porsche 918 Spyder by srush651 | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/a052ffe9832c4197b861c1a947618e46\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-086/a052ffe9832c4197b861c1a947618e46.glb\nMeshes 80 | Embedded images 17 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/porsche/porsche-918-spyder.glb",
+    "models/vehicles/porsche/porsche-918-spyder.lod1.glb",
+    "models/vehicles/porsche/porsche-918-spyder.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     2.054,
+     1.179,
+     4.64
+    ],
+    "yawDeg": 0,
+    "frontMethod": "height",
+    "wheels": [
+     {
+      "pos": "RF",
+      "center": [
+       0.831,
+       0.349,
+       1.275
+      ],
+      "radius": 0.349,
+      "width": 0.27,
+      "nodes": [
+       "Object_140",
+       "Object_142"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.59,
+      0
+     ],
+     "halfExtents": [
+      1.027,
+      0.59,
+      2.32
+     ]
+    },
+    "glass": [
+     "edge_color000255",
+     "Color_L05",
+     "Window_Glass",
+     "Translucent_Glass_Gray",
+     "edge_color1281281280",
+     "Inner_Glass",
+     "Translucent_Glass_Gray_2",
+     "edge_color363731255",
+     "edge_color13823247255",
+     "Glass_Light",
+     "Translucent_Glass_Gray_1",
+     "Glass",
+     "INT_gauge_Glass",
+     "INT_touch_Glass",
+     "edge_color272727255",
+     "edge_color196196196255",
+     "edge_color414141255"
+    ],
+    "paint": [
+     "EXT_Car_Paint",
+     "Carpaint2M8"
+    ],
+    "warnings": [
+     "generated normals for 14 primitives",
+     "found 1/4 wheel clusters"
+    ]
+   }
+  },
+  {
+   "id": "porsche-porsche-959",
+   "maker": "porsche",
+   "slug": "porsche-959",
+   "file": "models/vehicles/porsche/porsche-959.glb",
+   "sourceFile": "Porsche_959.glb",
+   "sourceArchive": "Rides_7.zip",
+   "bytes": 14137220,
+   "license": "CC BY",
+   "credit": "Porsche 959 by Alexios_Apokaukos | CC BY | https://creativecommons.org/licenses/by/4.0/\nhttps://sketchfab.com/models/0530aa8fa4b74427a71c961a5bdd7087\nhttps://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-117/0530aa8fa4b74427a71c961a5bdd7087.glb\nMeshes 50 | Embedded images 35 | Extensions []",
+   "status": "ready",
+   "qa": "",
+   "lods": [
+    "models/vehicles/porsche/porsche-959.glb",
+    "models/vehicles/porsche/porsche-959.lod1.glb",
+    "models/vehicles/porsche/porsche-959.lod2.glb"
+   ],
+   "meta": {
+    "size": [
+     1.856,
+     1.282,
+     4.26
+    ],
+    "yawDeg": 0,
+    "frontMethod": "names-front",
+    "wheels": [
+     {
+      "pos": "LB",
+      "center": [
+       -0.773,
+       0.32,
+       -1.064
+      ],
+      "radius": 0.32,
+      "width": 0.287,
+      "nodes": [
+       "Object_20",
+       "Object_21",
+       "Object_22",
+       "Object_25"
+      ]
+     },
+     {
+      "pos": "RF",
+      "center": [
+       0.76,
+       0.32,
+       1.211
+      ],
+      "radius": 0.32,
+      "width": 0.256,
+      "nodes": [
+       "Object_32",
+       "Object_33",
+       "Object_34",
+       "Object_35",
+       "Object_37"
+      ]
+     },
+     {
+      "pos": "LF",
+      "center": [
+       -0.76,
+       0.32,
+       1.211
+      ],
+      "radius": 0.32,
+      "width": 0.256,
+      "nodes": [
+       "Object_44",
+       "Object_45",
+       "Object_46",
+       "Object_49"
+      ]
+     },
+     {
+      "pos": "RB",
+      "center": [
+       0.773,
+       0.32,
+       -1.064
+      ],
+      "radius": 0.32,
+      "width": 0.287,
+      "nodes": [
+       "Object_55",
+       "Object_56",
+       "Object_57",
+       "Object_58",
+       "Object_61"
+      ]
+     }
+    ],
+    "collision": {
+     "center": [
+      0,
+      0.641,
+      0
+     ],
+     "halfExtents": [
+      0.928,
+      0.641,
+      2.13
+     ]
+    },
+    "glass": [
+     "headlights",
+     "window"
+    ],
+    "paint": [
+     "body"
+    ],
+    "warnings": []
+   }
+  }
+ ]
+}

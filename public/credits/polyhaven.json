@@ -1,0 +1,72 @@
+{
+ "paver": {
+  "source": "https://polyhaven.com/a/red_brick_pavers",
+  "license": "CC0",
+  "maps": [
+   "diff",
+   "nor",
+   "rough",
+   "ao",
+   "disp"
+  ]
+ },
+ "sidewalk": {
+  "source": "https://polyhaven.com/a/concrete_pavement",
+  "license": "CC0",
+  "maps": [
+   "diff",
+   "nor",
+   "rough",
+   "ao",
+   "disp"
+  ]
+ },
+ "asphalt": {
+  "source": "https://polyhaven.com/a/worn_asphalt",
+  "license": "CC0",
+  "maps": [
+   "diff",
+   "nor",
+   "rough",
+   "ao",
+   "disp"
+  ]
+ },
+ "grass": {
+  "source": "https://polyhaven.com/a/leafy_grass",
+  "license": "CC0",
+  "maps": [
+   "diff",
+   "nor",
+   "rough",
+   "ao",
+   "disp"
+  ]
+ },
+ "wall": {
+  "source": "https://polyhaven.com/a/stone_wall_03",
+  "license": "CC0",
+  "maps": [
+   "diff",
+   "nor",
+   "rough",
+   "ao",
+   "disp"
+  ]
+ },
+ "dock": {
+  "source": "https://polyhaven.com/a/weathered_planks",
+  "license": "CC0",
+  "maps": [
+   "diff",
+   "nor",
+   "rough",
+   "ao",
+   "disp"
+  ]
+ },
+ "hdri": {
+  "source": "https://polyhaven.com/a/venice_sunset",
+  "license": "CC0"
+ }
+}

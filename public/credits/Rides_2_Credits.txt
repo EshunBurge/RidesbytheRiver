@@ -1,0 +1,64 @@
+Rides by the River | Part 2
+Unmodified GLBs from Objaverse. License labels from archive metadata. Verify original rights and version before publication. Keep creator credits.
+Geometry and embedded resources checked structurally. No driving rigs or visual quality tests. Model names are creator descriptions.
+911 Turbo S lacks interior. GT3 RS is the 2018 Weissach version. SLS is a Roadster.
+
+2005_Porsche_Carrera_GT.glb
+2005 Porsche Carrera GT by koyd | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/0920bd50e34041269a6c5144eb1016e6
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/0920bd50e34041269a6c5144eb1016e6.glb
+Meshes 19 | Embedded images 0 | Extensions []
+
+Chevrolet_Corvette_C2_1963.glb
+Chevrolet Corvette (C2) 1963 by jpo1703 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/e087bd34f95840aa8afc006b48b147bc
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/e087bd34f95840aa8afc006b48b147bc.glb
+Meshes 20 | Embedded images 0 | Extensions []
+
+Mclaren_Speedtail.glb
+Mclaren Speedtail by 592818 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/5660de6d861f486abf870a5e332d73d8
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-044/5660de6d861f486abf870a5e332d73d8.glb
+Meshes 44 | Embedded images 0 | Extensions []
+
+Ferrari_SF90_Stradale.glb
+Ferrari SF90 Stradale by lev224838 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/6a0cecb3c5054622862686ac7806755c
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-093/6a0cecb3c5054622862686ac7806755c.glb
+Meshes 91 | Embedded images 0 | Extensions []
+
+2018_Porsche_911_GT3_RS_Weissach.glb
+2018 Porsche 911 GT3 RS Weissach™ by 890244234 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/dbc39a3eb046493fbaedba80b06ba30d
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-025/dbc39a3eb046493fbaedba80b06ba30d.glb
+Meshes 50 | Embedded images 8 | Extensions []
+
+Aston_Martin_Valkyrie.glb
+Aston Martin Valkyrie by Jojoking0611 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/62925942d1b94097bd778c320cb0439a
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-036/62925942d1b94097bd778c320cb0439a.glb
+Meshes 27 | Embedded images 0 | Extensions []
+
+FREE_Ferrari_F40_SDC.glb
+( FREE ) Ferrari F40 SDC by 3Duae | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/eb4aaa86c5224f58b3c2123860edc107
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-125/eb4aaa86c5224f58b3c2123860edc107.glb
+Meshes 70 | Embedded images 0 | Extensions []
+
+2021_Lamborghini_Countach_LPI_800_4.glb
+2021 Lamborghini Countach LPI 800-4 by Lexyc16 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/d76b94884432422b966d1a7f8815afb5
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-052/d76b94884432422b966d1a7f8815afb5.glb
+Meshes 39 | Embedded images 10 | Extensions []
+
+Bugatti_Veyron_16_4_Super_Sport_Lowpoly.glb
+Bugatti Veyron 16.4 Super Sport - Lowpoly by andikapratamaw | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/0ee4c65face949efa4500deb17c79150
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-057/0ee4c65face949efa4500deb17c79150.glb
+Meshes 23 | Embedded images 3 | Extensions []
+
+2012_Mercedes_Benz_SLS_AMG_Roadster.glb
+2012 Mercedes Benz SLS AMG Roadster by the_86_guy | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/d9dc4af4a6e645b19ebd7d423870e0f7
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-033/d9dc4af4a6e645b19ebd7d423870e0f7.glb
+Meshes 47 | Embedded images 8 | Extensions []

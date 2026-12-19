@@ -1,0 +1,28 @@
+Rides by the River | Part 3
+Unmodified GLBs from Objaverse. License labels from archive metadata. Verify original rights and version before publication. Keep creator credits.
+Geometry and embedded resources checked structurally. No driving rigs or visual quality tests. Model names are creator descriptions.
+Part 3 includes the AMG Project One concept. Part 4 contains alternatives only. Exact trims unverified. Audi R8 creator marks it unfinished.
+
+Mercedes_AMG_GT_Black_Series_2021.glb
+Mercedes-AMG GT Black Series 2021 by GY4N | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/20db8f28297044ecb864c2e9e9dc19ad
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-079/20db8f28297044ecb864c2e9e9dc19ad.glb
+Meshes 22 | Embedded images 0 | Extensions []
+
+Bugatti_Chiron_Super_Sport_Sim_Th_nh_t.glb
+Bugatti Chiron Super Sport - Sim Thành Đạt by simthanhdat | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/5908a6cfd3ca43158f28c0a16eee7d1b
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-079/5908a6cfd3ca43158f28c0a16eee7d1b.glb
+Meshes 83 | Embedded images 0 | Extensions []
+
+Porsche_918_Spyder.glb
+Porsche 918 Spyder by srush651 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/a052ffe9832c4197b861c1a947618e46
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-086/a052ffe9832c4197b861c1a947618e46.glb
+Meshes 80 | Embedded images 17 | Extensions []
+
+Mercedes_Amg_Project_One.glb
+Mercedes Amg Project One by srush651 | CC BY | https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/models/15690215e244466f9c4ae0f3acc20020
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-109/15690215e244466f9c4ae0f3acc20020.glb
+Meshes 55 | Embedded images 6 | Extensions []
