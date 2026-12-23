@@ -6,34 +6,31 @@ import { Inst, mat } from './Inst'
 import { bankAngle, bankZ, BACK_Z, boxes, circles, docks, farBankZ, PROM_W, ROAD_W, SIDEWALK_W, rng, slots, WATER_Y } from './layout'
 import { facade, leafTex, leafCard } from './textures'
 import { useStore, QUALITY } from '../store'
+import P from '../data/dusPoints.json'
 import { TIMES, WEATHER } from './atmosphere'
 
 const nearSlot = (x: number, z: number, r: number) => slots.some(s => Math.hypot(s.x - x, s.z - z) < r)
 const nearDock = (x: number, r: number) => docks.some(d => Math.abs(d.x - x) < r)
 
 // ---------- deterministic layout (also registers collision once) ----------
-interface Tree { x: number; z: number; s: number; r: number }
-const trees: Tree[] = [], farTrees: Tree[] = [], lamps: { x: number; z: number }[] = [], benches: { x: number; z: number; rot: number }[] = []
+export interface Tree { x: number; z: number; s: number; r: number }
+export const trees: Tree[] = [], farTrees: Tree[] = [], lamps: { x: number; z: number }[] = [], benches: { x: number; z: number; rot: number }[] = []
+export const bins: { x: number; z: number }[] = [], racks: { x: number; z: number; rot: number }[] = [], cafeSets: { x: number; z: number; rot: number }[] = [], planters: { x: number; z: number; rot: number }[] = [], bollards: { x: number; z: number }[] = []
 interface Bld { x: number; z: number; w: number; d: number; h: number; rot: number; style: number }
 const blds: Bld[] = [], back: Bld[] = [], farRow: Bld[] = []
 const cafes: { x: number; z: number; rot: number }[] = []
 ;(() => {
   const R = rng(2024)
-  for (let x = -262; x < 262; x += 21 + R() * 6) { const z = bankZ(x) - 4.4 - R() * 2.2; if (!nearSlot(x, z, 5.5) && !nearDock(x, 4)) trees.push({ x, z, s: 0.9 + R() * 0.45, r: 0.42 }) }
-  for (let x = -270; x < 270; x += 15 + R() * 6) { const z = bankZ(x) - PROM_W + 1.8; trees.push({ x, z, s: 1 + R() * 0.4, r: 0.45 }) }
-  for (let x = -270; x < 270; x += 13 + R() * 7) { const z = bankZ(x) - PROM_W - ROAD_W - 0.4; trees.push({ x, z, s: 0.85 + R() * 0.3, r: 0.4 }) }
+  // Real positions from OpenStreetMap (Düsseldorf): trees, street lamps and benches along the Rhine promenade and Altstadt.
+  P.trees.forEach(([x, z]) => { if (!nearSlot(x, z, 5.5)) { const s = 0.85 + R() * 0.5; trees.push({ x, z, s, r: 0.42 }) } })
   trees.forEach(t => circles.push({ x: t.x, z: t.z, r: t.r }))
-  for (let x = -760; x < 760; x += 5 + R() * 9) { const o = R() > 0.4 ? 5 + R() * 9 : 36 + R() * 90; farTrees.push({ x, z: farBankZ(x) + o, s: 1.2 + R() * 1.1, r: 0 }) }
-  for (let x = -760; x < 760; x += 9 + R() * 12) { const o = PROM_W + ROAD_W + SIDEWALK_W + 40 + R() * 160; farTrees.push({ x, z: bankZ(x) - o, s: 1.2 + R() * 1.4, r: 0 }) }
-  for (let x = -252; x <= 252; x += 24) { const z = bankZ(x) - 1.7; if (!nearDock(x, 3)) { lamps.push({ x, z }); circles.push({ x, z, r: 0.3 }) } }
-  for (let x = -246; x <= 246; x += 24) { const z = bankZ(x) - 2.6; if (!nearDock(x, 4) && !nearSlot(x, z, 4)) { benches.push({ x, z, rot: -bankAngle(x) }); boxes.push({ x, z, hw: 1, hd: 0.4, rot: -bankAngle(x) }) } }
-  // buildings
-  let x = -330; while (x < 330) { const w = [8, 12, 12, 16][Math.floor(R() * 4)], cx = x + w / 2, d = 14, h = 15.2 + (R() > 0.7 ? 1.5 : 0); const bz = bankZ(cx) + BACK_Z - d / 2 - 0.5
-    const b = { x: cx, z: bz, w, d, h, rot: -bankAngle(cx), style: Math.floor(R() * 5) }; blds.push(b); boxes.push({ x: b.x, z: b.z, hw: w / 2, hd: d / 2, rot: b.rot }); x += w + 0.3 }
-  x = -380; while (x < 380) { const w = 12 + R() * 6, cx = x + w / 2, d = 16, h = 20 + R() * 8; const bz = bankZ(cx) + BACK_Z - 40 - d / 2; back.push({ x: cx, z: bz, w: Math.round(w / 4) * 4, d, h, rot: -bankAngle(cx), style: Math.floor(R() * 5) }); x += w + 4 + R() * 8 }
-  x = -700; while (x < 700) { const w = [8, 12, 16][Math.floor(R() * 3)], cx = x + w / 2, d = 14, h = 14 + R() * 8; farRow.push({ x: cx, z: farBankZ(cx) + 16 + d / 2, w, d, h, rot: -bankAngle(cx) + Math.PI, style: Math.floor(R() * 5) }); x += w + 1 + R() * 9 }
-  for (const cx of [-205, -92, 18, 108, 196]) cafes.push({ x: cx, z: bankZ(cx) - PROM_W + 5.5, rot: -bankAngle(cx) })
-  cafes.forEach(c => { for (let k = 0; k < 3; k++) circles.push({ x: c.x + (k - 1) * 4.2, z: c.z, r: 0.9 }) })
+  P.lamps.forEach(([x, z]) => { if (!nearSlot(x, z, 3)) { lamps.push({ x, z }); circles.push({ x, z, r: 0.25 }) } })
+  P.bins.forEach(([x, z]) => { if (!nearSlot(x, z, 3)) { bins.push({ x, z }); circles.push({ x, z, r: 0.3 }) } })
+  P.racks.forEach(([x, z]) => { if (!nearSlot(x, z, 4)) { const rot = -bankAngle(x) + Math.PI / 2; racks.push({ x, z, rot }); boxes.push({ x, z, hw: 1.1, hd: 0.3, rot }) } })
+  P.cafes.forEach(([x, z]) => { if (Math.abs(x) < 440 && !nearSlot(x, z, 5)) { for (let k = 0; k < 2; k++) { const px = x + (k ? 2.4 : 0), rot = R() * 6.28; cafeSets.push({ x: px, z: z + (k ? 0.8 : 0), rot }); circles.push({ x: px, z: z + (k ? 0.8 : 0), r: 0.9 }) } } })
+  // planters + bollards along the Altstadt-side edge of the promenade (positions from the real bank line)
+  for (let x = -420; x < 36; x += 22) { const zz = bankZ(x) - 3.5; if (!nearSlot(x, zz, 5)) { planters.push({ x, z: zz, rot: -bankAngle(x) }); boxes.push({ x, z: zz, hw: 0.5, hd: 0.25, rot: -bankAngle(x) }) } }
+  P.benches.forEach(([x, z]) => { if (!nearSlot(x, z, 4)) { const rot = -bankAngle(x); benches.push({ x, z, rot }); boxes.push({ x, z, hw: 1, hd: 0.4, rot }) } })
 })()
 
 // ---------- Trees ----------
@@ -113,7 +110,7 @@ export function Furniture() {
     const pole: THREE.Matrix4[] = [], head: THREE.Matrix4[] = [], cap: THREE.Matrix4[] = [], base: THREE.Matrix4[] = []
     lamps.forEach(l => { pole.push(mat(l.x, 2.2, l.z, 0, 1, 4.4, 1)); base.push(mat(l.x, 0.25, l.z)); head.push(mat(l.x, 4.6, l.z)); cap.push(mat(l.x, 4.95, l.z)) })
     const post: THREE.Matrix4[] = [], top: THREE.Matrix4[] = [], mid: THREE.Matrix4[] = []
-    for (let x = -256; x < 256; x += 2) { if (docks.some(dk => x > dk.x - dk.w / 2 - 1.4 && x < dk.x + dk.w / 2 + 1.4)) continue
+    for (let x = -440; x < 48; x += 2) { if (docks.some(dk => x > dk.x - dk.w / 2 - 1.4 && x < dk.x + dk.w / 2 + 1.4)) continue
       const z = bankZ(x) + 0.05, z2 = bankZ(x + 2) + 0.05, a = Math.atan2(-(z2 - z), 2), L = Math.hypot(2, z2 - z)
       post.push(mat(x, 0.55, z, 0, 1, 1.1, 1)); top.push(mat(x + 1, 1.08, (z + z2) / 2, a, L, 1, 1)); mid.push(mat(x + 1, 0.62, (z + z2) / 2, a, L, 1, 1)) }
     const seat: THREE.Matrix4[] = [], back: THREE.Matrix4[] = [], leg: THREE.Matrix4[] = []

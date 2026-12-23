@@ -7,3 +7,6 @@ scripts/out
 *.tar.gz
 testwrite*.txt
 .DS_Store
+rbr-dus-*.tar.gz
+rbr-d2-*.tar.gz
+rbr-perf.tar.gz

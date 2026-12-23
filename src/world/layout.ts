@@ -1,21 +1,24 @@
 import { MAKERS, ALL_VEHICLES } from '../data/vehicles'
-export const X_MIN = -250, X_MAX = 250
+import world from '../data/dusWorld.json'
+export const X_MIN = -430, X_MAX = 45
 export const PROM_W = 30       // cobbled promenade width (m)
 export const ROAD_W = 9
 export const SIDEWALK_W = 6
 export const RIVER_W = 62
 export const WATER_Y = -1.7
-/** z of the stone embankment edge (river lies on +z). */
-export const bankZ = (x: number) => 14 * Math.sin(x / 80) + 6 * Math.sin(x / 37 + 1)
-export const farBankZ = (x: number) => bankZ(x) + RIVER_W + 5 * Math.sin(x / 55 + 2)
-export const bankAngle = (x: number) => Math.atan2(14 / 80 * Math.cos(x / 80) + 6 / 37 * Math.cos(x / 37 + 1), 1)
-export const BACK_Z = -(PROM_W + ROAD_W + SIDEWALK_W) // offset of building line from bank (negative = inland)
+/** Real Rhine bank (z of the waterline, river on +z) and nearest building line, sampled every 4 m from the OSM water polygon and the NRW LoD2 footprints. */
+const interp = (a: number[], x: number) => { const f = (x - world.x0) / world.dx, i = Math.max(0, Math.min(a.length - 2, Math.floor(f))), t = Math.max(0, Math.min(1, f - i)); return a[i] * (1 - t) + a[i + 1] * t }
+export const bankZ = (x: number) => interp(world.bank, x)
+export const wallZ = (x: number) => interp(world.wall, x)
+export const farBankZ = (x: number) => bankZ(x) + RIVER_W
+export const bankAngle = (x: number) => Math.atan2(bankZ(x + 4) - bankZ(x - 4), 8)
+export const BACK_Z = -40 // legacy (unused by the Düsseldorf world)
 
 export interface Circle { x: number; z: number; r: number }
 export interface Box { x: number; z: number; hw: number; hd: number; rot: number }
 export const circles: Circle[] = []
 export const boxes: Box[] = []
-export const docks: { x: number; len: number; w: number }[] = [{ x: -170, len: 26, w: 3.2 }, { x: -20, len: 34, w: 3.6 }, { x: 140, len: 28, w: 3.2 }]
+export const docks: { x: number; len: number; w: number }[] = []
 
 export function rng(seed: number) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296 } }
 
@@ -31,7 +34,7 @@ MAKERS.forEach((m, i) => {
   m.vehicles.forEach((veh, k) => {
     const col = k >> 1, row = k & 1
     const x = cursor + 7 + col * 10 + (row ? 3.2 : 0) + (r() - 0.5) * 1.4
-    const z = bankZ(x) + (row ? -17.5 : -9.5) + (r() - 0.5) * 1.4
+    const z = bankZ(x) + (row ? -19 : -10.5) + (r() - 0.5) * 1.4
     const rot = -bankAngle(x) + (row ? 0.45 : -0.35) + (r() - 0.5) * 0.4
     slots.push({ id: veh.id, x, z, rot, makerId: m.id, index: k, hyper: HYPER.test(veh.id) })
     boxes.push({ x, z, hw: 2.45, hd: 1.25, rot })
@@ -54,7 +57,7 @@ export function resolve(px: number, pz: number, r = 0.38): [number, number] {
   if (z > maxZ) z = maxZ
   // dock side rails: keep inside dock if beyond the bank line
   if (z > bz - 0.7) for (const d of docks) if (Math.abs(x - d.x) < d.w / 2 + 0.6) { x = Math.min(d.x + d.w / 2 - 0.3, Math.max(d.x - d.w / 2 + 0.3, x)) }
-  const minZ = bz + BACK_Z - 1.2
+  const minZ = wallZ(x) + 1.2
   if (z < minZ) z = minZ
   for (const c of circles) { const dx = x - c.x, dz = z - c.z, d = Math.hypot(dx, dz), m = c.r + r; if (d < m && d > 1e-4) { x = c.x + dx / d * m; z = c.z + dz / d * m } }
   for (const b of boxes) {
@@ -78,6 +81,9 @@ export function corridorDist(x: number, z: number) {
 }
 /** Rolling hills rising away from the river. 0 inside the corridor, ~0 within 120 m of it. */
 export function terrainH(x: number, z: number) {
+  return 0
+}
+export function _terrainHOld(x: number, z: number) {
   const d = corridorDist(x, z); if (d < 0) return 0
   const n = 0.5 * Math.sin(x * 0.0053 + 1.3) * Math.cos(z * 0.0047) + 0.3 * Math.sin(x * 0.011 + z * 0.009 + 2) + 0.2 * Math.sin(x * 0.023 - z * 0.019) + 0.1 * Math.sin(x * 0.05 + z * 0.043)
   const t = Math.min(1, Math.max(0, (d - 130) / 420)); const k = t * t * (3 - 2 * t)

@@ -1,0 +1,1087 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T22:37:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 339260976,
+  "lat": 51.2165103,
+  "lon": 6.7596937,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "local_ref": "1",
+    "name": "Rheinturm",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 339260978,
+  "lat": 51.2164712,
+  "lon": 6.7600310,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "local_ref": "2",
+    "name": "Rheinturm",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 600027863,
+  "lat": 51.2219438,
+  "lon": 6.7627526,
+  "tags": {
+    "description": "Rhein km 743,57; DH amtlich: >17,90 minus Düsseldorfer Pegel; Gemessen mittels Segelmast: >18,50m minus Düsseldorfer Pegel",
+    "ft_link": "www.freietonne.de?edit=17304",
+    "name": "Rheinkniebrücke"
+  }
+},
+{
+  "type": "node",
+  "id": 600027864,
+  "lat": 51.2317331,
+  "lon": 6.7695225,
+  "tags": {
+    "description": "Rhein km 744,84; DH amtlich: >17,90 minus Düsseldorfer Pegel; Gemessen mittels Segelmast: >18,50m minus Düsseldorfer Pegel",
+    "ft_link": "www.freietonne.de?edit=17305",
+    "name": "Oberkasseler Brücke"
+  }
+},
+{
+  "type": "node",
+  "id": 632232608,
+  "lat": 51.2179383,
+  "lon": 6.7615465,
+  "tags": {
+    "ele": "164.5",
+    "name": "Rheinturm",
+    "name:en": "Rhine Tower",
+    "opening_hours": "Mo-Fr 10:00-24:00; Sa,Su 00:00-01:00,10:00-24:00",
+    "toilets:wheelchair": "yes",
+    "tourism": "viewpoint",
+    "wheelchair": "yes",
+    "wikidata": "Q679491",
+    "wikimedia_commons": "Category:Rheinturm in Düsseldorf",
+    "wikipedia": "en:Rheinturm"
+  }
+},
+{
+  "type": "node",
+  "id": 1598737529,
+  "lat": 51.2213184,
+  "lon": 6.7678296,
+  "tags": {
+    "bus": "yes",
+    "name": "Mannesmannufer",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 3370288334,
+  "lat": 51.2204157,
+  "lon": 6.7672914,
+  "tags": {
+    "amenity": "clock",
+    "check_date": "2025-05-15",
+    "display": "digital",
+    "man_made": "monitoring_station",
+    "monitoring:bicycle": "yes",
+    "name": "Mannesmannufer",
+    "recording:remote": "yes",
+    "start_date": "2015",
+    "support": "pole",
+    "visibility": "street",
+    "website": "http://www.eco-public.com/public2/?id=100117728"
+  }
+},
+{
+  "type": "node",
+  "id": 5197196816,
+  "lat": 51.2165291,
+  "lon": 6.7599536,
+  "tags": {
+    "bus": "yes",
+    "local_ref": "2",
+    "name": "Rheinturm",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 5197196818,
+  "lat": 51.2164489,
+  "lon": 6.7597439,
+  "tags": {
+    "bus": "yes",
+    "local_ref": "1",
+    "name": "Rheinturm",
+    "public_transport": "stop_position",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 5267075882,
+  "lat": 51.2213118,
+  "lon": 6.7678698,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Mannesmannufer",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 33725963,
+  "center": {
+    "lat": 51.2270392,
+    "lon": 6.7719552
+  },
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "30",
+    "name": "Burgplatz",
+    "name:etymology:wikidata": "Q1272393",
+    "name:etymology:wikipedia": "de:Düsseldorfer Schloss",
+    "oneway": "yes",
+    "postal_code": "40213",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 43279704,
+  "center": {
+    "lat": 51.2163756,
+    "lon": 6.7721340
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "60",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "shoulder": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 68906544,
+  "center": {
+    "lat": 51.2247123,
+    "lon": 6.7581281
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 123263287,
+  "center": {
+    "lat": 51.2267771,
+    "lon": 6.7719818
+  },
+  "tags": {
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "maxlength": "8",
+    "motor_vehicle:conditional": "delivery@ (Mo-Fr 05:00-11:30,Sa 05:00-07:00)",
+    "name": "Burgplatz",
+    "name:etymology:wikidata": "Q1272393",
+    "name:etymology:wikipedia": "de:Düsseldorfer Schloss",
+    "name:uk": "Бургплац",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "taxi": "destination"
+  }
+},
+{
+  "type": "way",
+  "id": 143653725,
+  "center": {
+    "lat": 51.2252967,
+    "lon": 6.7582479
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 143653726,
+  "center": {
+    "lat": 51.2237724,
+    "lon": 6.7605340
+  },
+  "tags": {
+    "bridge": "yes",
+    "change:lanes": "yes|not_right|no",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "80",
+    "maxspeed:conditional": "60 @ (22:00-06:00)",
+    "maxweight:signed": "no",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "turn:lanes": "through|through;slight_right|slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 144147587,
+  "center": {
+    "lat": 51.2262554,
+    "lon": 6.7722452
+  },
+  "tags": {
+    "bicycle": "yes",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "maxlength": "8",
+    "name": "Burgplatz",
+    "name:etymology:wikidata": "Q1272393",
+    "name:etymology:wikipedia": "de:Düsseldorfer Schloss",
+    "name:uk": "Бургплац",
+    "oneway": "yes",
+    "postal_code": "40213",
+    "smoothness": "bad",
+    "surface": "sett",
+    "vehicle:conditional": "delivery@ (Mo-Fr 05:00-11:00,Sa 05:00-09:00)"
+  }
+},
+{
+  "type": "way",
+  "id": 145432081,
+  "center": {
+    "lat": 51.2216682,
+    "lon": 6.7680757
+  },
+  "tags": {
+    "highway": "living_street",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "name": "Mannesmannufer",
+    "name:etymology:description": "Die Benennung erfolgte 1940 zum fünfzigjährigen Firmenjubiläum.",
+    "name:etymology:wikidata": "Q1642387",
+    "name:etymology:wikipedia": "de:Mannesmannröhren-Werke",
+    "oneway": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 145432095,
+  "center": {
+    "lat": 51.2184684,
+    "lon": 6.7671223
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "60",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "postal_code": "40213"
+  }
+},
+{
+  "type": "way",
+  "id": 145472743,
+  "center": {
+    "lat": 51.2173922,
+    "lon": 6.7693632
+  },
+  "tags": {
+    "access:lanes": "yes|no",
+    "bridge": "yes",
+    "hgv": "delivery",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "60",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "psv:lanes": "yes|designated",
+    "shoulder": "no",
+    "surface": "asphalt",
+    "taxi:lanes": "yes|yes"
+  }
+},
+{
+  "type": "way",
+  "id": 145472744,
+  "center": {
+    "lat": 51.2192665,
+    "lon": 6.7657647
+  },
+  "tags": {
+    "bridge": "yes",
+    "hgv": "delivery",
+    "highway": "trunk",
+    "lanes": "1",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "60",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "shoulder": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 145474853,
+  "center": {
+    "lat": 51.2175023,
+    "lon": 6.7693410
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "shoulder": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 145475955,
+  "center": {
+    "lat": 51.2178587,
+    "lon": 6.7689583
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "50",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 145475957,
+  "center": {
+    "lat": 51.2188236,
+    "lon": 6.7670198
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxweight:signed": "no",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 146605210,
+  "center": {
+    "lat": 51.2218850,
+    "lon": 6.7679135
+  },
+  "tags": {
+    "bicycle": "no",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Mannesmannufer",
+    "name:etymology:description": "Die Benennung erfülgte 1940 zum fünfzigjährigen Firmenjubiläum.",
+    "name:etymology:wikidata": "Q1642387",
+    "name:etymology:wikipedia": "de:Mannesmannröhren-Werke",
+    "postal_code": "40213",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 146605212,
+  "center": {
+    "lat": 51.2162974,
+    "lon": 6.7720993
+  },
+  "tags": {
+    "access:lanes": "yes|no",
+    "hgv": "delivery",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "50",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "psv:lanes": "yes|designated",
+    "shoulder": "no",
+    "surface": "asphalt",
+    "taxi:lanes": "yes|yes"
+  }
+},
+{
+  "type": "way",
+  "id": 151250775,
+  "center": {
+    "lat": 51.2240906,
+    "lon": 6.7596814
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 161648930,
+  "center": {
+    "lat": 51.2179505,
+    "lon": 6.7616499
+  },
+  "tags": {
+    "addr:city": "Düsseldorf",
+    "addr:country": "DE",
+    "addr:housenumber": "20",
+    "addr:postcode": "40221",
+    "addr:street": "Stromstraße",
+    "alt_name": "Fernsehturm Düsseldorf",
+    "building": "yes",
+    "building:facade:material": "glass",
+    "building:part": "yes",
+    "email": "info@rheinturm.de",
+    "emergency": "fire_detection_system",
+    "fax": "+49 211 8632000",
+    "height": "179.4",
+    "layer": "1",
+    "man_made": "communications_tower",
+    "min_height": "174.5",
+    "name": "Rheinturm",
+    "opening_hours": "Mo-Su 10:00-23:30",
+    "phone": "+49 211 8632000",
+    "tower:type": "communication",
+    "website": "https://rheinturm.de",
+    "wheelchair": "yes",
+    "wikidata": "Q679491",
+    "wikimedia_commons": "Category:Rheinturm in Düsseldorf",
+    "wikipedia": "de:Rheinturm"
+  }
+},
+{
+  "type": "way",
+  "id": 194845069,
+  "center": {
+    "lat": 51.2191198,
+    "lon": 6.7661779
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "postal_code": "40213",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 194845070,
+  "center": {
+    "lat": 51.2183615,
+    "lon": 6.7671440
+  },
+  "tags": {
+    "access:lanes": "yes|no",
+    "bridge": "yes",
+    "hgv": "delivery",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "60",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "psv:lanes": "yes|designated",
+    "surface": "asphalt",
+    "taxi:lanes": "yes|yes"
+  }
+},
+{
+  "type": "way",
+  "id": 245377797,
+  "center": {
+    "lat": 51.2158308,
+    "lon": 6.7734521
+  },
+  "tags": {
+    "hgv": "delivery",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "50",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 245377800,
+  "center": {
+    "lat": 51.2187740,
+    "lon": 6.7664635
+  },
+  "tags": {
+    "access:lanes": "yes|no",
+    "bridge": "yes",
+    "hgv": "delivery",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "60",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "psv:lanes": "yes|designated",
+    "shoulder": "no",
+    "surface": "asphalt",
+    "taxi:lanes": "yes|yes"
+  }
+},
+{
+  "type": "way",
+  "id": 245377803,
+  "center": {
+    "lat": 51.2156426,
+    "lon": 6.7743733
+  },
+  "tags": {
+    "hgv": "delivery",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxspeed": "50",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "shoulder": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 369743466,
+  "center": {
+    "lat": 51.2249706,
+    "lon": 6.7579719
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "lit_by_gaslight": "no",
+    "maxheight": "default",
+    "maxspeed": "80",
+    "maxspeed:conditional": "60 @ (22:00-06:00)",
+    "maxweight:signed": "no",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "name:etymology:wikidata": "Q2147852;Q2147862",
+    "name:etymology:wikipedia": "de:Rheinknie (Düsseldorf);de:Rheinkniebrücke",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 369744128,
+  "center": {
+    "lat": 51.2316119,
+    "lon": 6.7675238
+  },
+  "tags": {
+    "bridge:structure": "cable-stayed",
+    "layer": "1",
+    "man_made": "bridge",
+    "name": "Oberkasseler Brücke",
+    "start_date": "1976",
+    "wikidata": "Q876228",
+    "wikimedia_commons": "Category:Oberkasseler Brücke",
+    "wikipedia": "de:Oberkasseler Brücke"
+  }
+},
+{
+  "type": "way",
+  "id": 408281256,
+  "center": {
+    "lat": 51.2267548,
+    "lon": 6.7722390
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "maxlength": "8",
+    "name": "Burgplatz",
+    "name:etymology:wikidata": "Q1272393",
+    "name:etymology:wikipedia": "de:Düsseldorfer Schloss",
+    "name:uk": "Бургплац",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "vehicle:conditional": "delivery@ (Mo-Fr 05:00-11:30,Sa 05:00-07:00)"
+  }
+},
+{
+  "type": "way",
+  "id": 484020983,
+  "center": {
+    "lat": 51.2270392,
+    "lon": 6.7720114
+  },
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "lit_by_gaslight": "yes",
+    "maxspeed": "30",
+    "name": "Burgplatz",
+    "name:etymology:wikidata": "Q1272393",
+    "name:etymology:wikipedia": "de:Düsseldorfer Schloss",
+    "name:uk": "Бургплац",
+    "oneway": "yes",
+    "postal_code": "40213",
+    "surface": "sett"
+  }
+},
+{
+  "type": "way",
+  "id": 536518425,
+  "center": {
+    "lat": 51.2164303,
+    "lon": 6.7599187
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2023-01-28",
+    "lit": "yes",
+    "name": "Rheinturm",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 536518426,
+  "center": {
+    "lat": 51.2165484,
+    "lon": 6.7598034
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2023-01-28",
+    "lit": "yes",
+    "name": "Rheinturm",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 544916263,
+  "center": {
+    "lat": 51.2212417,
+    "lon": 6.7678306
+  },
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "lit": "yes",
+    "name": "Mannesmannufer",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 546172899,
+  "center": {
+    "lat": 51.2159666,
+    "lon": 6.7579491
+  },
+  "tags": {
+    "highway": "service",
+    "maxspeed": "5",
+    "name": "Neuer Zollhof",
+    "name:etymology:wikidata": "Q822071",
+    "name:etymology:wikipedia": "de:Neuer Zollhof",
+    "oneway": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 990517094,
+  "center": {
+    "lat": 51.2247927,
+    "lon": 6.7585667
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "layer": "2",
+    "lit": "yes",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "motorroad": "yes",
+    "name": "Rheinkniebrücke",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 990517096,
+  "center": {
+    "lat": 51.2253199,
+    "lon": 6.7581736
+  },
+  "tags": {
+    "layer": "1",
+    "man_made": "bridge",
+    "name": "Rheinkniebrücke",
+    "start_date": "1969",
+    "wikidata": "Q2147862",
+    "wikimedia_commons": "Category:Rheinkniebrücke",
+    "wikipedia": "de:Rheinkniebrücke"
+  }
+},
+{
+  "type": "way",
+  "id": 1099877721,
+  "center": {
+    "lat": 51.2265682,
+    "lon": 6.7721352
+  },
+  "tags": {
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "maxlength": "8",
+    "motor_vehicle:conditional": "delivery @ (Mo-Fr 05:00-11:00; Sa 05:00-09:00)",
+    "name": "Burgplatz",
+    "name:etymology:wikidata": "Q1272393",
+    "name:etymology:wikipedia": "de:Düsseldorfer Schloss",
+    "name:uk": "Бургплац",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "taxi": "destination"
+  }
+},
+{
+  "type": "way",
+  "id": 1395686740,
+  "center": {
+    "lat": 51.2269278,
+    "lon": 6.7718751
+  },
+  "tags": {
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "residential",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxlength": "8",
+    "motor_vehicle:conditional": "delivery@ (Mo-Fr 05:00-11:30,Sa 05:00-07:00)",
+    "name": "Burgplatz",
+    "name:etymology:wikidata": "Q1272393",
+    "name:etymology:wikipedia": "de:Düsseldorfer Schloss",
+    "name:uk": "Бургплац",
+    "smoothness": "intermediate",
+    "surface": "sett",
+    "taxi": "destination"
+  }
+},
+{
+  "type": "way",
+  "id": 1395686741,
+  "center": {
+    "lat": 51.2267784,
+    "lon": 6.7713043
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Burgplatz"
+  }
+},
+{
+  "type": "way",
+  "id": 1505435137,
+  "center": {
+    "lat": 51.2200093,
+    "lon": 6.7665356
+  },
+  "tags": {
+    "bicycle": "no",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Mannesmannufer",
+    "name:etymology:description": "Die Benennung erfülgte 1940 zum fünfzigjährigen Firmenjubiläum.",
+    "name:etymology:wikidata": "Q1642387",
+    "name:etymology:wikipedia": "de:Mannesmannröhren-Werke",
+    "postal_code": "40213",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "relation",
+  "id": 214907,
+  "center": {
+    "lat": 51.2162539,
+    "lon": 6.7577657
+  },
+  "tags": {
+    "alt_name": "Gehry-Bauten",
+    "architect": "Frank Gehry",
+    "architect:wikidata": "Q180374",
+    "bicycle": "yes",
+    "highway": "footway",
+    "image": "https://commons.wikimedia.org/wiki/File:NRW,_D%C3%BCsseldorf_-_Medienhafen,_Neue_Zollhof_01.jpg",
+    "lit": "no",
+    "name": "Neuer Zollhof",
+    "name:etymology:wikidata": "Q822071",
+    "name:etymology:wikipedia": "de:Neuer Zollhof",
+    "start_date": "1999",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q822071",
+    "wikimedia_commons": "Category:Der Neue Zollhof",
+    "wikipedia": "de:Neuer Zollhof",
+    "year_of_construction": "1996..1998"
+  }
+},
+{
+  "type": "relation",
+  "id": 5494015,
+  "center": {
+    "lat": 51.2214220,
+    "lon": 6.7634660
+  },
+  "tags": {
+    "bridge:structure": "cable-stayed",
+    "layer": "2",
+    "man_made": "bridge",
+    "name": "Rheinkniebrücke",
+    "start_date": "1969",
+    "type": "multipolygon",
+    "wikidata": "Q2147862",
+    "wikipedia": "de:Rheinkniebrücke"
+  }
+},
+{
+  "type": "relation",
+  "id": 7360802,
+  "center": {
+    "lat": 51.2270477,
+    "lon": 6.7713907
+  },
+  "tags": {
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "pedestrian",
+    "motor_vehicle": "no",
+    "name": "Burgplatz",
+    "name:etymology:wikidata": "Q1272393",
+    "name:etymology:wikipedia": "de:Düsseldorfer Schloss",
+    "name:uk": "Бургплац",
+    "surface": "sett",
+    "type": "multipolygon",
+    "wikidata": "Q201537",
+    "wikimedia_commons": "Category:Burgplatz (Düsseldorf)",
+    "wikipedia": "de:Burgplatz (Düsseldorf)"
+  }
+},
+{
+  "type": "relation",
+  "id": 7690181,
+  "center": {
+    "lat": 51.2164880,
+    "lon": 6.7598623
+  },
+  "tags": {
+    "name": "Rheinturm",
+    "network": "VRR",
+    "operator": "Rheinbahn",
+    "public_transport": "stop_area",
+    "ref:IFOPT": "de:05111:18537",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 7785690,
+  "center": {
+    "lat": 51.2212450,
+    "lon": 6.7678306
+  },
+  "tags": {
+    "name": "Mannesmannufer",
+    "network": "VRR",
+    "operator": "Rheinbahn",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+}
+
+  ]
+}

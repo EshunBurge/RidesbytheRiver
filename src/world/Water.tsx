@@ -78,8 +78,8 @@ export function Water() {
     u.uFogD.value = A.fogD * W.fogMul; u.uNight.value = A.night; u.uRain.value = W.rain
   })
   return (
-    <mesh position={[0, WATER_Y, 130]} rotation={[-Math.PI / 2, 0, 0]} frustumCulled={false}>
-      <planeGeometry args={[1400, 520, 280, 120]} />
+    <mesh position={[0, WATER_Y, 260]} rotation={[-Math.PI / 2, 0, 0]} frustumCulled={false}>
+      <planeGeometry args={[1800, 900, 300, 150]} />
       <shaderMaterial ref={ref} uniforms={u} vertexShader={vert} fragmentShader={frag} />
     </mesh>
   )

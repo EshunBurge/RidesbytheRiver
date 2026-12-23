@@ -8,10 +8,12 @@ import { useStore, QUALITY } from '../store'
 import { TIMES, WEATHER } from './atmosphere'
 import { Atmosphere } from './Atmosphere'
 import { Water } from './Water'
-import { Ground } from './Ground'
-import { Trees, Furniture, LampLights, Buildings, Cafes, Docks, Bridge } from './Scenery'
+import { DusWorld } from './Dus'
+import { LampLights } from './Scenery'
+import { Props } from './Props'
+import { Crowd } from './Crowd'
+import { DriveCar } from './Drive'
 import { Bays } from './Bays'
-import { Backdrop } from './Backdrop'
 import { Avatar } from '../systems/Avatar'
 import { Rig, photoCfg } from '../systems/Rig'
 import { slotById } from './layout'
@@ -61,10 +63,25 @@ export function Scene() {
   const q = useStore(s => s.quality)
   return <>
     <LoadGate />
-    <Atmosphere /><Backdrop />
-    <Water /><Ground /><Trees /><Furniture /><LampLights /><Buildings /><Cafes /><Docks /><Bridge /><Bays />
+    <Atmosphere />
+    <Water /><DusWorld /><Props /><LampLights /><Crowd /><DriveCar /><PerfGovernor /><Bays />
     <Avatar /><RouteLine />
     <Rig />
     <Post key={q} />
   </>
+}
+
+/** Adaptive quality: if the frame rate stays low, drop one quality tier (never raises it again by itself). */
+const ORDER = ['cinematic', 'ultra', 'high', 'medium', 'low', 'mobile'] as const
+export function PerfGovernor() {
+  const acc = useRef({ t: 0, n: 0, bad: 0, warm: 3 })
+  useFrame((_, dt) => {
+    const a = acc.current; a.t += dt; a.n++
+    if (a.t < 2) return
+    const fps = a.n / a.t; a.t = 0; a.n = 0
+    if (a.warm > 0) { a.warm--; return }
+    a.bad = fps < 38 ? a.bad + 1 : 0
+    if (a.bad >= 2) { a.bad = 0; a.warm = 2; const st = useStore.getState(), i = ORDER.indexOf(st.quality as any); if (i >= 0 && i < ORDER.length - 1) { st.setQuality(ORDER[i + 1] as any); st.flash(`Quality lowered to ${ORDER[i + 1]} to keep the frame rate up`) } }
+  })
+  return null
 }

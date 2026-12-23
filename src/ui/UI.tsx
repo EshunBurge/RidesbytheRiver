@@ -6,6 +6,7 @@ import { CHARACTERS, OUTFITS } from '../data/characters'
 import { hasModel } from '../world/Bays'
 import { slotById, bankZ } from '../world/layout'
 import { drawMap, Minimap } from './MapView'
+import { DriveHud } from '../world/Drive'
 import { loadTampa, toMap, route as findRoute, type Mode } from '../data/geo'
 import { INTRO_LEN, intro, photoCfg } from '../systems/Rig'
 import { player, touch, input } from '../systems/player'
@@ -23,9 +24,9 @@ function Landing() {
   if (phase !== 'landing') return null
   return <>
     <div className="landing" style={{ opacity: show ? 1 : 0 }}>
-      <div className="lbl">Curtis Hixon Waterfront · Tampa, Florida</div>
-      <h1>Rides by the River</h1><p>An open-air automotive exhibition on the Hillsborough.</p>
-      <button className="enter" disabled={!done} onClick={() => { audio.start(); useStore.getState().setSound(true); enter() }}>Enter exhibition</button>
+      <div className="lbl">Düsseldorf, Germany</div>
+      <h1>Rides by the River</h1><p>The Rhine Collection</p>
+      <button className="enter" disabled={!done} onClick={() => { audio.start(); useStore.getState().setSound(true); enter() }}>[ Enter exhibition ]</button>
     </div>
     <div className="loadbar lbl" style={{ opacity: done ? 0 : 1 }}>Preparing the waterfront · {Math.round(prog * 100)}%<i><b style={{ width: prog * 100 + '%' }} /></i></div>
     <div className="lbl" style={{ position: 'fixed', left: 28, bottom: 24, zIndex: 6, opacity: 0.6 }}>{intro.t < INTRO_LEN ? 'Aerial approach' : ''}</div>
@@ -95,7 +96,7 @@ function MapModal() {
       onPointerMove={e => { const d = st.current.drag; if (!d) return; st.current.moved += Math.abs(e.clientX - d.x) + Math.abs(e.clientY - d.y); st.current.ce -= (e.clientX - d.x) / st.current.scale; st.current.cn += (e.clientY - d.y) / st.current.scale; d.x = e.clientX; d.y = e.clientY }}
       onPointerUp={e => { st.current.drag = null; if (st.current.moved < 5) pick(e) }} />
     <div className="mside">
-      <div className="mh"><div><div className="lbl gold">Map</div><h3>Curtis Hixon · Tampa</h3></div><button className="ib" onClick={() => s.setMap(false)} aria-label="Close map">{I.close}</button></div>
+      <div className="mh"><div><div className="lbl gold">Map</div><h3>Rheinuferpromenade · Düsseldorf</h3></div><button className="ib" onClick={() => s.setMap(false)} aria-label="Close map">{I.close}</button></div>
       <div className="search">{I.search}<input placeholder={`Search ${ALL_VEHICLES.length} vehicles`} value={q} onChange={e => setQ(e.target.value)} /></div>
       <div className="chips2"><button className={!mk ? 'on' : ''} onClick={() => setMk(null)}>All</button>{MAKERS.map(m => <button key={m.id} className={mk === m.id ? 'on' : ''} onClick={() => setMk(mk === m.id ? null : m.id)}>{m.name}</button>)}</div>
       <div className="mlist">{list.map(v => <button key={v.id} className={'vi' + (sel === v.id ? ' sel' : '')} onClick={() => { setSel(v.id); const sl = slotById(v.id), [n, e] = toMap(sl.x, sl.z); st.current.cn = n; st.current.ce = e; st.current.scale = Math.max(st.current.scale, 1.6) }}><span>{displayName(v)}</span><span>{s.favorites.includes(v.id) ? '★' : ''}</span></button>)}</div>
@@ -104,7 +105,7 @@ function MapModal() {
         <div className="row2"><button className="btn" onClick={() => { const sl = slotById(sv.id); s.doTeleport({ x: sl.x, z: Math.min(bankZ(sl.x) - 2, sl.z + 5.5), yaw: Math.PI }); s.setRoutePts(null); s.setMap(false) }}>Fast travel</button>
           <button className="btn" onClick={() => s.toggleFav(sv.id)}>{s.favorites.includes(sv.id) ? 'Unfavourite' : 'Favourite'}</button></div>
         {info && <div className="note">{info}</div>}</div>}
-      <div className="lbl dim" style={{ fontSize: 8.5 }}>Map data © OpenStreetMap contributors (ODbL). Exhibition sited along the west bank of the Hillsborough River; the 3D foreground is an interpretation, not a survey.</div>
+      <div className="lbl dim" style={{ fontSize: 8.5 }}>Map data © OpenStreetMap contributors (ODbL). Buildings: Land NRW LoD2 (dl-de/zero-2.0). Exhibition sited on the Rheinuferpromenade, Düsseldorf; the 3D foreground is an interpretation, not a survey.</div>
     </div></div>
 }
 function Row2({ label, children }: { label: string; children: React.ReactNode }) { return <div className="srow"><label>{label}</label><div>{children}</div></div> }
@@ -181,12 +182,12 @@ function HUD() {
   const model = v ? hasModel(v.id) : false, hud = s.cfg.showHud
   return <div className="hud">
     {hud && <>
-      <div className="mark">Rides by the River<small>Curtis Hixon Waterfront · Tampa</small></div>
+      <div className="mark">Rides by the River<small>Rheinuferpromenade · Düsseldorf</small></div>
       <div className="tr"><Icon i="map" label="Map (M)" onClick={() => s.setMap(true)} /><Icon i="collection" label="Collection" onClick={() => s.setCollection(!s.collectionOpen)} /><Icon i="camera" label="Photography (P)" onClick={() => s.setPhoto(true)} />
         <Icon i={s.sound ? 'sound' : 'mute'} label="Sound" on={s.sound} onClick={s.toggleSound} /><Icon i="settings" label="Settings" onClick={() => s.setSettings(true)} /></div>
       <Minimap />
       {s.view === 'third' && !s.panel && <div className="vhint mono">{s.view === 'third' ? 'THIRD PERSON' : ''}</div>}</>}
-    {v && !s.panel && <div className="prompt"><span><kbd>E</kbd>{model ? 'Inspect' : 'Details'}</span>{model && <span className="dimk"><kbd>F</kbd>Drive</span>}<small>{displayName(v)}</small></div>}
+    {v && !s.panel && !s.driving && <div className="prompt"><span><kbd>E</kbd>{model ? 'Inspect' : 'Details'}</span>{model && <span className="dimk"><kbd>F</kbd>Drive</span>}<small>{displayName(v)}</small></div>}
     {s.notice && <div className="toast">{s.notice}</div>}
     <Fps />
   </div>
@@ -195,5 +196,5 @@ export function UI() {
   const cfg = useStore(s => s.cfg)
   useEffect(() => { document.documentElement.style.setProperty('--ui', String(cfg.uiScale)); document.documentElement.classList.toggle('hc', cfg.highContrast) }, [cfg.uiScale, cfg.highContrast])
   useEffect(() => { audio.setVolumes(cfg.master, cfg.ambience, cfg.effects) }, [cfg.master, cfg.ambience, cfg.effects])
-  return <><Landing /><CharacterSelect /><HUD /><Panel /><Collection /><MapModal /><Settings /><PhotoUI /><Joystick /></>
+  return <><Landing /><CharacterSelect /><HUD /><Panel /><Collection /><MapModal /><Settings /><PhotoUI /><Joystick /><DriveHud /></>
 }

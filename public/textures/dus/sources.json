@@ -1,0 +1,57 @@
+{
+ "concrete_pavers": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/concrete_pavers"
+ },
+ "granite_tile_02": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/granite_tile_02"
+ },
+ "cobblestone_floor_04": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/cobblestone_floor_04"
+ },
+ "beige_wall_001": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/beige_wall_001"
+ },
+ "plastered_stone_wall": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/plastered_stone_wall"
+ },
+ "brick_wall_005": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/brick_wall_005"
+ },
+ "grey_roof_tiles": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/grey_roof_tiles"
+ },
+ "roof_slates_02": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/roof_slates_02"
+ },
+ "asphalt_02": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/asphalt_02"
+ },
+ "leafy_grass": {
+  "res": "1k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/leafy_grass"
+ },
+ "large_sandstone_blocks": {
+  "res": "2k",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/large_sandstone_blocks"
+ }
+}

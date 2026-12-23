@@ -1,0 +1,1204 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 20634,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 7357,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 1
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3417,
+      "normalized": false,
+      "byteOffset": 41268,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1295,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 2
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 24021,
+      "normalized": false,
+      "byteOffset": 48102,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 7869,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 3
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4956,
+      "normalized": false,
+      "byteOffset": 96144,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1668,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 4
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3324,
+      "normalized": false,
+      "byteOffset": 106056,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1098,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 5
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1356,
+      "normalized": false,
+      "byteOffset": 112704,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7357,
+      "max": [
+        22686,
+        0,
+        32767
+      ],
+      "min": [
+        -22686,
+        0,
+        -32767
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 6
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7357,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 7
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1295,
+      "max": [
+        23426,
+        0,
+        32767
+      ],
+      "min": [
+        -23426,
+        0,
+        -32767
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1295,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 9
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7869,
+      "max": [
+        22686,
+        0,
+        32767
+      ],
+      "min": [
+        -22686,
+        0,
+        -32767
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 10
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7869,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 11
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1668,
+      "max": [
+        22686,
+        0,
+        32767
+      ],
+      "min": [
+        -22686,
+        0,
+        -32767
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 12
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1668,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 13
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1098,
+      "max": [
+        23502,
+        0,
+        32767
+      ],
+      "min": [
+        -23502,
+        0,
+        -32767
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 14
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1098,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 15
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 470,
+      "max": [
+        22686,
+        0,
+        32767
+      ],
+      "min": [
+        -22686,
+        0,
+        -32767
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 470,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 17
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 115416,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 0,
+          "byteLength": 20561,
+          "mode": "TRIANGLES",
+          "byteStride": 2,
+          "count": 57708
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 115416,
+      "byteLength": 58856,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 20564,
+          "byteLength": 40776,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 7357
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 174272,
+      "byteLength": 10360,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 61340,
+          "byteLength": 7406,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 1295
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 184632,
+      "byteLength": 62952,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 68748,
+          "byteLength": 42775,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 7869
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 247584,
+      "byteLength": 13344,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 111524,
+          "byteLength": 9489,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 1668
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 260928,
+      "byteLength": 8784,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 121016,
+          "byteLength": 6308,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 1098
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 269712,
+      "byteLength": 58856,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 127324,
+          "byteLength": 22112,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 7357
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 328568,
+      "byteLength": 58856,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 149436,
+          "byteLength": 963,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 7357
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 387424,
+      "byteLength": 10360,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 150400,
+          "byteLength": 3970,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 1295
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 397784,
+      "byteLength": 10360,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 154372,
+          "byteLength": 201,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 1295
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 408144,
+      "byteLength": 62952,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 154576,
+          "byteLength": 22411,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 7869
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 471096,
+      "byteLength": 62952,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 176988,
+          "byteLength": 1110,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 7869
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 534048,
+      "byteLength": 13344,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 178100,
+          "byteLength": 5082,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 1668
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 547392,
+      "byteLength": 13344,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 183184,
+          "byteLength": 249,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 1668
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 560736,
+      "byteLength": 8784,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 183436,
+          "byteLength": 3438,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 1098
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 569520,
+      "byteLength": 8784,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 186876,
+          "byteLength": 195,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 1098
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 578304,
+      "byteLength": 3760,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 187072,
+          "byteLength": 1563,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 470
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 582064,
+      "byteLength": 3760,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 188636,
+          "byteLength": 97,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 470
+        }
+      }
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    },
+    {
+      "source": 4,
+      "sampler": 0
+    },
+    {
+      "source": 3,
+      "sampler": 0
+    },
+    {
+      "source": 5,
+      "sampler": 0
+    },
+    {
+      "source": 7,
+      "sampler": 0
+    },
+    {
+      "source": 6,
+      "sampler": 0
+    },
+    {
+      "source": 8,
+      "sampler": 0
+    },
+    {
+      "source": 10,
+      "sampler": 0
+    },
+    {
+      "source": 9,
+      "sampler": 0
+    },
+    {
+      "source": 11,
+      "sampler": 0
+    },
+    {
+      "source": 13,
+      "sampler": 0
+    },
+    {
+      "source": 12,
+      "sampler": 0
+    },
+    {
+      "source": 14,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "cobblestone_floor_04__nor",
+      "mimeType": "image/webp",
+      "uri": "cobblestone_floor_04__nor.webp"
+    },
+    {
+      "name": "cobblestone_floor_04__diff",
+      "mimeType": "image/webp",
+      "uri": "cobblestone_floor_04__diff.webp"
+    },
+    {
+      "name": "cobblestone_floor_04__rough",
+      "mimeType": "image/webp",
+      "uri": "cobblestone_floor_04__rough.webp"
+    },
+    {
+      "name": "leafy_grass__nor",
+      "mimeType": "image/webp",
+      "uri": "leafy_grass__nor.webp"
+    },
+    {
+      "name": "leafy_grass__diff",
+      "mimeType": "image/webp",
+      "uri": "leafy_grass__diff.webp"
+    },
+    {
+      "name": "leafy_grass__rough",
+      "mimeType": "image/webp",
+      "uri": "leafy_grass__rough.webp"
+    },
+    {
+      "name": "granite_tile_02__nor",
+      "mimeType": "image/webp",
+      "uri": "granite_tile_02__nor.webp"
+    },
+    {
+      "name": "granite_tile_02__diff",
+      "mimeType": "image/webp",
+      "uri": "granite_tile_02__diff.webp"
+    },
+    {
+      "name": "granite_tile_02__rough",
+      "mimeType": "image/webp",
+      "uri": "granite_tile_02__rough.webp"
+    },
+    {
+      "name": "concrete_pavers__nor",
+      "mimeType": "image/webp",
+      "uri": "concrete_pavers__nor.webp"
+    },
+    {
+      "name": "concrete_pavers__diff",
+      "mimeType": "image/webp",
+      "uri": "concrete_pavers__diff.webp"
+    },
+    {
+      "name": "concrete_pavers__rough",
+      "mimeType": "image/webp",
+      "uri": "concrete_pavers__rough.webp"
+    },
+    {
+      "name": "asphalt_02__nor",
+      "mimeType": "image/webp",
+      "uri": "asphalt_02__nor.webp"
+    },
+    {
+      "name": "asphalt_02__diff",
+      "mimeType": "image/webp",
+      "uri": "asphalt_02__diff.webp"
+    },
+    {
+      "name": "asphalt_02__rough",
+      "mimeType": "image/webp",
+      "uri": "asphalt_02__rough.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "ground.bin",
+      "byteLength": 188736
+    },
+    {
+      "byteLength": 585824,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "fallback": true
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_Altstadt_Cobble",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.2857142686843872
+              ],
+              "scale": [
+                0.7142857313156128,
+                0.7142857313156128
+              ]
+            }
+          }
+        },
+        "metallicRoughnessTexture": {
+          "index": 2,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.2857142686843872
+              ],
+              "scale": [
+                0.7142857313156128,
+                0.7142857313156128
+              ]
+            }
+          }
+        }
+      },
+      "normalTexture": {
+        "index": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.2857142686843872
+            ],
+            "scale": [
+              0.7142857313156128,
+              0.7142857313156128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "M_Grass",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8199999928474426,
+          0.8999999761581421,
+          0.699999988079071,
+          1
+        ],
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 3,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.5
+              ],
+              "scale": [
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        "metallicRoughnessTexture": {
+          "index": 5,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.5
+              ],
+              "scale": [
+                0.5,
+                0.5
+              ]
+            }
+          }
+        }
+      },
+      "normalTexture": {
+        "index": 4,
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.5
+            ],
+            "scale": [
+              0.5,
+              0.5
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "M_Plaza_Granite",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.8500000238418579,
+          0.8500000238418579,
+          1
+        ],
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 6,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.375
+              ],
+              "scale": [
+                0.625,
+                0.625
+              ]
+            }
+          }
+        },
+        "metallicRoughnessTexture": {
+          "index": 8,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.375
+              ],
+              "scale": [
+                0.625,
+                0.625
+              ]
+            }
+          }
+        }
+      },
+      "normalTexture": {
+        "index": 7,
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.375
+            ],
+            "scale": [
+              0.625,
+              0.625
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "M_Promenade_Pavers",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 9,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.3333333134651184
+              ],
+              "scale": [
+                0.6666666865348816,
+                0.6666666865348816
+              ]
+            }
+          }
+        },
+        "metallicRoughnessTexture": {
+          "index": 11,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.3333333134651184
+              ],
+              "scale": [
+                0.6666666865348816,
+                0.6666666865348816
+              ]
+            }
+          }
+        }
+      },
+      "normalTexture": {
+        "index": 10,
+        "scale": 0.800000011920929,
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.3333333134651184
+            ],
+            "scale": [
+              0.6666666865348816,
+              0.6666666865348816
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "M_Asphalt",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.949999988079071,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 12,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.6666666567325592
+              ],
+              "scale": [
+                0.3333333432674408,
+                0.3333333432674408
+              ]
+            }
+          }
+        },
+        "metallicRoughnessTexture": {
+          "index": 14,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.6666666567325592
+              ],
+              "scale": [
+                0.3333333432674408,
+                0.3333333432674408
+              ]
+            }
+          }
+        }
+      },
+      "normalTexture": {
+        "index": 13,
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.6666666567325592
+            ],
+            "scale": [
+              0.3333333432674408,
+              0.3333333432674408
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "M_Rhine",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.03500000014901161,
+          0.07000000029802322,
+          0.06499999761581421,
+          1
+        ],
+        "roughnessFactor": 0.11999999731779099,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Ground_Altstadt",
+      "primitives": [
+        {
+          "attributes": {
+            "TEXCOORD_0": 1,
+            "POSITION": 11,
+            "NORMAL": 12
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    },
+    {
+      "name": "Ground_Parks",
+      "primitives": [
+        {
+          "attributes": {
+            "TEXCOORD_0": 3,
+            "POSITION": 13,
+            "NORMAL": 14
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 2
+        }
+      ]
+    },
+    {
+      "name": "Ground_Paths",
+      "primitives": [
+        {
+          "attributes": {
+            "TEXCOORD_0": 5,
+            "POSITION": 15,
+            "NORMAL": 16
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 4
+        }
+      ]
+    },
+    {
+      "name": "Ground_Promenade",
+      "primitives": [
+        {
+          "attributes": {
+            "TEXCOORD_0": 7,
+            "POSITION": 17,
+            "NORMAL": 18
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 6
+        }
+      ]
+    },
+    {
+      "name": "Ground_Roads",
+      "primitives": [
+        {
+          "attributes": {
+            "TEXCOORD_0": 9,
+            "POSITION": 19,
+            "NORMAL": 20
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 8
+        }
+      ]
+    },
+    {
+      "name": "Rhine",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 10
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Ground_Altstadt",
+      "scale": [
+        650,
+        650,
+        650
+      ],
+      "mesh": 0
+    },
+    {
+      "name": "Ground_Parks",
+      "translation": [
+        0,
+        0.004999999888241291,
+        20.600006103515625
+      ],
+      "scale": [
+        629.3999938964844,
+        629.3999938964844,
+        629.3999938964844
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "Ground_Paths",
+      "translation": [
+        0,
+        0.014999999664723873,
+        0
+      ],
+      "scale": [
+        650,
+        650,
+        650
+      ],
+      "mesh": 2
+    },
+    {
+      "name": "Ground_Promenade",
+      "translation": [
+        0,
+        0.009999999776482582,
+        0
+      ],
+      "scale": [
+        650,
+        650,
+        650
+      ],
+      "mesh": 3
+    },
+    {
+      "name": "Ground_Roads",
+      "translation": [
+        0,
+        0.019999999552965164,
+        22.59136962890625
+      ],
+      "scale": [
+        627.4086303710938,
+        627.4086303710938,
+        627.4086303710938
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "Rhine",
+      "translation": [
+        0,
+        -1.7000000476837158,
+        0
+      ],
+      "scale": [
+        650,
+        650,
+        650
+      ],
+      "mesh": 5
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_meshopt_compression",
+    "KHR_texture_transform"
+  ],
+  "extensionsRequired": [
+    "EXT_meshopt_compression",
+    "KHR_texture_transform"
+  ]
+}

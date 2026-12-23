@@ -8,7 +8,7 @@ import { tampa, toMap, bounds, loadTampa } from '../data/geo'
 const C = { land: '#F7F4EC', water: '#B9C7C9', park: '#CFDCC2', road: '#FFFFFF', roadEdge: '#E1DCCF', bld: '#E8E2D4', bldEdge: '#D6CFBF', marker: '#18483B', sel: '#C6AD7B', ink: '#102923' }
 export interface MapOpts { cn: number; ce: number; scale: number; rotate?: number; labels?: boolean; sel?: string | null; filter?: string | null; favs?: string[]; route?: number[][] | null; detail?: number }
 const rw: Record<string, number> = { motorway: 9, trunk: 8, primary: 7, secondary: 6, tertiary: 5, residential: 3.6, unclassified: 3.6, service: 2, living_street: 3, pedestrian: 3, footway: 1.2 }
-/** Draw the real Tampa map. Screen: x = east, y = -north (north up) unless `rotate` (heading-up). */
+/** Draw the real Düsseldorf map. Screen: x = east, y = -north (north up) unless `rotate` (heading-up). */
 export function drawMap(ctx: CanvasRenderingContext2D, w: number, h: number, o: MapOpts) {
   const d = tampa(); const rot = o.rotate ?? 0, cs = Math.cos(rot), sn = Math.sin(rot), s = o.scale
   const P = (n: number, e: number): [number, number] => { const dx = e - o.ce, dy = -(n - o.cn); return [w / 2 + (dx * cs - dy * sn) * s, h / 2 + (dx * sn + dy * cs) * s] }

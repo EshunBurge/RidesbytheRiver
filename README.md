@@ -1,6 +1,6 @@
 # Rides by the River
 
-A browser 3D luxury-car exhibition on a stylised Curtis Hixon Waterfront, Tampa. Vite + React 18 + TypeScript, Three.js / React Three Fiber / Drei / Postprocessing, Zustand, Web Audio.
+A browser 3D luxury-car exhibition on a real-geography Rheinuferpromenade, Düsseldorf (Land NRW LoD2 + OpenStreetMap). Vite + React 18 + TypeScript, Three.js / React Three Fiber / Drei / Postprocessing, Zustand, Web Audio.
 
 ```
 npm install

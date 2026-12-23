@@ -1,0 +1,1130 @@
+{
+ "aston-martin__2017-aston-martin-db11-5-2l-twin-turbo-v12": {
+  "status": "ok",
+  "meshes": 164,
+  "materials": 44,
+  "material_classes": {
+   "brake": 1,
+   "wheel": 2,
+   "tyre": 3,
+   "light": 6,
+   "interior": 3,
+   "glass": 2,
+   "other": 23,
+   "paint": 2,
+   "chrome": 2
+  },
+  "wheel_named_objects": 37,
+  "tris": 101542,
+  "size_m": [
+   2.15,
+   4.74,
+   1.22
+  ],
+  "ground_offset_m": 0.002
+ },
+ "aston-martin__aston-martin-db5": {
+  "status": "ok",
+  "meshes": 20,
+  "materials": 13,
+  "material_classes": {
+   "paint": 1,
+   "glass": 1,
+   "other": 8,
+   "light": 1,
+   "chrome": 2
+  },
+  "wheel_named_objects": 0,
+  "tris": 52433,
+  "size_m": [
+   1.73,
+   4.59,
+   1.61
+  ],
+  "ground_offset_m": -0.0
+ },
+ "aston-martin__aston-martin-v8-vantage": {
+  "status": "ok",
+  "meshes": 17,
+  "materials": 8,
+  "material_classes": {
+   "wheel": 1,
+   "other": 5,
+   "light": 1,
+   "interior": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 70094,
+  "size_m": [
+   1.76,
+   4.38,
+   1.38
+  ],
+  "ground_offset_m": -0.0
+ },
+ "aston-martin__aston-martin-valkyrie": {
+  "status": "ok",
+  "meshes": 27,
+  "materials": 11,
+  "material_classes": {
+   "light": 1,
+   "interior": 1,
+   "tyre": 1,
+   "other": 7,
+   "glass": 1
+  },
+  "wheel_named_objects": 4,
+  "tris": 255231,
+  "size_m": [
+   2.14,
+   4.95,
+   1.18
+  ],
+  "ground_offset_m": 0.0
+ },
+ "audi__1980-audi-ur-quattro": {
+  "status": "ok",
+  "meshes": 18,
+  "materials": 18,
+  "material_classes": {
+   "tyre": 1,
+   "wheel": 1,
+   "other": 10,
+   "chrome": 2,
+   "paint": 3,
+   "glass": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 69984,
+  "size_m": [
+   1.84,
+   4.4,
+   1.31
+  ],
+  "ground_offset_m": 0.0
+ },
+ "aston-martin__aston-martin-one-77": {
+  "status": "ok",
+  "meshes": 63,
+  "materials": 27,
+  "material_classes": {
+   "light": 2,
+   "other": 20,
+   "interior": 2,
+   "wheel": 3
+  },
+  "wheel_named_objects": 0,
+  "tris": 131046,
+  "size_m": [
+   2.2,
+   4.6,
+   1.23
+  ],
+  "ground_offset_m": 0.007
+ },
+ "audi__2018-audi-tt-rs": {
+  "status": "ok",
+  "meshes": 138,
+  "materials": 20,
+  "material_classes": {
+   "chrome": 1,
+   "glass": 4,
+   "tyre": 1,
+   "paint": 1,
+   "light": 2,
+   "other": 11
+  },
+  "wheel_named_objects": 0,
+  "tris": 192039,
+  "size_m": [
+   1.99,
+   4.18,
+   1.37
+  ],
+  "ground_offset_m": 0.001
+ },
+ "audi__audi-e-tron-gt": {
+  "status": "ok",
+  "meshes": 126,
+  "materials": 35,
+  "material_classes": {
+   "light": 6,
+   "glass": 4,
+   "brake": 1,
+   "other": 16,
+   "paint": 3,
+   "tyre": 2,
+   "interior": 1,
+   "carbon": 2
+  },
+  "wheel_named_objects": 1,
+  "tris": 121244,
+  "size_m": [
+   2.31,
+   5.03,
+   1.83
+  ],
+  "ground_offset_m": -0.029
+ },
+ "audi__audi-r8-v10-tfsi-2016": {
+  "status": "ok",
+  "meshes": 236,
+  "materials": 26,
+  "material_classes": {
+   "other": 26
+  },
+  "wheel_named_objects": 0,
+  "tris": 216124,
+  "size_m": [
+   1.94,
+   4.46,
+   1.23
+  ],
+  "ground_offset_m": -0.0
+ },
+ "bentley__bentley-continental-gt": {
+  "status": "ok",
+  "meshes": 190,
+  "materials": 14,
+  "material_classes": {
+   "carbon": 1,
+   "other": 6,
+   "interior": 2,
+   "wheel": 2,
+   "paint": 1,
+   "light": 2
+  },
+  "wheel_named_objects": 13,
+  "tris": 78408,
+  "size_m": [
+   2.08,
+   4.85,
+   1.62
+  ],
+  "ground_offset_m": -0.0
+ },
+ "bmw__2021-bmw-m5cs": {
+  "status": "ok",
+  "meshes": 56,
+  "materials": 3,
+  "material_classes": {
+   "light": 1,
+   "glass": 1,
+   "paint": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 101097,
+  "size_m": [
+   2.06,
+   4.97,
+   1.47
+  ],
+  "ground_offset_m": 0.0
+ },
+ "bmw__bmw-i8": {
+  "status": "ok",
+  "meshes": 204,
+  "materials": 18,
+  "material_classes": {
+   "other": 17,
+   "interior": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 77062,
+  "size_m": [
+   1.92,
+   4.69,
+   1.29
+  ],
+  "ground_offset_m": 0.0
+ },
+ "bmw__bmw-m3-e92": {
+  "status": "ok",
+  "meshes": 87,
+  "materials": 45,
+  "material_classes": {
+   "paint": 2,
+   "other": 30,
+   "tyre": 1,
+   "chrome": 6,
+   "interior": 4,
+   "brake": 2
+  },
+  "wheel_named_objects": 0,
+  "tris": 45681,
+  "size_m": [
+   2.07,
+   4.58,
+   1.41
+  ],
+  "ground_offset_m": -0.0
+ },
+ "bmw__bmw-m4-csl": {
+  "status": "ok",
+  "meshes": 241,
+  "materials": 57,
+  "material_classes": {
+   "brake": 4,
+   "carbon": 4,
+   "chrome": 5,
+   "paint": 4,
+   "other": 32,
+   "glass": 3,
+   "interior": 3,
+   "light": 2
+  },
+  "wheel_named_objects": 8,
+  "tris": 154125,
+  "size_m": [
+   2.08,
+   4.79,
+   1.5
+  ],
+  "ground_offset_m": -0.0
+ },
+ "bmw__bmw-m8-2018": {
+  "status": "ok",
+  "meshes": 20,
+  "materials": 17,
+  "material_classes": {
+   "other": 17
+  },
+  "wheel_named_objects": 0,
+  "tris": 44122,
+  "size_m": [
+   2.13,
+   4.87,
+   1.43
+  ],
+  "ground_offset_m": -0.051
+ },
+ "bugatti__bugatti-chiron-super-sport-sim-th-nh-t": {
+  "status": "ok",
+  "meshes": 63,
+  "materials": 3,
+  "material_classes": {
+   "tyre": 1,
+   "other": 1,
+   "glass": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 577066,
+  "size_m": [
+   2.43,
+   4.54,
+   1.15
+  ],
+  "ground_offset_m": 0.001
+ },
+ "bugatti__bugatti-divo": {
+  "status": "ok",
+  "meshes": 20,
+  "materials": 11,
+  "material_classes": {
+   "other": 11
+  },
+  "wheel_named_objects": 0,
+  "tris": 120033,
+  "size_m": [
+   2.07,
+   4.39,
+   1.19
+  ],
+  "ground_offset_m": 0.011
+ },
+ "bugatti__bugatti-veyron-16-4-super-sport": {
+  "status": "ok",
+  "meshes": 23,
+  "materials": 9,
+  "material_classes": {
+   "glass": 1,
+   "chrome": 1,
+   "tyre": 1,
+   "other": 6
+  },
+  "wheel_named_objects": 0,
+  "tris": 75086,
+  "size_m": [
+   2.04,
+   4.46,
+   1.22
+  ],
+  "ground_offset_m": -0.0
+ },
+ "corvette__2019-chevrolet-corvette-c8-stingray": {
+  "status": "ok",
+  "meshes": 119,
+  "materials": 39,
+  "material_classes": {
+   "carbon": 1,
+   "tyre": 2,
+   "light": 4,
+   "interior": 5,
+   "brake": 1,
+   "wheel": 2,
+   "paint": 1,
+   "chrome": 4,
+   "glass": 3,
+   "other": 16
+  },
+  "wheel_named_objects": 29,
+  "tris": 99856,
+  "size_m": [
+   2.14,
+   4.63,
+   1.19
+  ],
+  "ground_offset_m": 0.0
+ },
+ "corvette__chevrolet-corvette-c2-1963": {
+  "status": "ok",
+  "meshes": 20,
+  "materials": 1,
+  "material_classes": {
+   "other": 1
+  },
+  "wheel_named_objects": 2,
+  "tris": 87647,
+  "size_m": [
+   1.76,
+   4.43,
+   1.29
+  ],
+  "ground_offset_m": 0.0
+ },
+ "corvette__chevy-corvette-c7": {
+  "status": "ok",
+  "meshes": 80,
+  "materials": 28,
+  "material_classes": {
+   "other": 15,
+   "glass": 2,
+   "carbon": 1,
+   "paint": 1,
+   "tyre": 1,
+   "wheel": 1,
+   "chrome": 1,
+   "light": 4,
+   "brake": 1,
+   "interior": 1
+  },
+  "wheel_named_objects": 16,
+  "tris": 79923,
+  "size_m": [
+   2.15,
+   4.49,
+   1.22
+  ],
+  "ground_offset_m": 0.002
+ },
+ "ferrari__1964-ferrari-250-gto": {
+  "status": "ok",
+  "meshes": 7,
+  "materials": 5,
+  "material_classes": {
+   "glass": 1,
+   "wheel": 1,
+   "other": 1,
+   "light": 1,
+   "paint": 1
+  },
+  "wheel_named_objects": 2,
+  "tris": 69992,
+  "size_m": [
+   1.75,
+   4.35,
+   1.21
+  ],
+  "ground_offset_m": 0.0
+ },
+ "ferrari__ferrari-458-italia": {
+  "status": "ok",
+  "meshes": 43,
+  "materials": 24,
+  "material_classes": {
+   "other": 24
+  },
+  "wheel_named_objects": 0,
+  "tris": 101937,
+  "size_m": [
+   1.96,
+   4.59,
+   1.21
+  ],
+  "ground_offset_m": -0.034
+ },
+ "ferrari__ferrari-enzo": {
+  "status": "ok",
+  "meshes": 141,
+  "materials": 28,
+  "material_classes": {
+   "paint": 1,
+   "other": 21,
+   "glass": 1,
+   "interior": 1,
+   "light": 3,
+   "chrome": 1
+  },
+  "wheel_named_objects": 4,
+  "tris": 76516,
+  "size_m": [
+   2.25,
+   4.7,
+   1.17
+  ],
+  "ground_offset_m": -0.017
+ },
+ "ferrari__ferrari-laferrari": {
+  "status": "ok",
+  "meshes": 51,
+  "materials": 9,
+  "material_classes": {
+   "tyre": 1,
+   "light": 2,
+   "paint": 1,
+   "interior": 1,
+   "other": 4
+  },
+  "wheel_named_objects": 0,
+  "tris": 71069,
+  "size_m": [
+   2.1,
+   4.7,
+   1.14
+  ],
+  "ground_offset_m": 0.0
+ },
+ "ferrari__ferrari-sf90-stradale": {
+  "status": "ok",
+  "meshes": 91,
+  "materials": 1,
+  "material_classes": {
+   "other": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 397205,
+  "size_m": [
+   2.21,
+   5.16,
+   1.28
+  ],
+  "ground_offset_m": -0.008
+ },
+ "ferrari__ferrari-testarossa": {
+  "status": "ok",
+  "meshes": 29,
+  "materials": 15,
+  "material_classes": {
+   "chrome": 2,
+   "other": 13
+  },
+  "wheel_named_objects": 0,
+  "tris": 55912,
+  "size_m": [
+   1.92,
+   4.49,
+   1.14
+  ],
+  "ground_offset_m": -0.0
+ },
+ "lamborghini__2020-lamborghini-sian-fkp37": {
+  "status": "ok",
+  "meshes": 136,
+  "materials": 33,
+  "material_classes": {
+   "other": 14,
+   "light": 5,
+   "carbon": 1,
+   "wheel": 1,
+   "glass": 4,
+   "paint": 1,
+   "interior": 3,
+   "chrome": 4
+  },
+  "wheel_named_objects": 12,
+  "tris": 121009,
+  "size_m": [
+   2.28,
+   4.98,
+   1.13
+  ],
+  "ground_offset_m": 0.007
+ },
+ "lamborghini__2021-lamborghini-countach-lpi-800-4": {
+  "status": "ok",
+  "meshes": 39,
+  "materials": 18,
+  "material_classes": {
+   "chrome": 1,
+   "other": 17
+  },
+  "wheel_named_objects": 0,
+  "tris": 81887,
+  "size_m": [
+   2.31,
+   4.87,
+   1.13
+  ],
+  "ground_offset_m": 0.0
+ },
+ "lamborghini__lamborghini-aventador-svj": {
+  "status": "ok",
+  "meshes": 62,
+  "materials": 30,
+  "material_classes": {
+   "other": 16,
+   "tyre": 1,
+   "wheel": 1,
+   "carbon": 1,
+   "paint": 1,
+   "light": 1,
+   "chrome": 3,
+   "glass": 6
+  },
+  "wheel_named_objects": 0,
+  "tris": 90760,
+  "size_m": [
+   93.34,
+   124.58,
+   169.55
+  ],
+  "ground_offset_m": 0.004
+ },
+ "lamborghini__lamborghini-centenario-lp-770": {
+  "status": "ok",
+  "meshes": 37,
+  "materials": 22,
+  "material_classes": {
+   "carbon": 2,
+   "glass": 1,
+   "other": 19
+  },
+  "wheel_named_objects": 0,
+  "tris": 114892,
+  "size_m": [
+   2.24,
+   4.91,
+   2.08
+  ],
+  "ground_offset_m": -0.501
+ },
+ "lamborghini__lamborghini-diablo-sv-1998": {
+  "status": "ok",
+  "meshes": 16,
+  "materials": 14,
+  "material_classes": {
+   "wheel": 2,
+   "other": 7,
+   "light": 2,
+   "glass": 1,
+   "paint": 2
+  },
+  "wheel_named_objects": 3,
+  "tris": 76253,
+  "size_m": [
+   3.83,
+   4.91,
+   1.06
+  ],
+  "ground_offset_m": 0.015
+ },
+ "lamborghini__lamborghini-gallardo-2004": {
+  "status": "ok",
+  "meshes": 43,
+  "materials": 24,
+  "material_classes": {
+   "tyre": 1,
+   "chrome": 2,
+   "brake": 1,
+   "paint": 1,
+   "glass": 3,
+   "wheel": 1,
+   "light": 5,
+   "other": 8,
+   "interior": 2
+  },
+  "wheel_named_objects": 0,
+  "tris": 69982,
+  "size_m": [
+   2.09,
+   4.3,
+   1.16
+  ],
+  "ground_offset_m": -0.0
+ },
+ "lamborghini__lamborghini-huracan-sto-2020": {
+  "status": "ok",
+  "meshes": 40,
+  "materials": 12,
+  "material_classes": {
+   "other": 9,
+   "interior": 1,
+   "carbon": 1,
+   "wheel": 1
+  },
+  "wheel_named_objects": 3,
+  "tris": 80509,
+  "size_m": [
+   2.23,
+   4.55,
+   1.22
+  ],
+  "ground_offset_m": 0.0
+ },
+ "lamborghini__lamborghini-miura": {
+  "status": "ok",
+  "meshes": 16,
+  "materials": 1,
+  "material_classes": {
+   "other": 1
+  },
+  "wheel_named_objects": 4,
+  "tris": 85882,
+  "size_m": [
+   1.81,
+   4.36,
+   1.13
+  ],
+  "ground_offset_m": 0.0
+ },
+ "maserati__maserati-boomerang": {
+  "status": "ok",
+  "meshes": 25,
+  "materials": 7,
+  "material_classes": {
+   "paint": 1,
+   "wheel": 1,
+   "light": 3,
+   "glass": 1,
+   "tyre": 1
+  },
+  "wheel_named_objects": 10,
+  "tris": 70490,
+  "size_m": [
+   1.71,
+   4.17,
+   0.98
+  ],
+  "ground_offset_m": -0.0
+ },
+ "maserati__maserati-granturismo-mc-stradale": {
+  "status": "ok",
+  "meshes": 56,
+  "materials": 18,
+  "material_classes": {
+   "chrome": 1,
+   "brake": 1,
+   "other": 16
+  },
+  "wheel_named_objects": 0,
+  "tris": 90413,
+  "size_m": [
+   2.11,
+   4.92,
+   1.37
+  ],
+  "ground_offset_m": 0.006
+ },
+ "maserati__maserati-mc20": {
+  "status": "ok",
+  "meshes": 5,
+  "materials": 52,
+  "material_classes": {
+   "glass": 1,
+   "other": 24,
+   "brake": 3,
+   "light": 1,
+   "chrome": 7,
+   "interior": 8,
+   "wheel": 2,
+   "carbon": 5,
+   "tyre": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 98870,
+  "size_m": [
+   3.1,
+   4.84,
+   2.0
+  ],
+  "ground_offset_m": -0.283
+ },
+ "mclaren__mclaren-570s": {
+  "status": "ok",
+  "meshes": 1,
+  "materials": 1,
+  "material_classes": {
+   "other": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 56564,
+  "size_m": [
+   2.11,
+   4.55,
+   1.19
+  ],
+  "ground_offset_m": -0.013
+ },
+ "mclaren__mclaren-mp4-12c": {
+  "status": "ok",
+  "meshes": 24,
+  "materials": 2,
+  "material_classes": {
+   "other": 2
+  },
+  "wheel_named_objects": 0,
+  "tris": 51664,
+  "size_m": [
+   2.09,
+   4.51,
+   1.2
+  ],
+  "ground_offset_m": 0.0
+ },
+ "mclaren__mclaren-senna-2019": {
+  "status": "ok",
+  "meshes": 127,
+  "materials": 40,
+  "material_classes": {
+   "light": 4,
+   "paint": 1,
+   "interior": 3,
+   "other": 28,
+   "brake": 1,
+   "chrome": 1,
+   "carbon": 1,
+   "wheel": 1
+  },
+  "wheel_named_objects": 12,
+  "tris": 86633,
+  "size_m": [
+   2.16,
+   4.73,
+   1.21
+  ],
+  "ground_offset_m": -0.0
+ },
+ "mclaren__mclaren-speedtail": {
+  "status": "ok",
+  "meshes": 43,
+  "materials": 20,
+  "material_classes": {
+   "other": 18,
+   "wheel": 1,
+   "paint": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 77300,
+  "size_m": [
+   1.95,
+   5.14,
+   1.2
+  ],
+  "ground_offset_m": 0.0
+ },
+ "mercedes__mercedes-amg-gt-black-series-2021": {
+  "status": "ok",
+  "meshes": 22,
+  "materials": 10,
+  "material_classes": {
+   "other": 10
+  },
+  "wheel_named_objects": 0,
+  "tris": 83393,
+  "size_m": [
+   2.05,
+   4.57,
+   1.31
+  ],
+  "ground_offset_m": 0.0
+ },
+ "mercedes__mercedes-amg-project-one": {
+  "status": "ok",
+  "meshes": 55,
+  "materials": 28,
+  "material_classes": {
+   "glass": 4,
+   "chrome": 1,
+   "wheel": 2,
+   "tyre": 1,
+   "brake": 1,
+   "other": 10,
+   "light": 2,
+   "carbon": 6,
+   "paint": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 69972,
+  "size_m": [
+   2.09,
+   4.75,
+   1.22
+  ],
+  "ground_offset_m": -0.0
+ },
+ "mercedes__mercedes-benz-300-sl-gullwing": {
+  "status": "ok",
+  "meshes": 17,
+  "materials": 14,
+  "material_classes": {
+   "chrome": 2,
+   "other": 11,
+   "tyre": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 64967,
+  "size_m": [
+   1.81,
+   4.57,
+   1.27
+  ],
+  "ground_offset_m": -0.0
+ },
+ "mercedes__mercedes-benz-slr-mclaren": {
+  "status": "ok",
+  "meshes": 78,
+  "materials": 21,
+  "material_classes": {
+   "glass": 3,
+   "chrome": 2,
+   "other": 6,
+   "tyre": 3,
+   "light": 7
+  },
+  "wheel_named_objects": 7,
+  "tris": 208062,
+  "size_m": [
+   1.96,
+   4.7,
+   1.29
+  ],
+  "ground_offset_m": 0.003
+ },
+ "porsche__2005-porsche-carrera-gt": {
+  "status": "ok",
+  "meshes": 19,
+  "materials": 9,
+  "material_classes": {
+   "other": 9
+  },
+  "wheel_named_objects": 0,
+  "tris": 26720,
+  "size_m": [
+   1.98,
+   4.61,
+   1.13
+  ],
+  "ground_offset_m": -0.0
+ },
+ "porsche__2018-porsche-911-gt3-rs-weissach": {
+  "status": "ok",
+  "meshes": 35,
+  "materials": 28,
+  "material_classes": {
+   "brake": 2,
+   "other": 25,
+   "glass": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 419571,
+  "size_m": [
+   1.99,
+   4.56,
+   1.3
+  ],
+  "ground_offset_m": -0.001
+ },
+ "porsche__2020-porsche-taycan": {
+  "status": "ok",
+  "meshes": 56,
+  "materials": 3,
+  "material_classes": {
+   "glass": 1,
+   "tyre": 1,
+   "other": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 72169,
+  "size_m": [
+   2.14,
+   4.96,
+   1.4
+  ],
+  "ground_offset_m": 0.008
+ },
+ "porsche__porsche-718-cayman-gt4-rs": {
+  "status": "ok",
+  "meshes": 85,
+  "materials": 17,
+  "material_classes": {
+   "glass": 1,
+   "paint": 2,
+   "other": 14
+  },
+  "wheel_named_objects": 0,
+  "tris": 42167,
+  "size_m": [
+   1.98,
+   4.44,
+   1.27
+  ],
+  "ground_offset_m": -0.104
+ },
+ "porsche__porsche-911-993-rwb-gt2-rauh-welt": {
+  "status": "ok",
+  "meshes": 112,
+  "materials": 34,
+  "material_classes": {
+   "interior": 4,
+   "light": 4,
+   "carbon": 1,
+   "other": 21,
+   "chrome": 3,
+   "glass": 1
+  },
+  "wheel_named_objects": 4,
+  "tris": 80029,
+  "size_m": [
+   1.84,
+   4.25,
+   1.23
+  ],
+  "ground_offset_m": 0.002
+ },
+ "porsche__porsche-918-spyder": {
+  "status": "ok",
+  "meshes": 80,
+  "materials": 44,
+  "material_classes": {
+   "glass": 9,
+   "chrome": 2,
+   "light": 1,
+   "tyre": 1,
+   "wheel": 1,
+   "paint": 2,
+   "interior": 2,
+   "other": 26
+  },
+  "wheel_named_objects": 0,
+  "tris": 179730,
+  "size_m": [
+   2.05,
+   4.64,
+   1.18
+  ],
+  "ground_offset_m": -0.0
+ },
+ "porsche__porsche-959": {
+  "status": "ok",
+  "meshes": 50,
+  "materials": 24,
+  "material_classes": {
+   "interior": 1,
+   "paint": 1,
+   "glass": 1,
+   "brake": 1,
+   "wheel": 2,
+   "light": 3,
+   "other": 11,
+   "tyre": 1,
+   "chrome": 3
+  },
+  "wheel_named_objects": 0,
+  "tris": 78597,
+  "size_m": [
+   2.07,
+   4.26,
+   2.1
+  ],
+  "ground_offset_m": -0.363
+ },
+ "aston-martin__aston-martin-dbs": {
+  "status": "ok",
+  "meshes": 5,
+  "materials": 2,
+  "material_classes": {
+   "other": 2
+  },
+  "wheel_named_objects": 0,
+  "tris": 142214,
+  "size_m": [
+   1.93,
+   4.72,
+   1.3
+  ],
+  "ground_offset_m": 0.0
+ },
+ "ferrari__ferrari-f40": {
+  "status": "ok",
+  "meshes": 70,
+  "materials": 26,
+  "material_classes": {
+   "chrome": 1,
+   "other": 24,
+   "tyre": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 314560,
+  "size_m": [
+   2.18,
+   4.43,
+   1.13
+  ],
+  "ground_offset_m": -0.0
+ },
+ "mclaren__mclaren-p1": {
+  "status": "ok",
+  "meshes": 24,
+  "materials": 1,
+  "material_classes": {
+   "other": 1
+  },
+  "wheel_named_objects": 0,
+  "tris": 138586,
+  "size_m": [
+   2.15,
+   4.59,
+   1.2
+  ],
+  "ground_offset_m": -0.0
+ },
+ "mercedes__2012-mercedes-benz-sls-amg-roadster": {
+  "status": "ok",
+  "meshes": 47,
+  "materials": 21,
+  "material_classes": {
+   "glass": 3,
+   "other": 9,
+   "chrome": 1,
+   "paint": 1,
+   "interior": 1,
+   "tyre": 1,
+   "light": 4,
+   "brake": 1
+  },
+  "wheel_named_objects": 25,
+  "tris": 126924,
+  "size_m": [
+   1.95,
+   4.64,
+   1.35
+  ],
+  "ground_offset_m": -0.079
+ },
+ "porsche__porsche-911-turbo-s-2020": {
+  "status": "ok",
+  "meshes": 148,
+  "materials": 35,
+  "material_classes": {
+   "other": 35
+  },
+  "wheel_named_objects": 0,
+  "tris": 594386,
+  "size_m": [
+   2.04,
+   4.54,
+   1.27
+  ],
+  "ground_offset_m": 0.0
+ }
+}

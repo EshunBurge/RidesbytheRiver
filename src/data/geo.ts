@@ -1,6 +1,5 @@
-// Real-world geography: OpenStreetMap (ODbL) extract of downtown Tampa, FL around Curtis Hixon Waterfront Park / the Hillsborough River,
+// Real-world geography: OpenStreetMap (ODbL) extract of Düsseldorf, Germany around the Rheinuferpromenade (Altstadt, Burgplatz, Rheinturm),
 // projected to local metres (north, east) from `origin`. Built by data-src/build_tampa.py (see docs/GEOGRAPHY.md).
-import { bankZ } from '../world/layout'
 export interface TampaData {
   origin: [number, number]
   water: number[][][]; park: { p: number[][]; n?: string }[]
@@ -11,12 +10,12 @@ let data: TampaData | null = null, loading: Promise<TampaData | null> | null = n
 export const BASE = (import.meta as any).env?.BASE_URL || './'
 export function loadTampa(): Promise<TampaData | null> {
   if (data) return Promise.resolve(data)
-  return loading ||= fetch(BASE + 'data/tampa.json').then(r => r.json()).then(d => { data = d; prepare(d); return d }).catch(() => null)
+  return loading ||= fetch(BASE + 'data/dus.json').then(r => r.json()).then(d => { data = d; prepare(d); return d }).catch(() => null)
 }
 export const tampa = () => data
-/** scene (x,z) -> map (north, east). The exhibition runs north-south along the west bank of the river; scene +z is east. */
-export const toMap = (x: number, z: number): [number, number] => [x, z - bankZ(x)]
-export const fromMap = (n: number, e: number): [number, number] => [n, e + bankZ(n)]
+/** scene (x,z) -> map (north, east). Scene +x points south, +z points west towards the Rhine (see docs/GEOGRAPHY.md). */
+export const toMap = (x: number, z: number): [number, number] => [-x, -z]
+export const fromMap = (n: number, e: number): [number, number] => [-n, -e]
 
 interface Bnd { x0: number; x1: number; y0: number; y1: number }
 const bb = (pts: number[][]): Bnd => { let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; for (const p of pts) { if (p[0] < x0) x0 = p[0]; if (p[0] > x1) x1 = p[0]; if (p[1] < y0) y0 = p[1]; if (p[1] > y1) y1 = p[1] } return { x0, x1, y0, y1 } }

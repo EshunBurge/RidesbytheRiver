@@ -9,11 +9,8 @@ import { useStore } from '../store'
 import { CHARACTERS } from '../data/characters'
 
 const ARM_DEG = 78
-/** Skinned Mixamo-rigged character with native Idle / Walk / Run clips, blended by ground speed. Placeholder: swap src/assets/person.glb for any model with clips named Idle, Walk, Run. */
-function Person({ gltf, src }: { gltf: any; src: any }) {
-  const outfit = useMemo(() => ({ value: new THREE.Color('#3a4a6a') }), [])
-  const g = useRef<THREE.Group>(null!), body = useRef<THREE.MeshStandardMaterial | null>(null)
-  const { root, mixer, acts } = useMemo(() => {
+/** Builds a skinned, retargeted rig (Idle/Walk/Run) from the Michelle body and the donor motion clips; `outfit` is a shared colour uniform. */
+export function buildRig(gltf: any, src: any, outfit: { value: THREE.Color }, body: { current: THREE.MeshStandardMaterial | null }) {
     const root = SkeletonUtils.clone(gltf.scene) as THREE.Object3D
     root.updateMatrixWorld(true)
     const box = new THREE.Box3().setFromObject(root), k = 1.78 / (box.max.y - box.min.y)
@@ -46,9 +43,15 @@ function Person({ gltf, src }: { gltf: any; src: any }) {
     const mixer = new THREE.AnimationMixer(tgtMesh), acts: Record<string, THREE.AnimationAction> = {}
     for (const n of ['Idle', 'Walk', 'Run']) { const a = mixer.clipAction(anims.find(c => new RegExp('^' + n + '$', 'i').test(c.name))!); a.play(); a.setEffectiveWeight(n === 'Idle' ? 1 : 0); acts[n] = a }
     return { root, mixer, acts }
-  }, [gltf, src])
+}
+
+/** Skinned Mixamo-rigged character with native Idle / Walk / Run clips, blended by ground speed. Placeholder: swap src/assets/person.glb for any model with clips named Idle, Walk, Run. */
+function Person({ gltf, src }: { gltf: any; src: any }) {
+  const outfit = useMemo(() => ({ value: new THREE.Color('#3a4a6a') }), [])
+  const g = useRef<THREE.Group>(null!), body = useRef<THREE.MeshStandardMaterial | null>(null)
+  const { root, mixer, acts } = useMemo(() => buildRig(gltf, src, outfit, body), [gltf, src])
   useFrame((_, dt) => {
-    const st = useStore.getState(); g.current.visible = (st.view !== 'first' || st.phase2 === 'select') && !(st.panel && !st.photo) && !st.photo || (st.photo && st.view !== 'first')
+    const st = useStore.getState(); g.current.visible = !st.driving && (st.view !== 'first' || st.phase2 === 'select') && !(st.panel && !st.photo) && !st.photo || (st.photo && st.view !== 'first')
     const def = CHARACTERS.find(x => x.id === st.character.id) || CHARACTERS[0], want = st.character.shirt || def.outfit
     outfit.value.set(want)
     g.current.position.copy(player.pos); g.current.rotation.y = player.facing

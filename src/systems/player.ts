@@ -1,6 +1,9 @@
 import * as THREE from 'three'
 import { useStore } from '../store'
 import { bankZ, resolve, slots } from '../world/layout'
+import { initPhysics, stepCharacter, physicsReady, teleportCharacter, SPEEDS, startVehicle, stopVehicle, setDriveInput, vehicle } from './physics'
+import { ALL_VEHICLES } from '../data/vehicles'
+import { hasModel } from '../world/Bays'
 
 export const SPAWN = { x: -40, yaw: Math.PI / 2 }
 export const player = {
@@ -11,7 +14,7 @@ export const keys: Record<string, boolean> = {}
 export const touch = { x: 0, y: 0, active: false }
 export const input = { lookX: 0, lookY: 0 }
 
-export const MOVE = { walk: 2.0, jog: 4.5, sprint: 7.0, accel: 14, decel: 18, rot: 10, gravity: 18, stepHeight: 0.3, maxSlope: 45, baseSens: 0.002 }
+export const MOVE = { walk: SPEEDS.walk, jog: SPEEDS.jog, sprint: SPEEDS.sprint, accel: 14, decel: 18, rot: 10, gravity: 18, stepHeight: 0.25, maxSlope: 42, baseSens: 0.002 }
 let setup = false
 const BLOCK = new Set(['Space', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Tab', 'PageUp', 'PageDown', 'Home', 'End'])
 export const inputMode = () => { const s = useStore.getState(); return s.settingsOpen || s.mapOpen || s.phase2 === 'select' ? 'menu' : s.photo ? 'photo' : s.panel ? 'inspect' : 'explore' }
@@ -33,7 +36,7 @@ export function setupInput(el: HTMLElement) {
     if (k === 'KeyP') s.setPhoto(!s.photo)
     if (k === 'KeyH') s.setCfg({ showHud: !s.cfg.showHud })
     if (k === 'KeyE' && s.nearby && !s.photo) { s.openPanel(s.panel ? null : s.nearby); if (!s.panel) s.markInspected(s.nearby) }
-    if (k === 'KeyF' && s.nearby && !s.photo) s.flash('Driving physics are not built yet; the car stays on display.')
+    if (k === 'KeyF' && !s.photo) { if (s.driving) exitCar(); else if (s.nearby) enterCar(s.nearby) }
   })
   addEventListener('keyup', e => { keys[e.code] = false })
   addEventListener('blur', () => { for (const k in keys) keys[k] = false })
@@ -55,7 +58,18 @@ export function nearestSlot(): string | null {
     const score = d - facing * 1.5; if (score < bs) { bs = score; best = s.id } }
   return best
 }
+function enterCar(id: string) {
+  const sl = slots.find(x => x.id === id), st = useStore.getState(); if (!sl || !hasModel(id) || !physicsReady()) { st.flash(physicsReady() ? 'This car is not available to drive.' : 'Physics is still loading, try again in a moment.'); return }
+  const yaw = sl.rot + ((sl.index & 1) ? -Math.PI / 2 : Math.PI / 2)
+  if (startVehicle(sl.x, sl.z, yaw)) { st.setDriving(id); st.openPanel(null); st.flash('W / S throttle and brake or reverse, A / D steer, Space handbrake, F to get out. Closed promenade lane, 40 km/h limit.') }
+}
+function exitCar() {
+  const st = useStore.getState(), id = st.driving; stopVehicle(); st.setDriving(null)
+  const sl = slots.find(x => x.id === id); if (sl) { const side = sl.z > bankZ(sl.x) - 15 ? -1 : 1; player.pos.set(vehicle.x + 2.6 * 0, 0, vehicle.z + side * 3); const [rx, rz] = resolve(player.pos.x, player.pos.z); player.pos.set(rx, 0, rz); teleportCharacter(rx, 0, rz); lastHit = null }
+}
+let initStarted = false, lastHit: { x: number; y: number; z: number } | null = null
 export function stepPlayer(dt: number, mode: 'walk' | 'frozen') {
+  if (useStore.getState().driving && physicsReady()) { driveStep(dt); return }
   const cfg = useStore.getState().cfg, sens = MOVE.baseSens * cfg.sens, inv = cfg.invertY ? -1 : 1
   player.camYaw -= input.lookX * sens; player.camPitch = THREE.MathUtils.clamp(player.camPitch + input.lookY * sens * inv, -1.25, 1.2)
   input.lookX = input.lookY = 0
@@ -73,9 +87,17 @@ export function stepPlayer(dt: number, mode: 'walk' | 'frozen') {
   const top = (sprint ? MOVE.sprint : slow ? MOVE.walk : MOVE.jog) * Math.min(1, len)
   const tv = want.lengthSq() > 0 ? want.normalize().multiplyScalar(top) : new THREE.Vector3()
   const k = tv.lengthSq() > 0 ? MOVE.accel : MOVE.decel; player.vel.lerp(tv, 1 - Math.exp(-k * dt))
-  // sub-step so sprinting can never tunnel through a car or a tree
-  const steps = Math.max(1, Math.ceil(player.vel.length() * dt / 0.25))
-  for (let i = 0; i < steps; i++) { const [nx, nz] = resolve(player.pos.x + player.vel.x * dt / steps, player.pos.z + player.vel.z * dt / steps); player.pos.x = nx; player.pos.z = nz }
+  // Rapier kinematic character controller (60 Hz fixed step, interpolated); falls back to the analytic collision until WASM is ready
+  if (!initStarted) { initStarted = true; initPhysics(player.pos.x, player.pos.z).then(() => teleportCharacter(player.pos.x, player.pos.y, player.pos.z)).catch(e => console.warn('rapier init failed', e)) }
+  if (physicsReady() && lastHit && Math.hypot(player.pos.x - lastHit.x, player.pos.z - lastHit.z) > 0.2) teleportCharacter(player.pos.x, player.pos.y, player.pos.z)   // external move (spawn, camera tools)
+  const ox = player.pos.x, oz = player.pos.z
+  const hit = physicsReady() ? stepCharacter(dt, player.vel.x, player.vel.z) : null
+  if (hit) { player.pos.set(hit.x, hit.y, hit.z); lastHit = hit
+    const ax = (hit.x - ox) / Math.max(dt, 1e-3), az = (hit.z - oz) / Math.max(dt, 1e-3), act = Math.hypot(ax, az), want = player.vel.length()
+    if (want > 0.3 && act < want * 0.5) player.vel.multiplyScalar(Math.max(act, 0.0) / want + 0.0)   // pressed against a wall or a car: stop the walk cycle
+  } else {
+    const steps = Math.max(1, Math.ceil(player.vel.length() * dt / 0.25))
+    for (let i = 0; i < steps; i++) { const [nx, nz] = resolve(player.pos.x + player.vel.x * dt / steps, player.pos.z + player.vel.z * dt / steps); player.pos.x = nx; player.pos.z = nz } }
   player.speed = player.vel.length()
   player.backward = !first && fx < -0.1 && Math.abs(sx) < 0.3
   if (player.speed > 0.15) {
@@ -84,4 +106,16 @@ export function stepPlayer(dt: number, mode: 'walk' | 'frozen') {
   } else if (first) player.facing = player.camYaw
   const dirSign = player.backward ? -1 : 1
   player.phase += player.speed * dt * 1.15 * dirSign   // stride phase tied to distance covered: feet never slide
+}
+
+function driveStep(dt: number) {
+  const thr = (keys.KeyW ? 1 : 0) - (keys.KeyS ? 1 : 0), fwdSpeed = vehicle.speedKmh
+  setDriveInput({ throttle: thr, steer: (keys.KeyD ? 1 : 0) - (keys.KeyA ? 1 : 0), brake: keys.KeyS && fwdSpeed > 3 ? 1 : keys.KeyW || keys.KeyS ? 0 : 0.15, handbrake: !!keys.Space })
+  stepCharacter(dt, 0, 0)
+  const q = vehicle, yaw = Math.atan2(2 * (q.qw * q.qy + q.qx * q.qz), 1 - 2 * (q.qy * q.qy + q.qz * q.qz))
+  // forward vector of the chassis (+z rotated by the quaternion)
+  const fx = 2 * (q.qx * q.qz + q.qw * q.qy), fz = 1 - 2 * (q.qx * q.qx + q.qy * q.qy), h = Math.atan2(fx, fz)
+  void yaw; player.pos.set(q.x, 0, q.z); player.speed = 0; player.vel.set(0, 0, 0)
+  let d = h - player.camYaw; d = Math.atan2(Math.sin(d), Math.cos(d)); player.camYaw += d * (1 - Math.exp(-3 * dt))
+  player.camYaw -= input.lookX * 0.002; input.lookX = input.lookY = 0; player.camPitch = 0.22; player.camDist = Math.max(player.camDist, 6.5); player.facing = h
 }

@@ -30,6 +30,7 @@ interface S {
   mapOpen: boolean; setMap: (b: boolean) => void
   settingsOpen: boolean; setSettings: (b: boolean) => void
   nearby: string | null; setNearby: (id: string | null) => void
+  driving: string | null; setDriving: (id: string | null) => void
   panel: string | null; openPanel: (id: string | null) => void
   teleport: { x: number; z: number; yaw: number } | null; doTeleport: (t: S['teleport']) => void
   route: string | null; setRoute: (id: string | null) => void
@@ -47,12 +48,13 @@ export const useStore = create<S>((set, get) => ({
   phase2: null,
   phase: 'landing', enter: () => set({ phase: 'play', phase2: 'select' }), finishSelect: () => set({ phase2: null }),
   time: 'golden', weather: 'clear', setTime: time => set({ time }), setWeather: weather => set({ weather }),
-  quality: (loadStr('rbr.q', isMobile ? 'mobile' : 'high') as Quality), setQuality: quality => { try { localStorage.setItem('rbr.q', quality) } catch {}; set({ quality }) },
+  quality: (loadStr('rbr.q', isMobile ? 'mobile' : 'medium') as Quality), setQuality: quality => { try { localStorage.setItem('rbr.q', quality) } catch {}; set({ quality }) },
   sound: false, toggleSound: () => set(s => ({ sound: !s.sound })), setSound: sound => set({ sound }),
   view: 'third', toggleView: () => set(s => ({ view: s.view === 'third' ? 'first' : 'third' })),
   photo: false, setPhoto: photo => set({ photo }),
   mapOpen: false, setMap: mapOpen => set({ mapOpen }),
   settingsOpen: false, setSettings: settingsOpen => set({ settingsOpen }),
+  driving: null, setDriving: driving => set({ driving }),
   nearby: null, setNearby: nearby => { if (get().nearby !== nearby) set({ nearby }) },
   panel: null, openPanel: panel => set({ panel }),
   teleport: null, doTeleport: teleport => set({ teleport }),

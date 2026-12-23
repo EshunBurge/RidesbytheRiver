@@ -13,13 +13,13 @@ const url = (p: string) => BASE + p
 
 const SKIP = /glass|window|windshield|lens|light|lamp|plate|chrome|badge|logo|tire|tyre|rubber|rim|brake|caliper|disc|carbon|interior|seat|trim|grille|grill|mirror|exhaust/i
 /** Clone the loaded scene, give every mesh shadows, tint plain-white bodies to the exhibit colour. */
-function prepare(src: THREE.Object3D, v: Vehicle) {
+function prepare(src: THREE.Object3D, v: Vehicle, shadow: boolean) {
   const s = src.clone(true)
   const tint = v.tint ? new THREE.Color(v.tint) : null
   const cache = new Map<THREE.Material, THREE.Material>()
   s.traverse((o: any) => {
     if (!o.isMesh) return
-    o.castShadow = true; o.receiveShadow = true; o.frustumCulled = true
+    o.castShadow = shadow; o.receiveShadow = true; o.frustumCulled = true
     const m = o.material as THREE.MeshStandardMaterial
     if (m && tint && !m.map && !SKIP.test(m.name || '') && m.color && m.color.r > 0.8 && m.color.g > 0.8 && m.color.b > 0.8 && m.opacity > 0.9) {
       let c = cache.get(m) as THREE.MeshStandardMaterial | undefined
@@ -30,9 +30,9 @@ function prepare(src: THREE.Object3D, v: Vehicle) {
   })
   return s
 }
-function Car({ v, lod }: { v: Vehicle; lod: number }) {
+export function Car({ v, lod, shadow = lod <= 0 }: { v: Vehicle; lod: number; shadow?: boolean }) {
   const g = useGLTF(url(v.lods![Math.min(lod, v.lods!.length - 1)])) as any
-  const scene = useMemo(() => prepare(g.scene, v), [g, v])
+  const scene = useMemo(() => prepare(g.scene, v, shadow), [g, v, shadow])
   return <primitive object={scene} />
 }
 /** Streams a vehicle: LOD by distance (0–15 full, 15–60 high, 60–150 low, >150 culled). */
@@ -47,10 +47,11 @@ function Streamed({ v, flip }: { v: Vehicle; flip: boolean }) {
     if (Math.floor(clock.elapsedTime * 2) === (ref.current as any)._t) return; (ref.current as any)._t = Math.floor(clock.elapsedTime * 2)
     ref.current.getWorldPosition(tmp); const d = tmp.distanceTo(camera.position)
     const cap = q === 'mobile' || q === 'low' ? 1 : 0
-    const want = d > 150 ? -1 : d > 60 ? 2 : d > 15 ? Math.max(1, cap) : cap
+    const want = d > 105 ? -1 : d > 45 ? 2 : d > 15 ? Math.max(1, cap) : cap
     setLod(l => (l === want ? l : want))
   })
-  return <group ref={ref} rotation={[0, flip ? -Math.PI / 2 : Math.PI / 2, 0]}>
+  const driven = useStore(s => s.driving === v.id)
+  return <group ref={ref} rotation={[0, flip ? -Math.PI / 2 : Math.PI / 2, 0]} visible={!driven}>
     {lod >= 0 && <Suspense fallback={null}><Car v={v} lod={lod} /></Suspense>}
   </group>
 }

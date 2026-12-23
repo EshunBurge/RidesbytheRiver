@@ -1,3 +1,5 @@
+> **Update:** the world is now Düsseldorf (see STATUS.md). The text below describes the earlier Tampa prototype.
+
 # Geography
 
 Map data: OpenStreetMap contributors (ODbL), fetched through Overpass and projected to local metres by `data-src/build_tampa.py` into `public/data/tampa.json` (water, parks, roads, buildings, ±1500 m around Curtis Hixon). The map origin is the nearest water vertex to the park (27.9433112, -82.4594465).

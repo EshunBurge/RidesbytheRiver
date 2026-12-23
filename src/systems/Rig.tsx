@@ -2,10 +2,12 @@ import { useEffect, useMemo, useRef } from 'react'
 import { useFrame, useThree } from '@react-three/fiber'
 import * as THREE from 'three'
 import { useStore } from '../store'
-import { bankZ, slotById, clearDistance } from '../world/layout'
+import { bankZ, slotById, clearDistance, slots } from '../world/layout'
+import { vehicle } from './physics'
 import { nearestSlot, player, setupInput, SPAWN, stepPlayer, keys } from './player'
 import { audio } from '../audio/engine'
 
+let glRef: any = null
 export const photoCfg = { fov: 40, exposure: 1, roll: 0, focus: 8, aperture: 0, height: 1.6, dof: false }
 export const photoCam = { pos: new THREE.Vector3(), yaw: 0, pitch: 0 }
 export const INTRO_LEN = 20
@@ -20,11 +22,12 @@ const T = (p: typeof player, yaw = p.camYaw, pitch = p.camPitch, d = p.camDist, 
   return { tgt, cam: new THREE.Vector3(tgt.x - Math.sin(yaw) * cp * dd, Math.max(0.3, tgt.y + sp * dd + 0.15), tgt.z - Math.cos(yaw) * cp * dd) }
 }
 export function Rig() {
-  const { camera, gl } = useThree()
+  const { camera, gl, scene } = useThree(); glRef = gl; (window as any).__scene = scene
   const phase = useStore(s => s.phase)
   const curve = useMemo(() => {
     const e = T(player, SPAWN.yaw, 0.14, 3.4)
-    return { path: new THREE.CatmullRomCurve3([new THREE.Vector3(-300, 95, 230), new THREE.Vector3(-190, 62, 140), new THREE.Vector3(-120, 34, 80), new THREE.Vector3(-82, 14, 38), new THREE.Vector3(-58, 5, 8), e.cam.clone()], false, 'catmullrom', 0.5), tgt: e.tgt, end: e.cam }
+    const px = player.pos.x, pz = player.pos.z
+    return { path: new THREE.CatmullRomCurve3([new THREE.Vector3(px - 330, 110, pz + 250), new THREE.Vector3(px - 200, 70, pz + 150), new THREE.Vector3(px - 110, 36, pz + 85), new THREE.Vector3(px - 70, 15, pz + 40), new THREE.Vector3(px - 40, 6, pz + 12), e.cam.clone()], false, 'catmullrom', 0.5), tgt: e.tgt, end: e.cam }
   }, [])
   const tick = useRef(0), since = useRef(0)
   const look = useRef(new THREE.Vector3()), cam = useRef<THREE.PerspectiveCamera>(camera as THREE.PerspectiveCamera)
@@ -102,4 +105,4 @@ export function Rig() {
   return null
 }
 export function slotYaw(id: string) { return slotById(id).rot }
-if (typeof window !== 'undefined') { (window as any).__dbg = { intro, player, store: useStore } }
+if (typeof window !== 'undefined') { (window as any).__dbg = { get gl() { return glRef }, intro, player, store: useStore, bankZ, get vehicle() { return vehicle } }; (window as any).__slots = slots }
